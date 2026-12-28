@@ -1,0 +1,16 @@
+[
+{"id":"four","dur":17.6,"lines":[[2.4,4.0,"L","How many is normal?"],[4.3,5.2,"I","Four."],[5.5,6.8,"L","Is four normal?"],[7.1,8.7,"I","It's a number, isn't it?"],[11.8,13.4,"L","So what happens now?"],[13.9,15.5,"I","Nothing. For ages."]]},
+{"id":"title","dur":3.2,"lines":[]},
+{"id":"card1","dur":1.3,"card":"TWO HOURS LATER","lines":[]},
+{"id":"nothing","dur":21.3,"lines":[[0.5,2.2,"L","I don't feel anything."],[2.8,4.4,"P","Is the wall breathing?"],[6.3,7.8,"L","No more than usual."],[8.5,10.7,"I","Relax. I'm a professional."],[13.0,14.5,"P","Was that the good one?"],[14.9,16.4,"I","That was the only one."],[18.5,20.9,"L","The floor's being very decent about it."]]},
+{"id":"card2","dur":1.3,"card":"A HALLWAY. PROBABLY.","lines":[]},
+{"id":"chess","dur":20.6,"lines":[[1.0,1.9,"K","Check."],[3.1,4.6,"K","Ooh. He's good."],[5.2,6.4,"L","Who's winning?"],[6.8,7.8,"K","Not me."],[8.7,9.9,"K","Also not me."],[10.4,12.1,"L","You're playing yourself."],[12.5,13.6,"K","And yet."],[14.2,15.8,"K","Zeesersow."],[16.1,17.5,"L","What's Zeesersow?"],[17.9,19.0,"K","Checkmate."]]},
+{"id":"god","dur":43.0,"lines":[[2.0,2.9,"L","Hello?"],[3.2,4.5,"P","You alright, mate?"],[7.6,10.0,"G","You are not from here."],[10.4,12.0,"L","I'm from down the hall."],[12.4,14.9,"G","You are from Zeesersow."],[15.3,17.5,"G","You were our messiah."],[17.9,19.8,"L","That sounds like a lot of work."],[20.2,22.4,"G","You were terrible at it."],[23.2,26.0,"G","So you ran away. And you forgot."],[26.5,27.6,"L","...Sorry?"],[28.0,30.9,"G","No one leaves Zeesersow."],[37.6,39.3,"L","What if I said please?"],[39.7,40.9,"G","No."],[41.3,43.0,"L","PLEEEASE!"]]},
+{"id":"lamp","dur":10.2,"lines":[[1.9,2.7,"I","Mate."],[3.1,4.6,"I","That's my lamp."],[5.1,6.8,"L","He says I can't leave."],[7.2,8.5,"I","You can leave."]]},
+{"id":"milk","dur":20.4,"lines":[[0.9,2.2,"L","It's a test."],[5.3,6.5,"L","The signs..."],[13.4,14.6,"L","I'm home."],[15.4,16.8,"R","That's my milk."],[17.3,18.9,"L","It's everyone's milk."]]},
+{"id":"card3","dur":1.3,"card":"HOUR 26","lines":[]},
+{"id":"night","dur":7.0,"lines":[[0.8,2.0,"L","Never again."],[2.8,4.4,"L","Never, ever again."]]},
+{"id":"card4","dur":1.2,"card":"SUNDAY","lines":[]},
+{"id":"sunday","dur":9.4,"lines":[[0.6,2.1,"I","So. Never again?"],[4.7,6.3,"L","I'd do it again."],[7.7,9.0,"K","Check."]]},
+{"id":"end","dur":3.6,"lines":[]}
+]

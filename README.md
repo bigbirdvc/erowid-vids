@@ -1,0 +1,43 @@
+# Erowid Vids
+
+Short cartoon films based on trip reports, drawn, animated and scored in code. **[Watch them here](https://bigbirdvc.github.io/erowid-vids/)**.
+
+| Film | Length | Based on |
+|---|---|---|
+| [Pink Snow](https://bigbirdvc.github.io/erowid-vids/pink-snow/) | 2:51 | ["My Favorite Trip" by Miranda](https://erowid.org/experiences/exp.php?ID=42014) |
+| [Zeesersow](https://bigbirdvc.github.io/erowid-vids/zeesersow/) | 2:41 | ["Zeesersow" by Kuato](https://erowid.org/experiences/exp.php?ID=57725) |
+
+Reports used with permission. Dialogue is invented. Made independently, not by Erowid.
+
+## What's here
+- `films.json`: the list of films, in the order the homepage shows them.
+- `build.py`: makes the homepage and every watch page from that list. `site.css` styles them.
+- `<film>/watch.mp4`, `<film>/poster.jpg`: the 1080p film the page plays, and its picture.
+- `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
+- `.claude/skills/erowid1design/`: the animation style as a Claude skill.
+
+## Adding a film
+1. Make a folder named after the film, with `watch.mp4`, `poster.jpg` (1280x720) and its source in `film/`.
+2. Add it to the top of `films.json`, and to the table above.
+3. Run `python3 build.py`, then commit and push. The site updates in a minute or two.
+
+Web copy of a finished film:
+
+```sh
+ffmpeg -i Film.mp4 -c:v libx264 -crf 25 -maxrate 2400k -bufsize 5M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart watch.mp4
+```
+
+## Remaking a film
+Needs ffmpeg and Python with `playwright` (plus `playwright install chromium`), `numpy`, `scipy` and `soundfile`.
+
+```sh
+cd pink-snow/film
+python3 audio.py                          # sound.wav and env.json (mouth movement)
+python3 render.py stills piano:14 snow:13 # quick look: sheet.jpg
+python3 render.py film tab title card1    # list every scene id in scenes.json
+bash join.sh ../../Film.mp4
+```
+
+`voice.py` is only needed to change the voiced character's lines. It needs `kokoro-onnx` and its model files.
+
+Lettering: Lilita One, under the licence in `assets/lilita-one-LICENSE.txt`.

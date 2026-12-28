@@ -1,0 +1,7 @@
+**/film/clips/
+**/film/sound.wav
+**/film/voice_only.wav
+**/film/env.json
+**/film/sheet.jpg
+__pycache__/
+/*.mp4

@@ -1,0 +1,16 @@
+[
+{"id": "tab", "dur": 7.6, "lines": [[1.5, 2.8, "W", "Is it working?"], [4.8, 6.2, "M", "My niece's. Hands off."]]},
+{"id": "title", "dur": 3.3, "lines": []},
+{"id": "card1", "dur": 1.2, "card": "THE SANDWICH", "lines": []},
+{"id": "sand", "dur": 14.8, "lines": [[0.5, 2.0, "W", "Whose hands are those?"], [2.3, 3.1, "C", "Yours."], [3.5, 4.9, "W", "They're miles away."], [5.3, 6.4, "C", "What's in it?"], [6.7, 7.5, "W", "Bread."], [7.8, 8.5, "C", "And?"], [8.8, 9.9, "W", "More bread."], [10.2, 11.3, "C", "That's a spoon."], [11.6, 13.1, "W", "It's load-bearing."]]},
+{"id": "moose", "dur": 14.4, "lines": [[1.2, 2.5, "W", "Is he smiling?"], [2.8, 4.4, "C", "I've never seen his teeth."], [5.0, 6.8, "M", "Tell anyone and you're dead."], [9.2, 10.5, "W", "Oh. There you are."], [10.8, 11.6, "C", "Who?"], [11.9, 13.9, "W", "The damp. It's brilliant."]]},
+{"id": "rug", "dur": 17.0, "lines": [[0.5, 1.6, "W", "Nobody move."], [1.9, 2.6, "C", "Why?"], [2.9, 4.5, "W", "The rug's doing hills."], [6.6, 8.2, "W", "There's weather."], [10.0, 11.8, "W", "I'm smoking a dragon."], [14.2, 15.6, "W", "Sorry, dragon."]]},
+{"id": "piano", "dur": 33.5, "lines": [[2.9, 5.0, "G", "Hello! Let's learn a song!"], [5.4, 6.9, "W", "Are you talking to me?"], [7.2, 8.9, "G", "Press the red one!"], [10.8, 12.7, "W", "Where's that noise coming from?"], [13.1, 14.9, "G", "It's coming from you!"], [15.5, 17.7, "G", "Yellow! Blue! Yellow again!"], [20.4, 21.8, "W", "Am I very small?"], [22.3, 24.7, "G", "You are exactly the right size."], [25.6, 27.5, "G", "For ages three and up!"], [27.8, 29.0, "W", "I'm twenty-six."], [29.5, 30.8, "G", "Great job!"]]},
+{"id": "door", "dur": 9.4, "lines": [[1.3, 2.9, "N", "How long's she been on that?"], [3.2, 4.4, "M", "Since the rug."], [4.8, 6.4, "W", "You missed SO much."], [6.6, 7.6, "W", "Coats! Everyone!"], [7.9, 9.2, "J", "We're wearing coats."]]},
+{"id": "snow", "dur": 27.2, "lines": [[0.7, 1.9, "C", "It's freezing."], [2.2, 3.0, "M", "Is it?"], [3.4, 5.0, "W", "Stop. Look up."], [11.0, 12.1, "J", "It's snow."], [12.5, 13.8, "W", "It's PINK!"], [14.2, 15.7, "C", "I can't feel my feet."], [16.1, 17.9, "M", "I can feel everyone's feet."], [21.4, 23.3, "W", "I'm so sorry you're not us."]]},
+{"id": "volume", "dur": 9.0, "lines": [[0.4, 1.7, "N", "So he says to me, he"], [2.3, 3.3, "J", "WHAT?"], [3.7, 4.7, "W", "Sorry. Sorry."], [4.9, 5.9, "N", "He says to me, he"], [6.3, 7.2, "J", "WHAT?!"], [7.5, 8.9, "W", "This is the good bit!"]]},
+{"id": "barrel", "dur": 11.0, "lines": [[1.3, 2.7, "W", "You've got a rainbow."], [3.1, 4.1, "M", "Cheers."], [5.2, 6.7, "W", "I've had a thought."], [7.4, 8.9, "W", "It's come round again."], [9.2, 10.7, "M", "Tell it I said hi."]]},
+{"id": "card2", "dur": 1.2, "card": "HALF PAST TEN", "lines": []},
+{"id": "late", "dur": 17.2, "lines": [[1.4, 2.6, "J", "How was it?"], [4.0, 5.4, "W", "The snow was pink."], [5.8, 7.0, "J", "It was, a bit."], [7.4, 9.2, "W", "And the piano was very kind."], [9.7, 11.6, "J", "It doesn't talk. It just lights up."], [14.0, 15.8, "G", "Great job, Wren."]]},
+{"id": "end", "dur": 4.4, "lines": []}
+]

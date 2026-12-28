@@ -1,0 +1,28 @@
+@font-face{font-family:"Lilita One";src:url(assets/lilita-one.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box}
+:root{--ink:#1d1630;--paper:#f8f1ff}
+body{margin:0;background:var(--ink);color:var(--paper);font:18px/1.5 system-ui,sans-serif}
+h1,h2{font-family:"Lilita One",sans-serif;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+a{color:#8fe6f2}
+:focus-visible{outline:4px solid #8fe6f2;outline-offset:4px;border-radius:8px}
+.top{display:grid;place-items:center;height:clamp(200px,34vw,380px);background:url(assets/rings.jpg) center/cover;border-bottom:8px solid #0f0a1e}
+.top h1{font-size:clamp(56px,13vw,150px);color:#fff;-webkit-text-stroke:.2em var(--ink);paint-order:stroke fill;padding:0 16px;text-align:center}
+.films{list-style:none;margin:0 auto;padding:clamp(28px,5vw,56px) 20px;max-width:1240px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(32px,4vw,52px)}
+.film{display:block;color:inherit;text-decoration:none}
+.shot{position:relative;display:block;border:6px solid var(--c);border-radius:18px;overflow:hidden;background:#000;transition:transform .18s ease-out}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.play{position:absolute;left:18px;bottom:18px;width:68px;height:68px;border-radius:50%;background:var(--c);border:6px solid var(--ink);display:grid;place-items:center}
+.play svg{width:26px;height:26px;margin-left:5px;fill:var(--ink)}
+.time{position:absolute;right:16px;bottom:16px;padding:3px 12px;border-radius:99px;background:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+.film h2{margin:18px 0 6px;font-size:clamp(34px,4.4vw,48px);color:var(--c)}
+.film p{margin:0;max-width:46ch}
+@media(hover:hover){.film:hover .shot{transform:translateY(-6px) rotate(-.6deg)}}
+@media(prefers-reduced-motion:reduce){.shot{transition:none}.film:hover .shot{transform:none}}
+footer{max-width:1240px;margin:0 auto;padding:0 20px 48px;color:#c9b8ee;font-size:16px}
+footer p{margin:0 0 6px;max-width:70ch}
+.watch{min-height:100vh;display:flex;flex-direction:column;align-items:center;gap:20px;padding:20px 16px 32px}
+.watch nav{align-self:flex-start}
+.watch nav a,.next a{display:inline-block;padding:8px 0}
+.watch h1{font-size:clamp(40px,8vw,68px);color:var(--c);text-align:center}
+.watch video{display:block;width:min(100%,1200px,calc((100vh - 290px)*16/9));min-width:min(100%,320px);aspect-ratio:16/9;border:6px solid var(--c);border-radius:14px;background:#000}
+.watch p{margin:0;text-align:center;max-width:60ch}
