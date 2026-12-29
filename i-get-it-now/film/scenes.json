@@ -1,0 +1,398 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.6,
+1.918,
+"J",
+"What's in it?"
+],
+[
+2.238,
+4.154,
+"G",
+"Mushroom. My mate made it."
+],
+[
+4.474,
+6.16,
+"J",
+"Just the one capsule?"
+],
+[
+6.48,
+7.798,
+"G",
+"Just the one."
+],
+[
+8.318,
+10.05,
+"J",
+"What's it meant to do?"
+],
+[
+10.37,
+12.838,
+"G",
+"I haven't drawn anything in two years."
+],
+[
+14.558,
+17.21,
+"J",
+"Me and the plants are here if you need us."
+]
+],
+"m": {
+"take": 13.158
+},
+"dur": 17.833
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "FIFTEEN MINUTES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "car",
+"lines": [
+[
+0.5,
+2.692,
+"G",
+"So he said to me, have you tried"
+],
+[
+4.912,
+6.23,
+"J",
+"What's funny?"
+],
+[
+6.55,
+8.052,
+"G",
+"I don't know yet."
+]
+],
+"m": {
+"hee": 3.012
+},
+"dur": 8.8
+},
+{
+"id": "window",
+"lines": [
+[
+1.0,
+2.962,
+"G",
+"Have you SEEN the car park?"
+],
+[
+3.282,
+5.014,
+"J",
+"You hate the car park."
+],
+[
+5.334,
+6.514,
+"G",
+"It's PINK."
+],
+[
+11.034,
+12.352,
+"G",
+"Again! Again!"
+]
+],
+"m": {
+"van": 7.134,
+"bump": 9.534,
+"bump2": 12.672
+},
+"dur": 14.5
+},
+{
+"id": "god",
+"lines": [
+[
+1.7,
+3.064,
+"S",
+"Don't mind me."
+],
+[
+3.384,
+5.024,
+"G",
+"Are you here for me?"
+],
+[
+5.344,
+7.03,
+"S",
+"No, no. Fourth floor."
+],
+[
+7.65,
+9.106,
+"G",
+"Sorry. Go ahead."
+],
+[
+9.426,
+10.836,
+"S",
+"Lovely evening."
+]
+],
+"m": {
+"off": 11.756
+},
+"dur": 13.167
+},
+{
+"id": "wall",
+"lines": [
+[
+0.4,
+2.132,
+"G",
+"Have we got any chalk?"
+],
+[
+9.452,
+10.862,
+"J",
+"You're drawing!"
+],
+[
+11.182,
+13.052,
+"G",
+"I'm only doing the edges."
+]
+],
+"m": {
+"chalk": 2.452,
+"wake": 5.052,
+"breathe": 13.672
+},
+"dur": 17.1
+},
+{
+"id": "plant",
+"lines": [
+[
+2.2,
+3.2,
+"G",
+"HA!",
+"loud"
+],
+[
+3.52,
+4.52,
+"J",
+"What?"
+],
+[
+4.84,
+6.066,
+"G",
+"The PLANTS!",
+"loud"
+],
+[
+6.386,
+7.842,
+"J",
+"What about them?"
+],
+[
+8.662,
+9.98,
+"G",
+"I GET IT now."
+],
+[
+11.5,
+12.822,
+"V",
+"Do you?"
+],
+[
+13.742,
+14.742,
+"G",
+"Yes!"
+],
+[
+15.062,
+16.715,
+"V",
+"Go on, then."
+],
+[
+17.835,
+20.349,
+"G",
+"You're just standing there. ON PURPOSE."
+],
+[
+22.269,
+24.693,
+"V",
+"Eight years, I've waited for that."
+]
+],
+"m": {
+"look": 0.6
+},
+"dur": 25.533
+},
+{
+"id": "kitchen",
+"lines": [
+[
+0.9,
+2.54,
+"G",
+"Is that the kitchen?"
+],
+[
+2.86,
+4.958,
+"V",
+"It is and it isn't."
+],
+[
+5.478,
+6.75,
+"G",
+"Can I go in?"
+],
+[
+7.07,
+9.745,
+"V",
+"You don't know anyone. It'd be awkward."
+],
+[
+10.065,
+11.521,
+"P",
+"Can we HELP you?",
+"loud"
+],
+[
+11.841,
+13.159,
+"G",
+"Just looking!"
+]
+],
+"m": {},
+"dur": 14.1
+},
+{
+"id": "draw",
+"lines": [
+[
+0.6,
+2.177,
+"V",
+"Is that me?"
+],
+[
+2.497,
+3.497,
+"G",
+"Yes."
+],
+[
+4.417,
+5.964,
+"V",
+"I look tall."
+],
+[
+6.284,
+7.602,
+"G",
+"You ARE tall."
+],
+[
+8.922,
+11.516,
+"V",
+"Tell her Tuesdays. For the water."
+],
+[
+11.836,
+13.338,
+"G",
+"He says Tuesdays."
+],
+[
+13.658,
+14.838,
+"J",
+"I KNEW it!"
+]
+],
+"m": {},
+"dur": 15.667
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "THREE MONTHS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "flat",
+"lines": [
+[
+1.6,
+3.378,
+"J",
+"There's nowhere to sit."
+],
+[
+3.698,
+5.016,
+"G",
+"I can't stop!"
+],
+[
+5.636,
+7.909,
+"V",
+"I'd like one by the window."
+]
+],
+"m": {},
+"dur": 9.633
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]

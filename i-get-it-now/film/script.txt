@@ -1,0 +1,103 @@
+voice V bm_daniel 0.9 1.0
+# open
+~0.6
+J: What's in it?
+G: Mushroom. My mate made it.
+J: Just the one capsule?
+G: Just the one.
+~0.2
+J: What's it meant to do?
+G: I haven't drawn anything in two years.
+@take 1.4
+J: Me and the plants are here if you need us.
+~0.3
+# title
+~3.2
+## c1 FIFTEEN MINUTES LATER
+# car
+~0.5
+G: So he said to me, have you tried
+@hee 1.9
+J: What's funny?
+G: I don't know yet.
+~0.4
+# window
+~1.0
+G: Have you SEEN the car park?
+J: You hate the car park.
+G: It's PINK.
+~0.3
+@van 2.4
+@bump 1.5
+G: Again! Again!
+@bump2 1.8
+# god
+~1.7
+S: Don't mind me.
+G: Are you here for me?
+S: No, no. Fourth floor.
+~0.3
+G: Sorry. Go ahead.
+S: Lovely evening.
+~0.6
+@off 1.4
+# wall
+~0.4
+G: Have we got any chalk?
+@chalk 2.6
+@wake 4.4
+J: You're drawing!
+G: I'm only doing the edges.
+~0.3
+@breathe 3.4
+# plant
+~0.6
+@look 1.6
+G: HA!^
+J: What?
+G: The PLANTS!^
+J: What about them?
+~0.5
+G: I GET IT now.
+~1.2
+V: Do you?
+~0.6
+G: Yes!
+V: Go on, then.
+~0.8
+G: You're just standing there. ON PURPOSE.
+~1.6
+V: Eight years, I've waited for that.
+~0.5
+# kitchen
+~0.9
+G: Is that the kitchen?
+V: It is and it isn't.
+~0.2
+G: Can I go in?
+V: You don't know anyone. It'd be awkward.
+P: Can we HELP you?^
+G: Just looking!
+~0.6
+# draw
+~0.6
+V: Is that me?
+G: Yes.
+~0.6
+V: I look tall.
+G: You ARE tall.
+~1.0
+V: Tell her Tuesdays. For the water.
+G: He says Tuesdays.
+J: I KNEW it!
+~0.5
+## c2 THREE MONTHS LATER
+# flat
+~1.6
+J: There's nowhere to sit.
+G: I can't stop!
+~0.3
+V: I'd like one by the window.
+~1.4
+# end
+~4.8
