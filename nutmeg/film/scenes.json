@@ -1,0 +1,16 @@
+[
+{"id":"open","dur":10.2,"lines":[[0.5,1.7,"J","Is that dinner?"],[2.0,3.1,"W","It's nutmeg."],[3.4,4.4,"J","How much?"],[4.7,6.2,"W","Three tablespoons."],[6.5,7.4,"J","On what?"],[7.8,9.0,"W","On purpose."]]},
+{"id":"title","dur":3.2,"lines":[]},
+{"id":"card1","dur":1.2,"card":"NINE O'CLOCK","lines":[]},
+{"id":"eve","dur":18.6,"lines":[[0.6,2.2,"J","Is the nutmeg working?"],[2.5,4.0,"W","The walls are fizzy."],[4.4,5.4,"J","What's that?"],[5.7,7.1,"W","One tab of acid."],[7.4,8.8,"J","On top of nutmeg?"],[9.1,10.4,"W","It's a pairing."],[11.4,13.0,"J","Some of us work at ten."],[15.7,16.8,"W","It's me."]]},
+{"id":"card2","dur":1.2,"card":"ONE IN THE MORNING","lines":[]},
+{"id":"lamp","dur":26.4,"lines":[[0.7,2.0,"L","What's all this?"],[2.4,4.1,"W","Salvia. And squirty cream."],[4.5,6.0,"L","Is there pudding?"],[6.4,7.8,"W","It's just for the gas."],[8.2,9.4,"L","Oh dear."],[14.3,15.8,"L","You look heavy."],[16.2,18.1,"W","I'm falling into my own head."],[18.5,20.0,"L","Plenty of room."],[22.2,23.8,"W","I need to go further."],[24.2,26.0,"L","You need to go to bed."]]},
+{"id":"ganz","dur":13.3,"lines":[[3.6,5.4,"L","Are those ping pong balls?"],[5.8,6.7,"W","Yep."],[7.1,8.5,"L","What can you see?"],[8.9,9.8,"W","Nothing."],[10.2,11.3,"W","It's brilliant."]]},
+{"id":"void","dur":39.0,"lines":[[2.0,3.2,"W","Where's my legs?"],[4.7,5.8,"W","And the rest?"],[7.2,8.6,"W","I'm just teeth."],[14.1,15.8,"P","Look at the state of you."],[16.2,17.4,"Q","He's SO high."],[17.9,19.2,"W","Are you bears?"],[19.6,21.4,"P","Don't change the subject."],[22.9,24.2,"V","HA HA HA HA!"],[24.7,26.4,"V","Why are you like this?"],[27.0,28.0,"W","Nutmeg."],[29.3,30.5,"V","Fair enough."],[31.6,32.9,"W","I'd like to stop."],[33.5,34.9,"W","How do I stop?"],[35.8,37.4,"L","Take them off, love."]]},
+{"id":"back","dur":14.0,"lines":[[0.9,2.3,"W","I've got HANDS."],[2.7,4.3,"L","You had them before."],[4.7,6.0,"W","Not like these."],[7.1,8.6,"W","I'M ALIVE!"],[9.8,11.3,"J","IT'S FOUR A.M."],[11.9,13.5,"W","I'm alive quietly."]]},
+{"id":"who","dur":11.6,"lines":[[0.8,1.8,"W","Who's that?"],[2.2,3.3,"L","That's you."],[3.7,5.2,"W","He looks different."],[5.7,7.0,"W","Is he all right?"],[8.0,10.4,"L","He's tired. Put him to bed."]]},
+{"id":"card3","dur":1.2,"card":"NINE A.M.","lines":[]},
+{"id":"bus","dur":13.4,"lines":[[0.9,2.6,"W","Good morning, everyone!"],[4.4,5.3,"X","Is it."],[5.8,7.4,"W","We've all got hands!"],[10.5,12.1,"W","I'd like to get off now."]]},
+{"id":"wood","dur":18.9,"lines":[[6.8,7.9,"J","You all right?"],[8.3,10.1,"W","I was nothing for a bit."],[10.5,11.6,"J","What's it like?"],[12.2,13.1,"W","Quiet."],[13.8,15.3,"J","I got you a chai."],[16.6,18.0,"W","Is that nutmeg?"]]},
+{"id":"end","dur":4.8,"lines":[]}
+]

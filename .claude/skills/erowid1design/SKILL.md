@@ -18,6 +18,7 @@ A code-drawn cartoon sitcom: puppets on a 1280x720 canvas, filmed to 1080p MP4 a
 - Short scenes that hard cut. No dissolves and no bridging scenes. Jump time with a black card ("TWO HOURS LATER", about 1.3 s) and a bass lick.
 - Deadpan dialogue: 2 to 7 words a bubble. Let a silence run 1 to 1.5 s after a big event before anyone speaks.
 - Shot pattern: wide to establish, close-up (zoom 1.5 to 1.8) for a punchline, back to wide. Every shot drifts slightly.
+- Near the start, let the substance and amount come out in dialogue if the report gives them and it suits the scene. Never as a list or stats screen.
 - Plant props early and pay them off (the lamp and the cap).
 - Everyone speaks in bubbles with a babble sound. Only a god-like character gets a real voice, with yellow captions and no bubble.
 - Comic sound words (GULP!, CRASH!) for big hits only, placed clear of faces.
