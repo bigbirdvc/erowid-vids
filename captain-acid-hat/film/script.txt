@@ -1,0 +1,134 @@
+voice V bm_fable 1.0 0.97
+# open
+~0.7
+D: Sugar?
+N: Just the one.
+M: One's plenty.
+~0.2
+@crunch 1.3
+O: Where's the tea?
+~0.7
+# title
+~3.4
+## c1 FORTY-FIVE MINUTES LATER
+# beach
+~0.8
+N: Are the rocks showing off?
+O: That one is.
+~0.3
+M: This one wants to come.
+D: Put it down.
+M: It's chosen me.
+~0.5
+D: Should we read that sign?
+M: We ARE the sign.
+~0.9
+# forest
+~0.7
+O: Best forest I've ever met.
+M: So soft.
+@ow1 0.5
+M: OW.^
+~0.3
+@ow2 0.4
+O: OW.^
+~0.4
+D: So nettles.
+~0.8
+# hat
+~0.4
+M: One bandanna.
+M: Two waters. One lighter.
+M: And Geoffrey.
+~0.3
+@on 0.9
+@wake 1.0
+V: At last. A head.
+N: It's heavy.
+V: That's responsibility.
+~0.3
+M: I name you Captain Acid Hat.^
+V: I accept.
+N: Who said that?
+O: Said what?
+~0.4
+V: Onward!
+N: ONWARD!^
+~0.7
+# leap
+~0.6
+V: Leap, men!
+D: And women.
+V: Leap, everyone!
+@leap 2.8
+# cabin
+~1.0
+N: It doesn't like us.
+V: Nonsense. Wipe your feet.
+@inside 0.9
+O: A telly!
+D: There's no power.
+O: I'm watching it anyway.
+~0.5
+@note 0.5
+N: There's a riddle.
+N: "A man is sinking in quicksand. What does he need?"
+D: A rope?
+O: Slower sand.
+V: A captain.
+~0.9
+## c2 NINETY MINUTES LATER
+# bluff
+~0.6
+D: Is that ready yet?
+M: It's a craft.
+~0.4
+M: What if we only see a slice of everything?
+O: What's the rest of it?
+M: Also rocks.
+~0.6
+D: Nev. Your arm.
+@arm 1.3
+N: Just the one.
+~0.5
+V: Soak me.
+N: Captain, no.
+V: I was a bandanna once. I can be one again.
+~0.6
+# sleeve
+@dunk 1.4
+@wrap 1.3
+V: Captain Acid Sleeve, reporting for duty.
+~0.8
+# cabin2
+~0.8
+N: It likes us now.
+V: You wiped your feet.
+~0.2
+D: Leave them a note.
+@write 1.3
+D: What did you put?
+N: "Bring sun cream."
+~0.8
+# nude
+~2.6
+@see 1.6
+B: Afternoon!
+~0.6
+D: Where are his trousers?
+~0.3
+@pan 2.4
+@sign 1.5
+O: Has it been a nude beach all day?
+B: Since 1974.
+~0.8
+M: Nobody looked at my rock.
+~0.5
+V: I've been naked this whole time.
+~0.5
+N: Onward?
+@off 0.3
+V: Onward!
+~1.7
+# end
+~4.8

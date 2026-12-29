@@ -1,0 +1,517 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.7,
+1.7,
+"D",
+"Sugar?"
+],
+[
+2.02,
+3.338,
+"N",
+"Just the one."
+],
+[
+3.658,
+4.976,
+"M",
+"One's plenty."
+],
+[
+6.796,
+8.252,
+"O",
+"Where's the tea?"
+]
+],
+"m": {
+"crunch": 5.496
+},
+"dur": 9.3
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "FORTY-FIVE MINUTES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "beach",
+"lines": [
+[
+0.8,
+2.716,
+"N",
+"Are the rocks showing off?"
+],
+[
+3.036,
+4.308,
+"O",
+"That one is."
+],
+[
+4.928,
+6.706,
+"M",
+"This one wants to come."
+],
+[
+7.026,
+8.298,
+"D",
+"Put it down."
+],
+[
+8.618,
+10.028,
+"M",
+"It's chosen me."
+],
+[
+10.848,
+12.718,
+"D",
+"Should we read that sign?"
+],
+[
+13.038,
+14.494,
+"M",
+"We ARE the sign."
+]
+],
+"m": {},
+"dur": 15.733
+},
+{
+"id": "forest",
+"lines": [
+[
+0.7,
+2.616,
+"O",
+"Best forest I've ever met."
+],
+[
+2.936,
+4.024,
+"M",
+"So soft."
+],
+[
+4.844,
+5.844,
+"M",
+"OW.",
+"loud"
+],
+[
+6.864,
+7.864,
+"O",
+"OW.",
+"loud"
+],
+[
+8.584,
+9.81,
+"D",
+"So nettles."
+]
+],
+"m": {
+"ow1": 4.344,
+"ow2": 6.464
+},
+"dur": 10.933
+},
+{
+"id": "hat",
+"lines": [
+[
+0.4,
+1.718,
+"M",
+"One bandanna."
+],
+[
+2.038,
+3.862,
+"M",
+"Two waters. One lighter."
+],
+[
+4.182,
+5.5,
+"M",
+"And Geoffrey."
+],
+[
+8.02,
+10.147,
+"V",
+"At last. A head."
+],
+[
+10.467,
+11.693,
+"N",
+"It's heavy."
+],
+[
+12.013,
+14.396,
+"V",
+"That's responsibility."
+],
+[
+15.016,
+17.024,
+"M",
+"I name you Captain Acid Hat.",
+"loud"
+],
+[
+17.344,
+18.84,
+"V",
+"I accept."
+],
+[
+19.16,
+20.524,
+"N",
+"Who said that?"
+],
+[
+20.844,
+22.024,
+"O",
+"Said what?"
+],
+[
+22.744,
+23.991,
+"V",
+"Onward!"
+],
+[
+24.311,
+25.353,
+"N",
+"ONWARD!",
+"loud"
+]
+],
+"m": {
+"on": 6.12,
+"wake": 7.02
+},
+"dur": 26.4
+},
+{
+"id": "leap",
+"lines": [
+[
+0.6,
+2.146,
+"V",
+"Leap, men!"
+],
+[
+2.466,
+3.646,
+"D",
+"And women."
+],
+[
+3.966,
+5.933,
+"V",
+"Leap, everyone!"
+]
+],
+"m": {
+"leap": 6.253
+},
+"dur": 9.067
+},
+{
+"id": "cabin",
+"lines": [
+[
+1.0,
+2.594,
+"N",
+"It doesn't like us."
+],
+[
+2.914,
+5.557,
+"V",
+"Nonsense. Wipe your feet."
+],
+[
+6.777,
+7.865,
+"O",
+"A telly!"
+],
+[
+8.185,
+9.687,
+"D",
+"There's no power."
+],
+[
+10.007,
+11.785,
+"O",
+"I'm watching it anyway."
+],
+[
+13.105,
+14.607,
+"N",
+"There's a riddle."
+],
+[
+14.927,
+17.993,
+"N",
+"\"A man is sinking in quicksand. What does he need?\""
+],
+[
+18.313,
+19.355,
+"D",
+"A rope?"
+],
+[
+19.675,
+20.947,
+"O",
+"Slower sand."
+],
+[
+21.267,
+22.629,
+"V",
+"A captain."
+]
+],
+"m": {
+"inside": 5.877,
+"note": 12.605
+},
+"dur": 23.867
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "NINETY MINUTES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "bluff",
+"lines": [
+[
+0.6,
+2.148,
+"D",
+"Is that ready yet?"
+],
+[
+2.468,
+3.786,
+"M",
+"It's a craft."
+],
+[
+4.506,
+7.158,
+"M",
+"What if we only see a slice of everything?"
+],
+[
+7.478,
+9.21,
+"O",
+"What's the rest of it?"
+],
+[
+9.53,
+10.756,
+"M",
+"Also rocks."
+],
+[
+11.676,
+13.04,
+"D",
+"Nev. Your arm."
+],
+[
+14.66,
+15.978,
+"N",
+"Just the one."
+],
+[
+16.798,
+18.196,
+"V",
+"Soak me."
+],
+[
+18.516,
+19.788,
+"N",
+"Captain, no."
+],
+[
+20.108,
+23.421,
+"V",
+"I was a bandanna once. I can be one again."
+]
+],
+"m": {
+"arm": 13.36
+},
+"dur": 24.367
+},
+{
+"id": "sleeve",
+"lines": [
+[
+2.7,
+6.184,
+"V",
+"Captain Acid Sleeve, reporting for duty."
+]
+],
+"m": {
+"dunk": 0,
+"wrap": 1.4
+},
+"dur": 7.333
+},
+{
+"id": "cabin2",
+"lines": [
+[
+0.8,
+2.256,
+"N",
+"It likes us now."
+],
+[
+2.576,
+4.666,
+"V",
+"You wiped your feet."
+],
+[
+5.186,
+6.734,
+"D",
+"Leave them a note."
+],
+[
+8.354,
+9.856,
+"D",
+"What did you put?"
+],
+[
+10.176,
+11.724,
+"N",
+"\"Bring sun cream.\""
+]
+],
+"m": {
+"write": 7.054
+},
+"dur": 12.867
+},
+{
+"id": "nude",
+"lines": [
+[
+4.2,
+5.38,
+"B",
+"Afternoon!"
+],
+[
+6.3,
+8.078,
+"D",
+"Where are his trousers?"
+],
+[
+12.598,
+14.836,
+"O",
+"Has it been a nude beach all day?"
+],
+[
+15.156,
+16.382,
+"B",
+"Since 1974."
+],
+[
+17.502,
+19.372,
+"M",
+"Nobody looked at my rock."
+],
+[
+20.192,
+23.014,
+"V",
+"I've been naked this whole time."
+],
+[
+23.834,
+24.876,
+"N",
+"Onward?"
+],
+[
+25.496,
+26.743,
+"V",
+"Onward!"
+]
+],
+"m": {
+"see": 2.6,
+"pan": 8.698,
+"sign": 11.098,
+"off": 25.196
+},
+"dur": 28.767
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]
