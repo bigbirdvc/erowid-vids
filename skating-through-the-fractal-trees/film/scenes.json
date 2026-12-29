@@ -1,0 +1,382 @@
+[
+{
+"id": "open",
+"lines": [
+[
+1.6,
+3.731,
+"V",
+"Welcome back to Big Big Letters!"
+],
+[
+4.051,
+6.018,
+"V",
+"Sam's had an interesting Saturday."
+],
+[
+6.338,
+7.84,
+"S",
+"Is this my house?"
+],
+[
+8.36,
+10.043,
+"V",
+"Three words. No clue."
+],
+[
+10.363,
+12.049,
+"S",
+"Can I phone a friend?"
+],
+[
+12.369,
+13.932,
+"V",
+"You went on your own, Sam."
+],
+[
+14.552,
+16.01,
+"V",
+"Let's see how that went!"
+]
+],
+"m": {
+"lights": 0.4,
+"spin": 16.33
+},
+"dur": 17.933
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "HALF PAST TEN",
+"lines": [],
+"m": {}
+},
+{
+"id": "home",
+"lines": [
+[
+0.6,
+2.562,
+"S",
+"One tab. Four hundred mics."
+],
+[
+2.882,
+4.522,
+"S",
+"That's a strong one."
+],
+[
+5.342,
+6.342,
+"F",
+"..."
+],
+[
+6.962,
+8.464,
+"S",
+"You're in charge."
+],
+[
+10.084,
+14.275,
+"V",
+"He also took three other things we can't show on daytime television."
+]
+],
+"m": {
+"take": 8.784
+},
+"dur": 15.2
+},
+{
+"id": "glide",
+"lines": [
+[
+4.6,
+6.516,
+"S",
+"The trees are doing maths."
+],
+[
+11.436,
+12.571,
+"V",
+"And that's an A!"
+]
+],
+"m": {
+"roll": 0,
+"fr": 7.036,
+"letA": 12.891
+},
+"dur": 13.9
+},
+{
+"id": "web",
+"lines": [
+[
+3.2,
+4.2,
+"S",
+"Sorry."
+],
+[
+4.52,
+6.712,
+"P",
+"No, it's fine. I'll start again."
+],
+[
+7.432,
+8.577,
+"V",
+"There's an E!"
+]
+],
+"m": {
+"run": 0.4,
+"splat": 2.2,
+"letE": 8.897
+},
+"dur": 9.9
+},
+{
+"id": "hill",
+"lines": [
+[
+0.6,
+1.688,
+"X",
+"OPEN UP!",
+"loud"
+],
+[
+3.708,
+5.026,
+"S",
+"Are you high?"
+],
+[
+5.346,
+6.346,
+"X",
+"WHAT?",
+"loud"
+],
+[
+9.466,
+10.554,
+"X",
+"Are YOU?"
+],
+[
+11.474,
+13.666,
+"S",
+"Why are you shouting at a house?"
+],
+[
+13.986,
+16.086,
+"X",
+"It's MY house. I'm locked out."
+],
+[
+16.806,
+18.124,
+"S",
+"That's worse."
+],
+[
+18.744,
+20.22,
+"V",
+"Ooh. That's a whole word."
+]
+],
+"m": {
+"roll2": 2.308,
+"fall": 6.666,
+"letY": 20.54
+},
+"dur": 21.567
+},
+{
+"id": "camp",
+"lines": [
+[
+0.7,
+2.432,
+"S",
+"I name this Base Camp."
+],
+[
+2.752,
+3.752,
+"Q",
+"Coo."
+],
+[
+4.372,
+5.874,
+"S",
+"Is that my blood?"
+],
+[
+6.194,
+7.194,
+"Q",
+"Coo."
+],
+[
+7.514,
+9.476,
+"S",
+"Good. I thought it was his."
+]
+],
+"m": {},
+"dur": 10.5
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "FORTY-FIVE MINUTES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "pie",
+"lines": [
+[
+1.0,
+2.41,
+"S",
+"It's still pie."
+]
+],
+"m": {
+"drop": 3.33,
+"sleep": 4.93
+},
+"dur": 6.333
+},
+{
+"id": "studio",
+"lines": [
+[
+0.8,
+2.268,
+"V",
+"Sam! One letter short."
+],
+[
+2.588,
+4.166,
+"V",
+"Would you like to buy a vowel?"
+],
+[
+4.886,
+6.756,
+"S",
+"I'd like to buy... Green."
+],
+[
+7.876,
+9.589,
+"V",
+"Green isn't a vowel, Sam."
+],
+[
+9.909,
+11.457,
+"S",
+"It's the best one."
+],
+[
+14.177,
+15.785,
+"V",
+"...The judges say yes."
+],
+[
+18.505,
+19.769,
+"V",
+"Can you solve it?"
+],
+[
+20.589,
+22.183,
+"S",
+"Are... you... high?"
+],
+[
+23.203,
+24.784,
+"V",
+"I'm a game show, Sam."
+],
+[
+25.604,
+26.908,
+"V",
+"But that's correct!"
+],
+[
+29.628,
+31.028,
+"V",
+"You've won a plaster!"
+]
+],
+"m": {
+"lights": 0,
+"check": 12.677,
+"green": 16.105,
+"win": 27.228
+},
+"dur": 32.167
+},
+{
+"id": "wake",
+"lines": [
+[
+0.7,
+1.7,
+"S",
+"Ow."
+],
+[
+3.02,
+4.02,
+"F",
+"Green."
+]
+],
+"m": {},
+"dur": 5.567
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]
