@@ -1,0 +1,15 @@
+[
+{"id":"open","dur":7.3,"lines":[[0.5,2.1,"M","Don't answer the door."],[2.4,4.0,"G","I'm twenty-six, Mum."]]},
+{"id":"title","dur":3.4,"lines":[]},
+{"id":"deck","dur":12.6,"lines":[[0.9,2.6,"G","Today, I look inward."],[5.5,7.2,"G","Big day for both of us."],[8.8,10.4,"F","Can we have our ball back?"],[11.5,12.4,"F","Cheers!"]]},
+{"id":"card1","dur":1.2,"card":"AN HOUR LATER","lines":[]},
+{"id":"deck2","dur":14.8,"lines":[[0.5,1.9,"G","Inward's shut."],[4.3,6.0,"G","The grass is breathing."],[6.7,7.9,"G","Good for it."],[8.6,10.4,"G","Are you always this orange?"],[11.9,13.5,"G","I'll just rest my eyes."]]},
+{"id":"shapes","dur":16.4,"lines":[[0.8,1.9,"G","Oh. Hello."],[2.4,4.2,"G","Are you dancing at me?"],[4.6,5.6,"S","With you."],[6.0,7.3,"G","I don't dance."],[9.2,10.7,"G","THIS IS MY SONG."],[12.2,13.3,"S","Last song."],[13.8,15.2,"G","What's after that?"]]},
+{"id":"void","dur":52.0,"lines":[[1.0,1.9,"G","Hello?"],[8.2,10.2,"G","I'm not supposed to answer the door."],[10.5,12.9,"C","That's all right. It's open."],[13.6,15.9,"C","Are you coming in, or staying?"],[16.3,17.5,"G","What's in there?"],[17.9,19.3,"C","Everything."],[19.7,21.0,"G","What's out here?"],[21.4,24.4,"C","Also everything. Smaller portions."],[26.4,27.5,"G","That's not mine."],[27.8,29.7,"C","It's everyone's now."],[30.2,31.7,"G","Can I just look?"],[32.0,34.5,"C","You can. But it's one way."],[35.2,36.8,"G","It's really lovely."],[38.6,40.4,"G","Dee snorts when she laughs."],[40.8,42.9,"C","We have laughing in here."],[43.3,44.5,"G","Does it snort?"],[46.2,47.2,"C","No."],[47.7,49.1,"G","I'll stay, then."],[49.4,51.8,"C","Lovely. Mind the chair."]]},
+{"id":"back","dur":10.0,"lines":[[3.2,4.4,"G","Still here."],[5.5,7.1,"F","Can we have our ball back?"],[8.5,9.5,"G","No."]]},
+{"id":"chat","dur":22.6,"lines":[[0.7,2.2,"G","I met a door today."],[2.7,3.5,"D","k"],[4.0,5.8,"G","It was made of everything."],[6.3,8.0,"D","did u get bin bags"],[8.5,10.1,"G","It asked me to go in."],[10.5,11.7,"D","did u go in"],[12.1,12.9,"G","No."],[13.3,14.2,"D","why not"],[14.9,16.7,"G","Because of you.",1],[17.2,19.0,"G","I didn't have shoes on."],[21.1,22.3,"D","lol"]]},
+{"id":"den","dur":12.0,"lines":[[0.5,2.0,"B","You met THE DOOR?"],[2.3,3.2,"G","A door."],[3.6,4.9,"B","What was inside?"],[5.3,6.4,"G","Everything."],[7.0,8.2,"B","Even snacks?"],[9.6,10.9,"G","I didn't ask."]]},
+{"id":"card2","dur":1.2,"card":"THAT EVENING","lines":[]},
+{"id":"eve","dur":16.6,"lines":[[0.6,2.5,"M","Anyone come to the door?"],[2.9,4.4,"G","Other way round."],[4.8,5.7,"M","What?"],[6.0,7.0,"G","Night, Mum."],[9.4,11.0,"C","They did ask."],[14.5,15.7,"F","Finally."]]},
+{"id":"end","dur":4.6,"lines":[]}
+]
