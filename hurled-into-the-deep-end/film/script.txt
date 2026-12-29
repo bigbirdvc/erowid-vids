@@ -1,0 +1,134 @@
+voice V bf_emma 0.95 0.97
+# open
+~0.6
+S: One drop, in a glass of water.
+S: Shared between everyone.
+~0.2
+K: One drop? For seven of us?
+S: It's a big drop.
+~0.2
+@sip 1.3
+H: Lovely. Hint of tap.
+~0.7
+# title
+~3.4
+## c1 FORTY MINUTES LATER
+# floor
+~0.5
+K: Is the carpet doing something?
+S: It's a carpet.
+K: It's doing carpet REALLY well.
+~0.3
+C: Oh, here we go.
+@c1 0.5
+C: Notes of... elbow.
+H: What's he doing?
+S: He's tasting it.
+~0.5
+C: Long finish.
+~0.8
+# review
+~0.4
+H: Has everyone tried this cushion?
+K: No. Is it good?
+H: Five stars. Soft. Listens.
+~0.3
+@orb 0.4
+K: I recommend the orb.
+S: That's a lampshade.
+K: Four stars, then.
+~0.4
+H: Avoid the door.
+K: What's wrong with it?
+H: You end up somewhere else.
+~0.8
+# fern
+@push 1.5
+K: What about the fern?
+~0.3
+@wake 1.2
+V: Go on, then.
+~0.2
+K: Five stars.
+V: Group of four. Loud. One of them licked me.
+~0.4
+C: Peppery.
+~0.3
+V: Two stars.
+~0.9
+# time
+~0.8
+K: How long have we been lying here?
+S: Forty minutes.
+~0.6
+K: Forty minutes since when?
+~1.1
+S: ...Since forty minutes ago.
+~0.4
+H: That checks out.
+~0.7
+# honey
+@drop 1.7
+K: I'm in the deep end.
+H: Of what?
+K: Honey.
+~0.3
+C: Ah. A single-flower honey.
+C: And now the mind goes. There it goes.
+@mind 1.4
+C: Very clean exit.
+~0.8
+# park
+~0.8
+H: How many suns do we normally have?
+S: One.
+H: Is it a special occasion?
+~0.4
+@bike 2.2
+K: Bicycles are incredible.
+C: Bold. Two wheels. Quite round.
+~0.5
+@polite 0.2
+S: Act normal.
+@normal 1.9
+# music
+~0.6
+C: Now. Everybody sit.
+@needle 1.0
+@swell 9.5
+K: Thank you for that.
+C: I didn't make it.
+K: Thank you anyway.
+~0.8
+# postcard
+~0.5
+K: Look at this little man.
+H: What's he doing?
+K: Waiting.
+~0.4
+K: I hope someone's nice to him.
+~0.5
+@wave 1.2
+## c2 TEN P.M.
+# pasta
+~0.6
+S: Dinner.
+~0.3
+@fork 1.0
+C: Hmm.
+~0.6
+C: Pasta.
+~0.6
+S: Just pasta?
+C: Just pasta.
+~0.5
+K: It's worn off.
+~0.6
+@fern2 0.9
+V: They stayed all day.
+V: Wiped their feet. Thanked the carpet.
+~0.3
+V: Three stars.
+~1.3
+# end
+~4.8
