@@ -1,0 +1,128 @@
+voice V bf_emma 0.9 0.94
+# open
+~1.0
+V: I'm up early today. Nobody ever looks.
+~0.3
+M: Hundred and fifty mics for you.
+M: A hundred for me.
+S: Why do you get less?
+M: Somebody has to find the door.
+@take 1.2
+~0.5
+# title
+~3.0
+## c1 TWENTY MINUTES LATER
+# names
+~0.7
+S: Feel anything?
+M: No.
+@kick 1.4
+S: Me neither.
+@laugh 1.8
+M: What's funny?
+S: NOTHING!^
+~0.4
+S: My name's got really heavy.
+M: Put it down, then.
+@drop 1.8
+M: So what do I call you?
+S: You.
+M: Me?
+S: No. You.
+~0.5
+V: This took them an hour.
+~0.5
+# melon
+@eat 2.1
+S: I can taste RED.
+M: It's all over You.
+S: It's all over YOU.
+~0.3
+@neigh 1.2
+N: Everything all right in there?
+S: We got hungry.
+N: ...Who was it?
+~0.4
+M: Another half each. Then we stop.
+~0.7
+## c2 ABOUT NOW O'CLOCK
+# ball
+~0.5
+S: Let's go to the beach!
+M: We need the ball.
+@s1 1.4
+S: What are we looking for?
+M: ...The beach.
+@s3 1.4
+S: Got everything?
+M: Everything.
+@out 1.4
+V: They were so close.
+~0.4
+# walk
+~0.5
+M: You've got no shoes on.
+S: The ground wants to meet me.
+~0.6
+S: The ground is a LOT.
+~0.3
+N: Wobble hum Thursday, bin?
+S: You too!
+~0.4
+@dog 1.2
+D: WOOF!^
+S: He just wants to be free.
+D: I want a sausage.*
+S: He gets it.
+~0.3
+S: Can I have your shoes?
+~0.6
+# beach
+~1.2
+S: Love everyone.
+M: Write that down.
+S: The sand is just small beach.
+M: Don't write that down.
+@wade 2.0
+M: How deep is it?
+S: Knees.
+@wade2 1.6
+S: Still knees.
+~0.5
+@dunk 3.1
+S: Too much sea.
+~0.7
+# moon
+~1.0
+S: Found the ball!
+M: That's the Moon.
+S: Who KICKED it?
+~0.5
+V: Oh! You looked up.
+S: Is it lonely up there?
+~0.3
+V: The sea visits. Twice a day.
+S: What's your name?
+V: I haven't got one. People just say, the Moon.
+~0.6
+S: You can be You.
+~0.8
+V: Me?
+~1.6
+# pizza
+@knock 0.9
+P: Pizza. Name for the order?
+S: You.
+P: Me?
+M: No. You.
+~0.6
+P: I have had SUCH a long night.
+~0.3
+P: Is this your ball?
+~0.3
+B: THE BALL!^
+~0.4
+V: Is anybody eating that last slice?
+~1.0
+# end
+~5.2

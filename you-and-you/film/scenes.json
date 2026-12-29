@@ -1,0 +1,511 @@
+[
+{
+"id": "open",
+"lines": [
+[
+1.0,
+3.9,
+"V",
+"I'm up early today. Nobody ever looks."
+],
+[
+4.52,
+6.666,
+"M",
+"Hundred and fifty mics for you."
+],
+[
+6.986,
+8.488,
+"M",
+"A hundred for me."
+],
+[
+8.808,
+10.448,
+"S",
+"Why do you get less?"
+],
+[
+10.768,
+12.868,
+"M",
+"Somebody has to find the door."
+]
+],
+"m": {
+"take": 13.188
+},
+"dur": 14.9
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.0
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "TWENTY MINUTES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "names",
+"lines": [
+[
+0.7,
+2.064,
+"S",
+"Feel anything?"
+],
+[
+2.384,
+3.384,
+"M",
+"No."
+],
+[
+5.104,
+6.33,
+"S",
+"Me neither."
+],
+[
+8.45,
+9.768,
+"M",
+"What's funny?"
+],
+[
+10.088,
+11.176,
+"S",
+"NOTHING!",
+"loud"
+],
+[
+11.896,
+13.858,
+"S",
+"My name's got really heavy."
+],
+[
+14.178,
+15.726,
+"M",
+"Put it down, then."
+],
+[
+17.846,
+19.578,
+"M",
+"So what do I call you?"
+],
+[
+19.898,
+20.898,
+"S",
+"You."
+],
+[
+21.218,
+22.218,
+"M",
+"Me?"
+],
+[
+22.538,
+23.626,
+"S",
+"No. You."
+],
+[
+24.446,
+26.417,
+"V",
+"This took them an hour."
+]
+],
+"m": {
+"kick": 3.704,
+"laugh": 6.65,
+"drop": 16.046
+},
+"dur": 27.267
+},
+{
+"id": "melon",
+"lines": [
+[
+2.1,
+3.556,
+"S",
+"I can taste RED."
+],
+[
+3.876,
+5.424,
+"M",
+"It's all over You."
+],
+[
+5.744,
+7.292,
+"S",
+"It's all over YOU."
+],
+[
+9.112,
+11.212,
+"N",
+"Everything all right in there?"
+],
+[
+11.532,
+12.896,
+"S",
+"We got hungry."
+],
+[
+13.216,
+14.58,
+"N",
+"...Who was it?"
+],
+[
+15.3,
+17.492,
+"M",
+"Another half each. Then we stop."
+]
+],
+"m": {
+"eat": 0,
+"neigh": 7.912
+},
+"dur": 18.533
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "ABOUT NOW O'CLOCK",
+"lines": [],
+"m": {}
+},
+{
+"id": "ball",
+"lines": [
+[
+0.5,
+2.232,
+"S",
+"Let's go to the beach!"
+],
+[
+2.552,
+4.054,
+"M",
+"We need the ball."
+],
+[
+5.774,
+7.598,
+"S",
+"What are we looking for?"
+],
+[
+7.918,
+9.236,
+"M",
+"...The beach."
+],
+[
+10.956,
+12.366,
+"S",
+"Got everything?"
+],
+[
+12.686,
+13.912,
+"M",
+"Everything."
+],
+[
+15.632,
+17.357,
+"V",
+"They were so close."
+]
+],
+"m": {
+"s1": 4.374,
+"s3": 9.556,
+"out": 14.232
+},
+"dur": 18.1
+},
+{
+"id": "walk",
+"lines": [
+[
+0.5,
+2.278,
+"M",
+"You've got no shoes on."
+],
+[
+2.598,
+4.606,
+"S",
+"The ground wants to meet me."
+],
+[
+5.526,
+7.166,
+"S",
+"The ground is a LOT."
+],
+[
+7.786,
+9.656,
+"N",
+"Wobble hum Thursday, bin?"
+],
+[
+9.976,
+11.064,
+"S",
+"You too!"
+],
+[
+12.984,
+13.984,
+"D",
+"WOOF!",
+"loud"
+],
+[
+14.304,
+16.174,
+"S",
+"He just wants to be free."
+],
+[
+16.494,
+17.996,
+"D",
+"I want a sausage.",
+1
+],
+[
+18.316,
+19.542,
+"S",
+"He gets it."
+],
+[
+20.162,
+21.894,
+"S",
+"Can I have your shoes?"
+]
+],
+"m": {
+"dog": 11.784
+},
+"dur": 22.833
+},
+{
+"id": "beach",
+"lines": [
+[
+1.2,
+2.564,
+"S",
+"Love everyone."
+],
+[
+2.884,
+4.34,
+"M",
+"Write that down."
+],
+[
+4.66,
+6.714,
+"S",
+"The sand is just small beach."
+],
+[
+7.034,
+8.766,
+"M",
+"Don't write that down."
+],
+[
+11.086,
+12.496,
+"M",
+"How deep is it?"
+],
+[
+12.816,
+13.816,
+"S",
+"Knees."
+],
+[
+15.736,
+17.008,
+"S",
+"Still knees."
+],
+[
+20.928,
+22.246,
+"S",
+"Too much sea."
+]
+],
+"m": {
+"wade": 9.086,
+"wade2": 14.136,
+"dunk": 17.828
+},
+"dur": 23.267
+},
+{
+"id": "moon",
+"lines": [
+[
+1.0,
+2.41,
+"S",
+"Found the ball!"
+],
+[
+2.73,
+4.186,
+"M",
+"That's the Moon."
+],
+[
+4.506,
+5.87,
+"S",
+"Who KICKED it?"
+],
+[
+6.69,
+8.446,
+"V",
+"Oh! You looked up."
+],
+[
+8.766,
+10.498,
+"S",
+"Is it lonely up there?"
+],
+[
+11.118,
+13.38,
+"V",
+"The sea visits. Twice a day."
+],
+[
+13.7,
+15.202,
+"S",
+"What's your name?"
+],
+[
+15.522,
+18.579,
+"V",
+"I haven't got one. People just say, the Moon."
+],
+[
+19.499,
+20.909,
+"S",
+"You can be You."
+],
+[
+22.029,
+23.075,
+"V",
+"Me?"
+]
+],
+"m": {},
+"dur": 25.0
+},
+{
+"id": "pizza",
+"lines": [
+[
+0.9,
+2.816,
+"P",
+"Pizza. Name for the order?"
+],
+[
+3.136,
+4.136,
+"S",
+"You."
+],
+[
+4.456,
+5.456,
+"P",
+"Me?"
+],
+[
+5.776,
+6.864,
+"M",
+"No. You."
+],
+[
+7.784,
+9.838,
+"P",
+"I have had SUCH a long night."
+],
+[
+10.458,
+12.006,
+"P",
+"Is this your ball?"
+],
+[
+12.626,
+13.76,
+"B",
+"THE BALL!",
+"loud"
+],
+[
+14.48,
+17.216,
+"V",
+"Is anybody eating that last slice?"
+]
+],
+"m": {
+"knock": 0
+},
+"dur": 18.567
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.2
+}
+]
