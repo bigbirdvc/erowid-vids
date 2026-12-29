@@ -33,6 +33,8 @@ A code-drawn cartoon sitcom: puppets on a 1280x720 canvas, filmed to 1080p MP4 a
 - `assets/render.py`, `assets/join.sh`: filming and joining.
 
 ## Making a new film
+In the erowid-vids repo, use its `kit/` folder and `CLAUDE.md` instead of steps 1 to 4 and 7 to 8. The steps below work anywhere.
+
 1. Copy `assets/*` and `example/*` into one working folder. Read `scenes.js` before writing new scenes.
 2. Write `scenes.json` first and total the lengths. Allow a bubble at least 0.9 s, plus about 0.05 s per character.
 3. Rewrite `scenes.js`. Add characters in `CAST`; add new sets as functions. Keep the `T0`, `card` and `frame` code at the end of the file.

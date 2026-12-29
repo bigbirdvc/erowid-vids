@@ -26,6 +26,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 - `<film>/watch.mp4`, `<film>/poster.jpg`: the 1080p film the page plays, and its picture.
 - `zeesersow/Zeesersow.mp4`: the full-quality master. The other films' masters are over GitHub's 100 MB limit, so they aren't here.
 - `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
+- `kit/`: the shared engine, sound library and scripts that new films start from.
 - `.claude/skills/erowid1design/`: the animation style as a Claude skill.
 
 ## Adding a film
@@ -43,13 +44,17 @@ ffmpeg -i Film.mp4 -c:v libx264 -crf 25 -maxrate 2400k -bufsize 5M -pix_fmt yuv4
 Needs ffmpeg and Python with `playwright` (plus `playwright install chromium`), `numpy`, `scipy` and `soundfile`.
 
 ```sh
-cd pink-snow/film
-python3 audio.py                          # sound.wav and env.json (mouth movement)
-python3 render.py stills piano:14 snow:13 # quick look: sheet.jpg
-python3 render.py film tab title card1    # list every scene id in scenes.json
+cd galaxy-quest/film
+python3 gen.py script.txt                  # only if the words changed: scenes.json and voice clips
+python3 audio.py                           # sound.wav and env.json (mouth movement)
+python3 look.py                            # a picture of every line, in /tmp/look_N.jpg
+python3 render.py stills paint:4 hands:9   # or chosen moments: sheet.jpg
+python3 render.py film open title c1       # list every scene id in scenes.json
 bash join.sh ../../Film.mp4
 ```
 
-`voice.py` is only needed to change the voiced character's lines. It needs `kokoro-onnx` and its model files.
+`gen.py` needs `kokoro-onnx` and its model files; the folder is set at the top of the script. `script.txt` is one line per bubble (`S: Hello.`), with `^` at the end for a shout, `*` for a thought, `~0.6` for a pause and `@name 1.2` for a named moment that the scenes and soundtrack can use.
+
+The five oldest films (Zeesersow to Nutmeg) have no `script.txt` or `look.py`: their words are in `scenes.json` and `voice.py`.
 
 Lettering: Lilita One, under the licence in `assets/lilita-one-LICENSE.txt`.
