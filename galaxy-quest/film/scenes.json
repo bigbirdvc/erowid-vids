@@ -1,0 +1,352 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.6,
+1.734,
+"M",
+"One each."
+],
+[
+2.054,
+3.602,
+"B",
+"I barely know you."
+],
+[
+3.922,
+4.964,
+"M",
+"I'm Mo."
+],
+[
+5.284,
+6.51,
+"B",
+"That helps."
+],
+[
+7.03,
+8.992,
+"K",
+"And another at half eleven."
+],
+[
+9.512,
+11.336,
+"W",
+"What if I lose my shoes?"
+],
+[
+11.656,
+13.296,
+"D",
+"You're wearing them."
+]
+],
+"m": {
+"eat": 13.816
+},
+"dur": 15.733
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "HALF PAST ELEVEN",
+"lines": [],
+"m": {}
+},
+{
+"id": "campus",
+"lines": [
+[
+0.8,
+2.578,
+"M",
+"These glow in the dark."
+],
+[
+5.298,
+6.846,
+"K",
+"Those are bubbles."
+],
+[
+7.166,
+8.852,
+"M",
+"It's not dark enough."
+],
+[
+9.472,
+11.296,
+"W",
+"How dark do you NEED it?"
+]
+],
+"m": {
+"blow": 2.898
+},
+"dur": 12.233
+},
+{
+"id": "dark",
+"lines": [
+[
+1.2,
+2.886,
+"W",
+"I can't see my hands."
+],
+[
+3.206,
+4.662,
+"K",
+"Are these yours?"
+],
+[
+4.982,
+5.982,
+"W",
+"No."
+],
+[
+6.302,
+7.942,
+"D",
+"Then whose are they?"
+],
+[
+11.562,
+13.846,
+"M",
+"Now everybody hold out your hands."
+],
+[
+14.166,
+15.392,
+"D",
+"Is it safe?"
+],
+[
+15.712,
+17.536,
+"M",
+"I read the whole bottle."
+]
+],
+"m": {
+"crack": 8.962,
+"pour": 17.856
+},
+"dur": 20.467
+},
+{
+"id": "hands",
+"lines": [
+[
+2.8,
+4.875,
+"V",
+"Hello! Up here! Down here!"
+],
+[
+5.395,
+6.759,
+"B",
+"Who said that?"
+],
+[
+7.079,
+8.971,
+"V",
+"We live in your hand."
+],
+[
+9.291,
+11.225,
+"V",
+"Which way up are we?"
+],
+[
+11.545,
+12.679,
+"B",
+"This way."
+],
+[
+12.999,
+15.083,
+"V",
+"Ohh. That explains a lot."
+],
+[
+15.803,
+17.807,
+"V",
+"Are you the universe?"
+],
+[
+18.127,
+19.721,
+"B",
+"I'm an art student."
+],
+[
+20.541,
+22.619,
+"V",
+"We've been calling you Thumb."
+],
+[
+23.239,
+24.239,
+"B",
+"Hi."
+],
+[
+24.559,
+25.994,
+"V",
+"Hi, Thumb."
+],
+[
+26.614,
+28.436,
+"V",
+"Please don't clap."
+]
+],
+"m": {
+"push": 0.4
+},
+"dur": 29.667
+},
+{
+"id": "paint",
+"lines": [
+[
+6.2,
+7.702,
+"K",
+"We've made a sky."
+],
+[
+8.022,
+9.432,
+"W",
+"Can we keep it?"
+]
+],
+"m": {
+"paint": 0
+},
+"dur": 10.367
+},
+{
+"id": "creek",
+"lines": [
+[
+0.8,
+2.578,
+"M",
+"Right. Wash your hands."
+],
+[
+3.798,
+5.255,
+"V",
+"Is it time?"
+],
+[
+5.575,
+6.893,
+"B",
+"I'm so sorry."
+],
+[
+7.513,
+9.864,
+"V",
+"Is there anything else out there?"
+],
+[
+15.184,
+16.235,
+"V",
+"Oh."
+],
+[
+16.855,
+18.956,
+"V",
+"Oh, there's LOADS of it."
+],
+[
+21.876,
+23.01,
+"W",
+"My shoes."
+]
+],
+"m": {
+"let": 10.584,
+"shoes": 20.076
+},
+"dur": 23.933
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "TWO DAYS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "grad",
+"lines": [
+[
+0.7,
+2.156,
+"E",
+"Congratulations!"
+],
+[
+4.876,
+6.7,
+"K",
+"Why aren't you clapping?"
+],
+[
+7.82,
+9.322,
+"B",
+"People live here."
+],
+[
+12.042,
+13.493,
+"V",
+"Thanks, Thumb."
+]
+],
+"m": {
+"clap": 2.476,
+"look": 10.042
+},
+"dur": 15.433
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]

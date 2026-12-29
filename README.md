@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Based on |
 |---|---|---|
+| [Galaxy Quest](https://bigbirdvc.github.io/erowid-vids/galaxy-quest/) | 2:19 | ["Galaxy Quest" by Baz](https://erowid.org/experiences/exp.php?ID=96732) |
 | [Cars Are So Loud and Unfortunate](https://bigbirdvc.github.io/erowid-vids/cars-are-so-loud-and-unfortunate/) | 2:29 | ["Cars Are So Loud and Unfortunate" by Psycho-not](https://erowid.org/experiences/exp.php?ID=66912) |
 | [It Can Be Whatever I Want It to Be](https://bigbirdvc.github.io/erowid-vids/it-can-be-whatever-i-want-it-to-be/) | 2:43 | ["It Can Be Whatever I Want It to Be" by triptacular](https://erowid.org/experiences/exp.php?ID=88486) |
 | [Captain Acid Hat](https://bigbirdvc.github.io/erowid-vids/captain-acid-hat/) | 2:59 | ["Captain Acid Hat's Amazing Acid Aventure" by Mister Weever](https://erowid.org/experiences/exp.php?ID=74690) |

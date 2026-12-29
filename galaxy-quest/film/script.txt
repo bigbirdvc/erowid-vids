@@ -1,0 +1,97 @@
+voice V bf_lily 0.92 1.12
+# open
+~0.6
+M: One each.
+B: I barely know you.
+M: I'm Mo.
+B: That helps.
+~0.2
+K: And another at half eleven.
+~0.2
+W: What if I lose my shoes?
+D: You're wearing them.
+~0.2
+@eat 1.5
+~0.4
+# title
+~3.4
+## c1 HALF PAST ELEVEN
+# campus
+~0.8
+M: These glow in the dark.
+@blow 2.0
+~0.4
+K: Those are bubbles.
+M: It's not dark enough.
+~0.3
+W: How dark do you NEED it?
+~0.6
+# dark
+~1.2
+W: I can't see my hands.
+K: Are these yours?
+W: No.
+D: Then whose are they?
+~0.7
+@crack 2.6
+M: Now everybody hold out your hands.
+D: Is it safe?
+M: I read the whole bottle.
+@pour 2.6
+# hands
+~0.4
+@push 2.4
+V: Hello! Up here! Down here!
+~0.2
+B: Who said that?
+V: We live in your hand.
+V: Which way up are we?
+B: This way.
+V: Ohh. That explains a lot.
+~0.4
+V: Are you the universe?
+B: I'm an art student.
+~0.5
+V: We've been calling you Thumb.
+~0.3
+B: Hi.
+V: Hi, Thumb.
+~0.3
+V: Please don't clap.
+~0.9
+# paint
+@paint 6.2
+K: We've made a sky.
+W: Can we keep it?
+~0.6
+# creek
+~0.8
+M: Right. Wash your hands.
+~0.9
+V: Is it time?
+B: I'm so sorry.
+~0.3
+V: Is there anything else out there?
+~0.4
+@let 4.6
+V: Oh.
+~0.3
+V: Oh, there's LOADS of it.
+~0.8
+@shoes 1.8
+W: My shoes.
+~0.6
+## c2 TWO DAYS LATER
+# grad
+~0.7
+E: Congratulations!
+@clap 2.4
+K: Why aren't you clapping?
+~0.8
+B: People live here.
+~0.4
+@look 2.0
+V: Thanks, Thumb.
+~1.6
+# end
+~4.8
