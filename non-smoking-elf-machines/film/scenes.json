@@ -1,0 +1,358 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.462,
+"B",
+"That was my last one. Ever."
+],
+[
+2.782,
+4.744,
+"T",
+"You said that on Wednesday."
+],
+[
+5.064,
+6.842,
+"B",
+"Wednesday was practice."
+],
+[
+7.462,
+9.516,
+"C",
+"Three grams each. In the tea."
+],
+[
+9.836,
+11.384,
+"B",
+"Why is mine chewy?"
+],
+[
+13.204,
+16.408,
+"C",
+"Keep your eyes OPEN. They get you when they're closed."
+],
+[
+16.728,
+17.862,
+"B",
+"Who does?"
+],
+[
+18.182,
+20.42,
+"C",
+"One threw a LIGHTNING BOLT at me."
+],
+[
+21.14,
+22.826,
+"S",
+"He'd been rude to it."
+]
+],
+"m": {
+"drink": 11.704
+},
+"dur": 23.467
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "TWENTY MINUTES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "shadow",
+"lines": [
+[
+1.1,
+2.832,
+"S",
+"LOOK at those shadows."
+],
+[
+3.752,
+5.898,
+"B",
+"It's official. I am FEELING it."
+],
+[
+6.218,
+7.72,
+"B",
+"I'm going to bed."
+],
+[
+8.04,
+9.22,
+"C",
+"Eyes OPEN!",
+"loud"
+]
+],
+"m": {},
+"dur": 9.867
+},
+{
+"id": "bed",
+"lines": [
+[
+2.0,
+4.181,
+"V",
+"You can relax now, chief."
+],
+[
+4.501,
+5.865,
+"B",
+"Who said that?"
+],
+[
+6.185,
+8.354,
+"V",
+"It's only your stomach."
+],
+[
+11.474,
+12.838,
+"B",
+"Are you elves?"
+],
+[
+13.158,
+15.58,
+"V",
+"Elf machines. We do nights."
+]
+],
+"m": {
+"shut": 1.0,
+"lights": 8.874
+},
+"dur": 16.433
+},
+{
+"id": "smoke",
+"lines": [
+[
+0.4,
+1.988,
+"V",
+"Is this yours?"
+],
+[
+4.108,
+5.702,
+"B",
+"That's a cigarette."
+],
+[
+6.022,
+8.835,
+"V",
+"That's thirty-six thousand cigarettes."
+],
+[
+9.455,
+10.871,
+"V",
+"We counted."
+],
+[
+11.891,
+14.083,
+"B",
+"In my defence, I was on a break."
+],
+[
+14.403,
+17.0,
+"V",
+"You were on a break for ten years."
+]
+],
+"m": {
+"roll": 2.308
+},
+"dur": 17.933
+},
+{
+"id": "paint",
+"lines": [
+[
+0.4,
+1.994,
+"B",
+"What are you doing?"
+],
+[
+2.314,
+3.522,
+"V",
+"Painting."
+],
+[
+3.842,
+5.206,
+"B",
+"I'M a painter."
+],
+[
+5.526,
+7.552,
+"V",
+"We know. You missed a bit."
+],
+[
+13.072,
+14.896,
+"B",
+"Look at that cutting in."
+],
+[
+15.216,
+17.05,
+"V",
+"It's all in the wrist."
+]
+],
+"m": {
+"paint": 7.872
+},
+"dur": 17.8
+},
+{
+"id": "wrap",
+"lines": [
+[
+0.4,
+3.012,
+"V",
+"Hold still. We'll take it from here."
+],
+[
+6.532,
+7.758,
+"B",
+"I'm a baby."
+],
+[
+8.078,
+10.402,
+"V",
+"You're a non-smoking baby."
+],
+[
+11.422,
+12.97,
+"B",
+"What do I owe you?"
+],
+[
+13.29,
+15.548,
+"V",
+"Nothing. We're keeping these."
+]
+],
+"m": {
+"wrap": 3.332,
+"away": 15.868
+},
+"dur": 18.3
+},
+{
+"id": "back",
+"lines": [
+[
+0.6,
+2.148,
+"T",
+"Are you all right?"
+],
+[
+2.468,
+3.832,
+"B",
+"I'm brand new."
+],
+[
+4.152,
+5.654,
+"C",
+"Did they GET you?"
+],
+[
+5.974,
+8.028,
+"B",
+"They did the skirting boards."
+],
+[
+9.548,
+11.832,
+"C",
+"They threw a LIGHTNING BOLT at me!"
+]
+],
+"m": {},
+"dur": 12.667
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "THE NEXT MORNING",
+"lines": [],
+"m": {}
+},
+{
+"id": "step",
+"lines": [
+[
+2.8,
+3.819,
+"V",
+"No."
+],
+[
+6.239,
+7.239,
+"T",
+"Tea?"
+],
+[
+7.559,
+8.831,
+"B",
+"Is it chewy?"
+]
+],
+"m": {
+"open2": 1.0,
+"shut2": 4.839
+},
+"dur": 10.467
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Non-Smoking Elf Machines](https://bigbirdvc.github.io/erowid-vids/non-smoking-elf-machines/) | 2:18 | Magic Mushrooms | ["Non-Smoking Elf Machines Will Cure Cancer" by Biff Wheatly](https://erowid.org/experiences/exp.php?ID=7910) |
 | [You & You](https://bigbirdvc.github.io/erowid-vids/you-and-you/) | 2:59 | LSD | ["A Spiritual Bliss" by Shinty](https://erowid.org/experiences/exp.php?ID=104856) |
 | [Probability Alteration](https://bigbirdvc.github.io/erowid-vids/probability-alteration/) | 2:42 | LSD | ["Acidception" by ATP](https://erowid.org/experiences/exp.php?ID=96331) |
 | [Skating Through the Fractal Trees](https://bigbirdvc.github.io/erowid-vids/skating-through-the-fractal-trees/) | 2:24 | LSD | ["Skating Through the Fractal Trees" by Anonymous](https://erowid.org/experiences/exp.php?ID=101195) |
