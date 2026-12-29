@@ -1,0 +1,391 @@
+[
+{
+"id": "open",
+"lines": [
+[
+1.5,
+4.381,
+"V",
+"Emergency line. What's the emergency?"
+],
+[
+4.701,
+6.433,
+"N",
+"Have you got a minute?"
+],
+[
+6.753,
+7.98,
+"V",
+"I'm a phone."
+],
+[
+8.7,
+10.708,
+"N",
+"So. It started with one tab."
+]
+],
+"m": {
+"press": 0.5
+},
+"dur": 11.633
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "park",
+"lines": [
+[
+0.6,
+2.194,
+"S",
+"One tab. Take half."
+],
+[
+2.514,
+4.292,
+"N",
+"How long till it works?"
+],
+[
+4.612,
+5.976,
+"S",
+"About an hour."
+],
+[
+7.896,
+9.674,
+"S",
+"That was the whole one."
+],
+[
+9.994,
+11.404,
+"N",
+"I heard \"half\"."
+]
+],
+"m": {
+"whole": 6.496
+},
+"dur": 12.433
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "AN HOUR LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "river",
+"lines": [
+[
+0.8,
+2.072,
+"N",
+"Nobody move."
+],
+[
+4.992,
+6.678,
+"N",
+"Monkey. Sniper rifle."
+],
+[
+6.998,
+8.316,
+"S",
+"That's a log."
+],
+[
+8.636,
+10.92,
+"N",
+"That's what he WANTS you to think."
+],
+[
+13.44,
+14.44,
+"K",
+"Eek."
+],
+[
+15.36,
+17.184,
+"N",
+"The moss is on his side."
+]
+],
+"m": {
+"monkey": 2.592,
+"blink": 11.64
+},
+"dur": 18.333
+},
+{
+"id": "call1",
+"lines": [
+[
+0.4,
+2.129,
+"V",
+"Is the monkey still there?"
+],
+[
+2.449,
+3.859,
+"N",
+"He's a log now."
+],
+[
+4.179,
+5.829,
+"V",
+"So he's calmed down."
+]
+],
+"m": {},
+"dur": 6.867
+},
+{
+"id": "egg",
+"lines": [
+[
+0.7,
+2.524,
+"N",
+"I don't think it's real."
+],
+[
+2.844,
+4.07,
+"S",
+"What isn't?"
+],
+[
+4.39,
+6.26,
+"N",
+"Acid. I think it's sales."
+],
+[
+6.98,
+8.574,
+"B",
+"Do you want an egg?"
+],
+[
+11.594,
+13.05,
+"N",
+"What does it do?"
+],
+[
+13.37,
+14.918,
+"B",
+"It changes colour."
+],
+[
+15.838,
+17.524,
+"N",
+"How much for the egg?"
+],
+[
+17.844,
+19.024,
+"B",
+"It's free."
+],
+[
+19.344,
+21.168,
+"N",
+"That's how they GET you."
+]
+],
+"m": {
+"egg": 9.194
+},
+"dur": 22.3
+},
+{
+"id": "atoms",
+"lines": [
+[
+0.6,
+1.918,
+"N",
+"So I'm atoms."
+],
+[
+3.838,
+5.34,
+"N",
+"And you're atoms."
+],
+[
+7.06,
+8.7,
+"N",
+"And the egg's atoms."
+],
+[
+11.62,
+13.352,
+"N",
+"It's just one big egg."
+]
+],
+"m": {
+"at1": 2.238,
+"at2": 5.66,
+"at3": 9.02
+},
+"dur": 14.6
+},
+{
+"id": "call2",
+"lines": [
+[
+0.4,
+1.58,
+"N",
+"Cigarette?"
+],
+[
+2.4,
+3.627,
+"V",
+"I'm a phone."
+],
+[
+3.947,
+5.219,
+"N",
+"More for me."
+],
+[
+5.939,
+7.756,
+"V",
+"You could just hold the egg."
+],
+[
+9.076,
+10.992,
+"N",
+"You're quite good at this."
+],
+[
+11.312,
+13.431,
+"V",
+"It's mostly cats in trees."
+]
+],
+"m": {},
+"dur": 14.367
+},
+{
+"id": "kick",
+"lines": [
+[
+0.5,
+2.278,
+"N",
+"I did kick you earlier."
+],
+[
+4.198,
+5.395,
+"V",
+"I remember."
+],
+[
+6.215,
+8.315,
+"N",
+"I'm sorry. It was destruction."
+],
+[
+8.635,
+10.855,
+"V",
+"What if you'd used it to make something?"
+],
+[
+13.375,
+14.555,
+"N",
+"Like what?"
+],
+[
+14.875,
+16.595,
+"V",
+"I don't know. A bench."
+]
+],
+"m": {
+"kick": 2.598,
+"think": 11.975
+},
+"dur": 17.733
+},
+{
+"id": "bench",
+"lines": [
+[
+5.0,
+6.0,
+"N",
+"Ta-da."
+],
+[
+6.72,
+8.52,
+"V",
+"So what's the emergency?"
+],
+[
+9.74,
+11.978,
+"N",
+"Oh. No. I'm having a lovely time."
+],
+[
+12.798,
+14.182,
+"V",
+"Glad to hear it."
+],
+[
+16.902,
+17.902,
+"K",
+"Eek."
+]
+],
+"m": {
+"build": 0,
+"mon2": 15.102
+},
+"dur": 19.133
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]

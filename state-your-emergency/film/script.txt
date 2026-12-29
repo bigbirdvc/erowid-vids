@@ -1,0 +1,109 @@
+voice V am_michael 1.0 1.0
+# open
+~0.5
+@press 1.0
+V: Emergency line. What's the emergency?
+N: Have you got a minute?
+V: I'm a phone.
+~0.4
+N: So. It started with one tab.
+~0.6
+# title
+~3.4
+# park
+~0.6
+S: One tab. Take half.
+N: How long till it works?
+S: About an hour.
+~0.2
+@whole 1.4
+S: That was the whole one.
+N: I heard "half".
+~0.7
+## c1 AN HOUR LATER
+# river
+~0.8
+N: Nobody move.
+~0.2
+@monkey 2.4
+N: Monkey. Sniper rifle.
+S: That's a log.
+N: That's what he WANTS you to think.
+~0.4
+@blink 1.8
+K: Eek.
+~0.6
+N: The moss is on his side.
+~0.8
+# call1
+~0.4
+V: Is the monkey still there?
+N: He's a log now.
+V: So he's calmed down.
+~0.7
+# egg
+~0.7
+N: I don't think it's real.
+S: What isn't?
+N: Acid. I think it's sales.
+~0.4
+B: Do you want an egg?
+~0.3
+@egg 2.4
+N: What does it do?
+B: It changes colour.
+~0.6
+N: How much for the egg?
+B: It's free.
+N: That's how they GET you.
+~0.8
+# atoms
+~0.6
+N: So I'm atoms.
+@at1 1.6
+N: And you're atoms.
+@at2 1.4
+N: And the egg's atoms.
+@at3 2.6
+N: It's just one big egg.
+~0.9
+# call2
+~0.4
+N: Cigarette?
+~0.5
+V: I'm a phone.
+N: More for me.
+~0.4
+V: You could just hold the egg.
+~1.0
+N: You're quite good at this.
+V: It's mostly cats in trees.
+~0.6
+# kick
+~0.5
+N: I did kick you earlier.
+@kick 1.6
+V: I remember.
+~0.5
+N: I'm sorry. It was destruction.
+V: What if you'd used it to make something?
+~0.8
+@think 1.4
+N: Like what?
+V: I don't know. A bench.
+~0.8
+# bench
+@build 5.0
+N: Ta-da.
+~0.4
+V: So what's the emergency?
+~0.9
+N: Oh. No. I'm having a lovely time.
+~0.5
+V: Glad to hear it.
+~0.6
+@mon2 1.8
+K: Eek.
+~0.9
+# end
+~4.8
