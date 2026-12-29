@@ -13,6 +13,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 - `films.json`: the list of films, in the order the homepage shows them.
 - `build.py`: makes the homepage and every watch page from that list. `site.css` styles them.
 - `<film>/watch.mp4`, `<film>/poster.jpg`: the 1080p film the page plays, and its picture.
+- `zeesersow/Zeesersow.mp4`: the full-quality master. Pink Snow's is over GitHub's 100 MB limit, so it isn't here.
 - `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
 - `.claude/skills/erowid1design/`: the animation style as a Claude skill.
 
