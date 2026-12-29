@@ -1,0 +1,401 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.6,
+2.102,
+"P",
+"What did we pack?"
+],
+[
+2.422,
+3.648,
+"L",
+"Headphones."
+],
+[
+3.968,
+5.148,
+"P",
+"And water?"
+],
+[
+6.068,
+7.432,
+"L",
+"...Headphones."
+],
+[
+8.152,
+9.654,
+"P",
+"Which one's mine?"
+],
+[
+9.974,
+11.522,
+"L",
+"Red one. One each."
+],
+[
+11.842,
+13.298,
+"P",
+"It's on a sweet."
+],
+[
+13.618,
+15.074,
+"L",
+"It's a sour one."
+]
+],
+"m": {
+"eat": 15.394
+},
+"dur": 17.6
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "ONE HOUR LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "toad",
+"lines": [
+[
+0.7,
+2.11,
+"P",
+"Is that a toad?"
+],
+[
+2.43,
+3.794,
+"L",
+"That's a rock."
+],
+[
+4.114,
+5.34,
+"P",
+"It blinked."
+],
+[
+5.66,
+7.116,
+"L",
+"Rocks can blink."
+],
+[
+8.636,
+10.065,
+"V",
+"I'm a toad."
+],
+[
+10.885,
+12.709,
+"L",
+"What if there's no toad?"
+],
+[
+13.029,
+14.761,
+"P",
+"What if there's no US?"
+],
+[
+15.381,
+16.903,
+"V",
+"There's a toad."
+],
+[
+17.723,
+19.731,
+"L",
+"Do you want it to be a toad?"
+],
+[
+20.051,
+22.013,
+"P",
+"I just want it to be happy."
+],
+[
+22.733,
+24.063,
+"V",
+"I'm fine."
+]
+],
+"m": {
+"push": 7.836
+},
+"dur": 25.2
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "THREE MILES LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "walk",
+"lines": [
+[
+1.0,
+2.778,
+"P",
+"How far have we walked?"
+],
+[
+3.098,
+4.232,
+"L",
+"Forwards."
+],
+[
+4.952,
+6.638,
+"P",
+"The path's breathing."
+],
+[
+6.958,
+8.598,
+"L",
+"It's had a long day."
+],
+[
+9.218,
+10.577,
+"V",
+"Slow down."
+]
+],
+"m": {},
+"dur": 11.7
+},
+{
+"id": "reunion",
+"lines": [
+[
+1.6,
+3.424,
+"G",
+"Which side are you from?"
+],
+[
+4.044,
+5.224,
+"P",
+"The woods."
+],
+[
+5.544,
+7.046,
+"G",
+"Oh! Derek's side."
+],
+[
+8.666,
+10.812,
+"G",
+"You've got your grandad's eyes."
+],
+[
+11.132,
+12.91,
+"L",
+"Does he need them back?"
+],
+[
+13.83,
+15.792,
+"G",
+"Everybody in for the photo!"
+]
+],
+"m": {
+"banner": 0,
+"plate": 7.666,
+"flash": 16.112
+},
+"dur": 18.633
+},
+{
+"id": "road",
+"lines": [
+[
+4.2,
+5.702,
+"L",
+"Cars are so loud."
+],
+[
+6.722,
+8.178,
+"L",
+"And unfortunate."
+],
+[
+13.198,
+15.206,
+"P",
+"They never asked to be cars."
+],
+[
+15.826,
+17.65,
+"C",
+"I don't even like roads."
+],
+[
+17.97,
+19.794,
+"P",
+"It's all right, big lad."
+]
+],
+"m": {
+"zoom1": 0.8,
+"zoom2": 1.8,
+"zoom3": 2.8,
+"bang": 9.798,
+"horn": 20.614
+},
+"dur": 21.833
+},
+{
+"id": "market",
+"lines": [
+[
+0.5,
+1.726,
+"P",
+"What is it?"
+],
+[
+2.046,
+3.272,
+"L",
+"Wheatgrass."
+],
+[
+4.692,
+6.056,
+"P",
+"That's a lawn."
+],
+[
+8.476,
+10.53,
+"P",
+"Where's the wind coming from?"
+],
+[
+13.05,
+14.92,
+"P",
+"She's got it in a bottle."
+]
+],
+"m": {
+"drink": 3.592,
+"whoo": 6.876,
+"blow": 11.05
+},
+"dur": 16.067
+},
+{
+"id": "clouds",
+"lines": [
+[
+0.7,
+2.57,
+"P",
+"Hi, Mum. Nothing's wrong."
+],
+[
+2.89,
+5.082,
+"P",
+"I just think cars are very loud."
+],
+[
+5.702,
+7.112,
+"U",
+"Have you eaten?"
+],
+[
+7.432,
+8.474,
+"P",
+"A lawn."
+],
+[
+9.494,
+11.824,
+"L",
+"Do you think there was ever a toad?"
+],
+[
+12.744,
+13.924,
+"P",
+"I hope so."
+],
+[
+14.944,
+16.321,
+"V",
+"Eight miles."
+],
+[
+16.941,
+19.087,
+"V",
+"I have walked eight miles."
+],
+[
+19.907,
+21.685,
+"L",
+"Did you hear something?"
+],
+[
+22.005,
+23.369,
+"P",
+"It's the wind."
+],
+[
+24.289,
+25.747,
+"V",
+"Unbelievable."
+]
+],
+"m": {},
+"dur": 27.3
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]
