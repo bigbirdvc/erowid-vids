@@ -1,0 +1,387 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.508,
+"W",
+"Six of us. Six little piles."
+],
+[
+2.828,
+4.56,
+"D",
+"How much is in a pile?"
+],
+[
+4.88,
+6.658,
+"E",
+"Three and a half grams."
+],
+[
+6.978,
+8.71,
+"D",
+"Is that a lot of pile?"
+],
+[
+10.33,
+11.832,
+"M",
+"Back in a minute."
+]
+],
+"m": {
+"eat": 9.03,
+"go": 12.152
+},
+"dur": 14.067
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "river",
+"lines": [
+[
+0.8,
+2.394,
+"Z",
+"Something's coming."
+],
+[
+2.714,
+3.986,
+"E",
+"Is it a hat?"
+],
+[
+5.306,
+6.808,
+"Z",
+"It's a TARANTULA!",
+"loud"
+],
+[
+7.628,
+9.084,
+"D",
+"Is it all right?"
+],
+[
+9.704,
+11.114,
+"T",
+"Lovely in here.",
+1
+],
+[
+13.034,
+14.72,
+"W",
+"Has anyone seen Mark?"
+]
+],
+"m": {
+"spid": 4.306,
+"by": 11.434
+},
+"dur": 15.567
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "A MILE LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "baby",
+"lines": [
+[
+0.6,
+2.24,
+"W",
+"Look. A baby canyon."
+],
+[
+2.56,
+4.43,
+"E",
+"It's only just been born."
+],
+[
+5.05,
+6.368,
+"W",
+"We're GIANTS.",
+"loud"
+],
+[
+9.288,
+10.79,
+"W",
+"We're not giants."
+],
+[
+11.51,
+13.435,
+"V",
+"I was that small once."
+],
+[
+13.755,
+15.119,
+"D",
+"Who said that?"
+],
+[
+15.439,
+16.757,
+"W",
+"Just an echo."
+],
+[
+17.077,
+18.654,
+"V",
+"I'm not an echo."
+],
+[
+19.474,
+20.543,
+"V",
+"Echo."
+]
+],
+"m": {
+"up": 6.688
+},
+"dur": 21.267
+},
+{
+"id": "mars",
+"lines": [
+[
+1.0,
+3.652,
+"C",
+"Could you PLEASE come and talk about Mars?"
+],
+[
+3.972,
+4.972,
+"W",
+"Now?"
+],
+[
+5.292,
+6.564,
+"C",
+"It's URGENT."
+],
+[
+7.184,
+9.606,
+"Z",
+"There are planets. Round OTHER STARS."
+],
+[
+9.926,
+11.428,
+"W",
+"Is Mark with you?"
+],
+[
+12.148,
+14.018,
+"Z",
+"Statistically, somewhere."
+]
+],
+"m": {
+"run": 0
+},
+"dur": 14.767
+},
+{
+"id": "didge",
+"lines": [
+[
+0.4,
+2.776,
+"D",
+"What if nothing goes back to normal?"
+],
+[
+3.096,
+4.644,
+"E",
+"We'll still be us."
+],
+[
+4.964,
+6.788,
+"D",
+"What if I don't like us?"
+],
+[
+7.608,
+8.696,
+"W",
+"Hang on."
+],
+[
+13.416,
+15.12,
+"V",
+"Oh, I know this one."
+],
+[
+21.34,
+22.52,
+"D",
+"I like us."
+]
+],
+"m": {
+"blow": 9.016,
+"duet": 15.44
+},
+"dur": 23.367
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "QUITE DARK",
+"lines": [],
+"m": {}
+},
+{
+"id": "storm",
+"lines": [
+[
+0.8,
+2.118,
+"E",
+"Is that rain?"
+],
+[
+4.238,
+5.28,
+"Z",
+"WOOOOO!",
+"loud"
+],
+[
+7.2,
+8.564,
+"V",
+"Pardon me."
+],
+[
+9.284,
+10.924,
+"C",
+"Wait. Where IS Mark?"
+],
+[
+11.544,
+12.586,
+"W",
+"MAAARK!",
+"loud"
+],
+[
+13.206,
+15.038,
+"V",
+"Mark. Mark. Mark."
+],
+[
+15.358,
+16.538,
+"E",
+"No answer."
+],
+[
+16.858,
+18.44,
+"V",
+"I did my best."
+]
+],
+"m": {
+"bolt": 2.438,
+"bolt2": 5.6
+},
+"dur": 19.167
+},
+{
+"id": "morning",
+"lines": [
+[
+1.6,
+2.688,
+"M",
+"Morning."
+],
+[
+3.308,
+4.948,
+"D",
+"Where have you BEEN?"
+],
+[
+5.268,
+6.448,
+"M",
+"In a bush."
+],
+[
+6.768,
+7.948,
+"Z",
+"All NIGHT?"
+],
+[
+8.268,
+10.092,
+"M",
+"It's a really good bush."
+],
+[
+10.912,
+14.159,
+"V",
+"He told me about Mars. For nine hours."
+],
+[
+14.979,
+16.987,
+"M",
+"Has anyone heard about Mars?"
+],
+[
+17.607,
+18.649,
+"C",
+"HAVE I!",
+"loud"
+]
+],
+"m": {},
+"dur": 20.0
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

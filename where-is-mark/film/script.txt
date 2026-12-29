@@ -1,0 +1,101 @@
+voice V am_fenrir 0.86 0.86
+# open
+~0.5
+W: Six of us. Six little piles.
+D: How much is in a pile?
+E: Three and a half grams.
+D: Is that a lot of pile?
+@eat 1.3
+M: Back in a minute.
+@go 1.7
+~0.2
+# title
+~3.2
+# river
+~0.8
+Z: Something's coming.
+E: Is it a hat?
+@spid 1.0
+Z: It's a TARANTULA!^
+~0.5
+D: Is it all right?
+~0.3
+T: Lovely in here.*
+@by 1.6
+W: Has anyone seen Mark?
+~0.5
+## c1 A MILE LATER
+# baby
+~0.6
+W: Look. A baby canyon.
+E: It's only just been born.
+~0.3
+W: We're GIANTS.^
+@up 2.6
+W: We're not giants.
+~0.4
+V: I was that small once.
+D: Who said that?
+W: Just an echo.
+V: I'm not an echo.
+~0.5
+V: Echo.
+~0.4
+# mars
+@run 1.0
+C: Could you PLEASE come and talk about Mars?
+W: Now?
+C: It's URGENT.
+~0.3
+Z: There are planets. Round OTHER STARS.
+W: Is Mark with you?
+~0.4
+Z: Statistically, somewhere.
+~0.4
+# didge
+~0.4
+D: What if nothing goes back to normal?
+E: We'll still be us.
+D: What if I don't like us?
+~0.5
+W: Hang on.
+@blow 4.4
+V: Oh, I know this one.
+@duet 5.6
+~0.3
+D: I like us.
+~0.5
+## c2 QUITE DARK
+# storm
+~0.8
+E: Is that rain?
+@bolt 1.8
+Z: WOOOOO!^
+@bolt2 1.6
+V: Pardon me.
+~0.4
+C: Wait. Where IS Mark?
+~0.3
+W: MAAARK!^
+~0.3
+V: Mark. Mark. Mark.
+E: No answer.
+V: I did my best.
+~0.4
+# morning
+~1.6
+M: Morning.
+~0.3
+D: Where have you BEEN?
+M: In a bush.
+Z: All NIGHT?
+M: It's a really good bush.
+~0.5
+V: He told me about Mars. For nine hours.
+~0.5
+M: Has anyone heard about Mars?
+~0.3
+C: HAVE I!^
+~1.0
+# end
+~5.0

@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Where Is Mark?](https://bigbirdvc.github.io/erowid-vids/where-is-mark/) | 2:19 | Magic Mushrooms | ["Escalante Dreaming" by Fielding Mellish](https://erowid.org/experiences/exp.php?ID=8253) |
 | [I Get It Now](https://bigbirdvc.github.io/erowid-vids/i-get-it-now/) | 2:27 | Magic Mushrooms | ["Mystery Runes and Medicinal Merriment" by GonzoBlackshirt](https://erowid.org/experiences/exp.php?ID=103502) |
 | [Non-Smoking Elf Machines](https://bigbirdvc.github.io/erowid-vids/non-smoking-elf-machines/) | 2:18 | Magic Mushrooms | ["Non-Smoking Elf Machines Will Cure Cancer" by Biff Wheatly](https://erowid.org/experiences/exp.php?ID=7910) |
 | [You & You](https://bigbirdvc.github.io/erowid-vids/you-and-you/) | 2:59 | LSD | ["A Spiritual Bliss" by Shinty](https://erowid.org/experiences/exp.php?ID=104856) |
