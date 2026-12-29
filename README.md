@@ -2,27 +2,27 @@
 
 Short cartoon films based on trip reports, drawn, animated and scored in code. **[Watch them here](https://bigbirdvc.github.io/erowid-vids/)**.
 
-| Film | Length | Based on |
-|---|---|---|
-| [You & You](https://bigbirdvc.github.io/erowid-vids/you-and-you/) | 2:59 | ["A Spiritual Bliss" by Shinty](https://erowid.org/experiences/exp.php?ID=104856) |
-| [Probability Alteration](https://bigbirdvc.github.io/erowid-vids/probability-alteration/) | 2:42 | ["Acidception" by ATP](https://erowid.org/experiences/exp.php?ID=96331) |
-| [Skating Through the Fractal Trees](https://bigbirdvc.github.io/erowid-vids/skating-through-the-fractal-trees/) | 2:24 | ["Skating Through the Fractal Trees" by Anonymous](https://erowid.org/experiences/exp.php?ID=101195) |
-| [State Your Emergency](https://bigbirdvc.github.io/erowid-vids/state-your-emergency/) | 2:27 | ["Love, Life, Spirit, Completely Reformed" by Mcbibble](https://erowid.org/experiences/exp.php?ID=56654) |
-| [Galaxy Quest](https://bigbirdvc.github.io/erowid-vids/galaxy-quest/) | 2:19 | ["Galaxy Quest" by Baz](https://erowid.org/experiences/exp.php?ID=96732) |
-| [Cars Are So Loud and Unfortunate](https://bigbirdvc.github.io/erowid-vids/cars-are-so-loud-and-unfortunate/) | 2:29 | ["Cars Are So Loud and Unfortunate" by Psycho-not](https://erowid.org/experiences/exp.php?ID=66912) |
-| [It Can Be Whatever I Want It to Be](https://bigbirdvc.github.io/erowid-vids/it-can-be-whatever-i-want-it-to-be/) | 2:43 | ["It Can Be Whatever I Want It to Be" by triptacular](https://erowid.org/experiences/exp.php?ID=88486) |
-| [Captain Acid Hat](https://bigbirdvc.github.io/erowid-vids/captain-acid-hat/) | 2:59 | ["Captain Acid Hat's Amazing Acid Aventure" by Mister Weever](https://erowid.org/experiences/exp.php?ID=74690) |
-| [Hurled Into the Deep End](https://bigbirdvc.github.io/erowid-vids/hurled-into-the-deep-end/) | 2:59 | ["Hurled Into the Deep End" by CognitiveScientist](https://erowid.org/experiences/exp.php?ID=111972) |
-| [Nutmeg](https://bigbirdvc.github.io/erowid-vids/nutmeg/) | 2:57 | ["Into the Ganzfeld" by T. Brown](https://erowid.org/experiences/exp.php?ID=70438) |
-| [Don't Answer the Door](https://bigbirdvc.github.io/erowid-vids/dont-answer-the-door/) | 2:55 | ["The Iridescent Column of Everything" by Brian](https://erowid.org/experiences/exp.php?ID=49772) |
-| [There Is No Why](https://bigbirdvc.github.io/erowid-vids/there-is-no-why/) | 2:54 | ["There is No Why" by Cosmic Muser](https://erowid.org/experiences/exp.php?ID=76483) |
-| [Pink Snow](https://bigbirdvc.github.io/erowid-vids/pink-snow/) | 2:51 | ["My Favorite Trip" by Miranda](https://erowid.org/experiences/exp.php?ID=42014) |
-| [Zeesersow](https://bigbirdvc.github.io/erowid-vids/zeesersow/) | 2:41 | ["Zeesersow" by Kuato](https://erowid.org/experiences/exp.php?ID=57725) |
+| Film | Length | Label | Based on |
+|---|---|---|---|
+| [You & You](https://bigbirdvc.github.io/erowid-vids/you-and-you/) | 2:59 | LSD | ["A Spiritual Bliss" by Shinty](https://erowid.org/experiences/exp.php?ID=104856) |
+| [Probability Alteration](https://bigbirdvc.github.io/erowid-vids/probability-alteration/) | 2:42 | LSD | ["Acidception" by ATP](https://erowid.org/experiences/exp.php?ID=96331) |
+| [Skating Through the Fractal Trees](https://bigbirdvc.github.io/erowid-vids/skating-through-the-fractal-trees/) | 2:24 | LSD | ["Skating Through the Fractal Trees" by Anonymous](https://erowid.org/experiences/exp.php?ID=101195) |
+| [State Your Emergency](https://bigbirdvc.github.io/erowid-vids/state-your-emergency/) | 2:27 | LSD | ["Love, Life, Spirit, Completely Reformed" by Mcbibble](https://erowid.org/experiences/exp.php?ID=56654) |
+| [Galaxy Quest](https://bigbirdvc.github.io/erowid-vids/galaxy-quest/) | 2:19 | LSD | ["Galaxy Quest" by Baz](https://erowid.org/experiences/exp.php?ID=96732) |
+| [Cars Are So Loud and Unfortunate](https://bigbirdvc.github.io/erowid-vids/cars-are-so-loud-and-unfortunate/) | 2:29 | LSD | ["Cars Are So Loud and Unfortunate" by Psycho-not](https://erowid.org/experiences/exp.php?ID=66912) |
+| [It Can Be Whatever I Want It to Be](https://bigbirdvc.github.io/erowid-vids/it-can-be-whatever-i-want-it-to-be/) | 2:43 | LSD | ["It Can Be Whatever I Want It to Be" by triptacular](https://erowid.org/experiences/exp.php?ID=88486) |
+| [Captain Acid Hat](https://bigbirdvc.github.io/erowid-vids/captain-acid-hat/) | 2:59 | LSD | ["Captain Acid Hat's Amazing Acid Aventure" by Mister Weever](https://erowid.org/experiences/exp.php?ID=74690) |
+| [Hurled Into the Deep End](https://bigbirdvc.github.io/erowid-vids/hurled-into-the-deep-end/) | 2:59 | LSD | ["Hurled Into the Deep End" by CognitiveScientist](https://erowid.org/experiences/exp.php?ID=111972) |
+| [Nutmeg](https://bigbirdvc.github.io/erowid-vids/nutmeg/) | 2:57 | LSD | ["Into the Ganzfeld" by T. Brown](https://erowid.org/experiences/exp.php?ID=70438) |
+| [Don't Answer the Door](https://bigbirdvc.github.io/erowid-vids/dont-answer-the-door/) | 2:55 | LSD | ["The Iridescent Column of Everything" by Brian](https://erowid.org/experiences/exp.php?ID=49772) |
+| [There Is No Why](https://bigbirdvc.github.io/erowid-vids/there-is-no-why/) | 2:54 | LSD | ["There is No Why" by Cosmic Muser](https://erowid.org/experiences/exp.php?ID=76483) |
+| [Pink Snow](https://bigbirdvc.github.io/erowid-vids/pink-snow/) | 2:51 | LSD | ["My Favorite Trip" by Miranda](https://erowid.org/experiences/exp.php?ID=42014) |
+| [Zeesersow](https://bigbirdvc.github.io/erowid-vids/zeesersow/) | 2:41 | LSD | ["Zeesersow" by Kuato](https://erowid.org/experiences/exp.php?ID=57725) |
 
 Reports used with permission. Dialogue is invented. Made independently, not by Erowid.
 
 ## What's here
-- `films.json`: the list of films, in the order the homepage shows them.
+- `films.json`: the list of films, in the order the homepage shows them. `drug` is the label on each film, and what the homepage's dropdown filters by.
 - `build.py`: makes the homepage and every watch page from that list. `site.css` styles them.
 - `<film>/watch.mp4`, `<film>/poster.jpg`: the 1080p film the page plays, and its picture.
 - `zeesersow/Zeesersow.mp4`: the full-quality master. The other films' masters are over GitHub's 100 MB limit, so they aren't here.

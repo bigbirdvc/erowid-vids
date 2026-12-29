@@ -4,10 +4,10 @@ import sys,base64,json,subprocess,time,os
 from playwright.sync_api import sync_playwright
 D=os.path.dirname(os.path.abspath(__file__));r=lambda f:open(f if os.path.exists(f) else os.path.join(D,f)).read()
 FONT=base64.b64encode(open(D+'/lilita-one.woff2','rb').read()).decode()
-SC=json.loads(r('scenes.json'));env=r('env.json') if os.path.exists('env.json') else 'null'
+SC=json.loads(r('scenes.json'));MU=r('mush.js') if os.path.exists(D+'/mush.js') else '';env=r('env.json') if os.path.exists('env.json') else 'null'
 def page(p):
     pg=p.chromium.launch().new_page();pg.on('pageerror',lambda e:print('ERR',e));pg.on('console',lambda m:print(m.text));pg.set_content('<canvas id=c width=1920 height=1080></canvas>')
-    pg.evaluate('async()=>{const f=new FontFace("Lilita One","url(data:font/woff2;base64,'+FONT+')");await f.load();document.fonts.add(f);const cv=document.getElementById("c"),SCENES='+json.dumps(SC)+',ENV='+env+';\n'+r('engine.js')+r('common.js')+r('scenes.js')+'\nwindow.fr=(id,t,q)=>{frame(id,t);return cv.toDataURL("image/jpeg",q).split(",")[1]}}')
+    pg.evaluate('async()=>{const f=new FontFace("Lilita One","url(data:font/woff2;base64,'+FONT+')");await f.load();document.fonts.add(f);const cv=document.getElementById("c"),SCENES='+json.dumps(SC)+',ENV='+env+';\n'+r('engine.js')+r('common.js')+MU+r('scenes.js')+(';for(const k in F)F[k].grade=F[k].grade||WARM;' if MU else '')+'\nwindow.fr=(id,t,q)=>{frame(id,t);return cv.toDataURL("image/jpeg",q).split(",")[1]}}')
     return pg
 with sync_playwright() as p:
     pg=page(p)

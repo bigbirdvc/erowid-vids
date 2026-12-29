@@ -64,7 +64,7 @@ const endcard=(t,o)=>{const x=o.x||470;at(x,150,-.02+.008*S(t*3),1,()=>{const L=
 /* ---------- filming ---------- */
 let T0=0;SCENES.forEach(s=>{s.t0=T0;T0+=s.dur});
 let CARDC='#ffcf33',CARDB=ink;
-const card=(t,tx)=>{const k=Math.floor(t*10);fill(CARDB);at(640,360,-.03+.012*S(k*9),(1+.03*Math.exp(-t*8))*Math.min(1,17/tx.length),()=>big(tx,124,CARDC))};
+const card=(t,tx)=>{if(window.CARD)return window.CARD(t,tx);const k=Math.floor(t*10);fill(CARDB);at(640,360,-.03+.012*S(k*9),(1+.03*Math.exp(-t*8))*Math.min(1,17/tx.length),()=>big(tx,124,CARDC))};
 // lowers the camera for a whole shot when a bubble in it would cover the speaker's face
 // every drawing starts from the cast as first defined, so nothing a scene changes can leak into another
 let CAST0=null,RESET=null;const fresh=()=>{if(!CAST0)CAST0=Object.fromEntries(Object.entries(CAST).map(([k,v])=>[k,{...v}]));for(const k in CAST)delete CAST[k];for(const k in CAST0)CAST[k]={...CAST0[k]};INK=0;if(RESET)RESET();g.globalAlpha=1};
