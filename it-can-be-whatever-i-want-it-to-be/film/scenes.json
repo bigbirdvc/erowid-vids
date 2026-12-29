@@ -1,0 +1,432 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+1.772,
+"N",
+"One tab now."
+],
+[
+2.092,
+3.87,
+"B",
+"And one at half eleven."
+],
+[
+4.19,
+5.738,
+"N",
+"That's a schedule."
+],
+[
+6.358,
+8.09,
+"B",
+"Aren't you having one?"
+],
+[
+8.41,
+9.682,
+"N",
+"I'm driving."
+],
+[
+11.602,
+13.288,
+"B",
+"You're a good friend."
+]
+],
+"m": {
+"take": 10.202
+},
+"dur": 14.233
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.4
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "HALF PAST ELEVEN",
+"lines": [],
+"m": {}
+},
+{
+"id": "show",
+"lines": [
+[
+3.2,
+5.208,
+"B",
+"THE BASS IS HOLDING MY HAND.",
+"loud"
+],
+[
+5.528,
+6.528,
+"N",
+"WHAT?",
+"loud"
+],
+[
+6.848,
+8.534,
+"B",
+"IT'S VERY RESPECTFUL.",
+"loud"
+],
+[
+11.754,
+13.67,
+"N",
+"When do you want to leave?"
+],
+[
+13.99,
+15.446,
+"B",
+"Time isn't real."
+],
+[
+15.766,
+18.004,
+"N",
+"The car park is. It shuts at two."
+]
+],
+"m": {
+"drop": 0,
+"wob": 9.354
+},
+"dur": 19.033
+},
+{
+"id": "car",
+"lines": [
+[
+0.6,
+2.47,
+"B",
+"I'm sorry you were bored."
+],
+[
+2.79,
+4.108,
+"N",
+"I had crisps."
+],
+[
+4.828,
+6.56,
+"B",
+"Can I put my head out?"
+],
+[
+6.88,
+8.152,
+"N",
+"Go on, then."
+],
+[
+11.072,
+12.252,
+"B",
+"I'm a dog."
+],
+[
+12.572,
+14.12,
+"N",
+"You're a good dog."
+]
+],
+"m": {
+"out": 8.472
+},
+"dur": 15.167
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "HOME ALONE",
+"lines": [],
+"m": {}
+},
+{
+"id": "home",
+"lines": [
+[
+4.4,
+6.006,
+"V",
+"Mm. Nice."
+],
+[
+6.726,
+8.32,
+"B",
+"Did you just smile?"
+],
+[
+8.64,
+13.012,
+"V",
+"I'm a poster. I've been smiling since 1971."
+],
+[
+13.732,
+15.188,
+"B",
+"Was it any good?"
+],
+[
+15.508,
+17.125,
+"V",
+"You played one note."
+],
+[
+17.445,
+19.131,
+"B",
+"It was the right one."
+],
+[
+19.951,
+21.717,
+"V",
+"It was significant."
+]
+],
+"m": {
+"bass": 0.8,
+"wake": 3.4
+},
+"dur": 22.867
+},
+{
+"id": "word",
+"lines": [
+[
+0.7,
+1.972,
+"B",
+"Significant."
+],
+[
+2.692,
+4.378,
+"B",
+"Sig... nif... i-cant."
+],
+[
+5.498,
+7.046,
+"B",
+"That's not a word."
+],
+[
+7.366,
+9.257,
+"V",
+"It's in the dictionary."
+],
+[
+11.377,
+12.971,
+"B",
+"So is \"dictionary\"."
+],
+[
+13.691,
+15.377,
+"B",
+"They're all in on it."
+]
+],
+"m": {
+"odd": 4.698,
+"look": 9.877
+},
+"dur": 16.6
+},
+{
+"id": "honey",
+"lines": [
+[
+1.8,
+3.486,
+"B",
+"Honey is significant."
+]
+],
+"m": {
+"hon": 0.3
+},
+"dur": 4.533
+},
+{
+"id": "mirror",
+"lines": [
+[
+2.4,
+3.81,
+"B",
+"Who let him in?"
+],
+[
+4.83,
+6.385,
+"V",
+"That's you, man."
+],
+[
+6.705,
+8.851,
+"B",
+"He looks like he's seen things."
+],
+[
+9.471,
+11.674,
+"V",
+"He's seen a tile floor."
+],
+[
+12.394,
+13.394,
+"B",
+"Hello."
+],
+[
+14.714,
+16.078,
+"B",
+"Oh, he's nice."
+]
+],
+"m": {
+"mir": 0.9,
+"wave": 13.714
+},
+"dur": 17.2
+},
+{
+"id": "draw",
+"lines": [
+[
+0.4,
+2.04,
+"B",
+"I need to draw this."
+],
+[
+5.96,
+7.173,
+"V",
+"What is it?"
+],
+[
+7.493,
+9.823,
+"B",
+"It can be whatever I want it to be."
+],
+[
+10.743,
+12.797,
+"V",
+"It's very black and white."
+],
+[
+13.117,
+14.849,
+"B",
+"I've only got one pen."
+],
+[
+15.569,
+17.485,
+"B",
+"I WISH I HAD SOME COLOURS.",
+"loud"
+]
+],
+"m": {
+"ink": 2.36
+},
+"dur": 18.733
+},
+{
+"id": "dawn",
+"lines": [
+[
+1.0,
+2.0,
+"B",
+"Oh."
+],
+[
+7.52,
+8.93,
+"B",
+"There they are."
+]
+],
+"m": {
+"sun": 2.32
+},
+"dur": 10.167
+},
+{
+"id": "morning",
+"lines": [
+[
+0.7,
+2.064,
+"N",
+"Did you sleep?"
+],
+[
+2.384,
+3.656,
+"B",
+"I drew this."
+],
+[
+5.276,
+6.502,
+"N",
+"What is it?"
+],
+[
+7.622,
+8.894,
+"B",
+"Significant."
+],
+[
+9.814,
+11.824,
+"V",
+"Told you it was a word."
+]
+],
+"m": {
+"show": 4.276
+},
+"dur": 13.167
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]

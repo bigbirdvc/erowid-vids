@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Based on |
 |---|---|---|
+| [It Can Be Whatever I Want It to Be](https://bigbirdvc.github.io/erowid-vids/it-can-be-whatever-i-want-it-to-be/) | 2:43 | ["It Can Be Whatever I Want It to Be" by triptacular](https://erowid.org/experiences/exp.php?ID=88486) |
 | [Captain Acid Hat](https://bigbirdvc.github.io/erowid-vids/captain-acid-hat/) | 2:59 | ["Captain Acid Hat's Amazing Acid Aventure" by Mister Weever](https://erowid.org/experiences/exp.php?ID=74690) |
 | [Hurled Into the Deep End](https://bigbirdvc.github.io/erowid-vids/hurled-into-the-deep-end/) | 2:59 | ["Hurled Into the Deep End" by CognitiveScientist](https://erowid.org/experiences/exp.php?ID=111972) |
 | [Nutmeg](https://bigbirdvc.github.io/erowid-vids/nutmeg/) | 2:57 | ["Into the Ganzfeld" by T. Brown](https://erowid.org/experiences/exp.php?ID=70438) |

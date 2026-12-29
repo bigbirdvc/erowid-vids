@@ -1,0 +1,119 @@
+voice V am_onyx 0.92 0.94
+# open
+~0.5
+N: One tab now.
+B: And one at half eleven.
+N: That's a schedule.
+~0.3
+B: Aren't you having one?
+N: I'm driving.
+~0.2
+@take 1.4
+B: You're a good friend.
+~0.6
+# title
+~3.4
+## c1 HALF PAST ELEVEN
+# show
+@drop 3.2
+B: THE BASS IS HOLDING MY HAND.^
+N: WHAT?^
+B: IT'S VERY RESPECTFUL.^
+~0.5
+@wob 2.4
+N: When do you want to leave?
+B: Time isn't real.
+N: The car park is. It shuts at two.
+~0.7
+# car
+~0.6
+B: I'm sorry you were bored.
+N: I had crisps.
+~0.4
+B: Can I put my head out?
+N: Go on, then.
+@out 2.6
+B: I'm a dog.
+N: You're a good dog.
+~0.7
+## c2 HOME ALONE
+# home
+~0.8
+@bass 2.6
+@wake 1.0
+V: Mm. Nice.
+~0.4
+B: Did you just smile?
+V: I'm a poster. I've been smiling since 1971.
+~0.4
+B: Was it any good?
+V: You played one note.
+B: It was the right one.
+~0.5
+V: It was significant.
+~0.8
+# word
+~0.7
+B: Significant.
+~0.4
+B: Sig... nif... i-cant.
+@odd 0.8
+B: That's not a word.
+V: It's in the dictionary.
+~0.3
+@look 1.5
+B: So is "dictionary".
+~0.4
+B: They're all in on it.
+~0.9
+# honey
+~0.3
+@hon 1.5
+B: Honey is significant.
+~0.7
+# mirror
+~0.9
+@mir 1.5
+B: Who let him in?
+~0.7
+V: That's you, man.
+B: He looks like he's seen things.
+~0.3
+V: He's seen a tile floor.
+~0.4
+B: Hello.
+@wave 1.0
+B: Oh, he's nice.
+~0.8
+# draw
+~0.4
+B: I need to draw this.
+@ink 3.6
+V: What is it?
+B: It can be whatever I want it to be.
+~0.6
+V: It's very black and white.
+B: I've only got one pen.
+~0.4
+B: I WISH I HAD SOME COLOURS.^
+~0.9
+# dawn
+~1.0
+B: Oh.
+@sun 5.2
+B: There they are.
+~0.9
+# morning
+~0.7
+N: Did you sleep?
+B: I drew this.
+~0.3
+@show 1.0
+N: What is it?
+~0.8
+B: Significant.
+~0.6
+V: Told you it was a word.
+~1.0
+# end
+~4.8
