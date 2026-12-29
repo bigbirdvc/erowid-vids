@@ -1,0 +1,115 @@
+voice V am_fenrir 0.95 0.92
+# open
+~0.6
+A: Two o'clock. One hit each.
+J: How was your job interview?
+~0.3
+A: They said they'd ring.
+@take 1.3
+J: So you're available.
+~0.6
+# title
+~3.6
+## c1 ONE HOUR LATER
+# toys
+~0.6
+A: The air's gone squishy.
+J: You can make things out of it.
+@cube 1.6
+A: Cube.
+J: Nice cube.
+~0.2
+@ball 1.5
+J: Ball.
+@throw 3.0
+A: It's HEAVY.
+@build 2.8
+J: Don't lean on the...
+@crash 1.3
+~0.5
+A: That was my best one.
+~0.6
+# show
+@gary 1.6
+V: Giga Gary! Your robot is broken! You cannot win!
+~0.2
+G: THEN I SHALL CHANGE THE ODDS.^
+@pa 0.3
+V: Probability alteration!
+@boom 1.8
+J: Can he do that?
+A: He just did.
+~0.8
+# milk
+~0.5
+J: Is there any milk?
+A: No.
+~0.7
+J: Probability alteration.
+~0.2
+V: Probability alteration!
+@milk 1.4
+A: There's milk.
+~0.6
+J: There was always milk.
+~0.7
+# twenty
+~0.7
+J: It's four twenty.
+A: Do we celebrate?
+~0.3
+J: We're already on something.
+A: So do we still count as stoners?
+~0.8
+V: A philosophical stalemate!
+~0.8
+## c2 HALF PAST FOUR
+# half
+~0.4
+A: Half each. Under the tongue.
+@tongue 1.4
+J: Ith it working?
+A: I'm already up.
+J: I'm coming up on the up.
+~0.3
+# inside
+@out1 5.6
+J: Is that us?
+A: Who's watching THEM?
+@out2 4.4
+V: They are watching themselves!
+~0.6
+J: Turn it off.
+~0.4
+A: What if that turns US off?
+~1.0
+# zed
+~0.9
+Z: I've forgotten how to think properly.
+A: Since when?
+Z: Tuesday.
+~0.4
+A: Probability alteration.
+~0.3
+V: Probability alteration.
+@better 2.0
+Z: Oh. That's much better.
+~0.7
+# ring
+~0.6
+@ring 1.8
+A: It's the job.
+~0.6
+J: Do it.
+~0.3
+V: Probability... alteration.
+@listen 2.4
+A: I got it.
+J: What's the job?
+~0.9
+A: I've no idea.
+~0.5
+V: Next week. He finds out!
+~1.0
+# end
+~4.8
