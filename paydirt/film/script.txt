@@ -1,0 +1,93 @@
+voice V am_onyx 0.88 0.84
+# open
+~0.5
+F: How many's that?
+R: One capsule. Nothing happened.
+R: So, two.
+~0.3
+F: What if they're just slow?
+R: Nothing happened. So, four.
+H: I'm having two of hers.
+~0.3
+F: What if they're just SLOW?
+~0.8
+R: Shall we get our coats?
+# title
+~3.3
+## c1 THREE HOURS LATER
+# floor
+~0.8
+H: Do you feel anything?
+R: No.
+@tree 3.0
+R: They've put a FIELD in.
+~0.3
+H: Are we all right?
+R: The pipes have turned into crystals.
+H: Is that good?
+R: It's very well done.
+~0.4
+R: Is that him? Is that the DJ?
+F: That's a bin.
+@wob 1.6
+# aid
+~0.7
+M: Sit. Sip. Bucket.
+~0.4
+H: Are we in trouble?
+R: No, love.
+H: Why can't we leave?
+R: We've forgotten how feet work.
+~0.4
+H: Are we in trouble?
+R: No, love.
+~0.5
+R: I've ruined everybody's night.
+R: Sorry. Sorry.
+~0.3
+R: Sorry.
+S: No bother.*
+@door 3.0
+V: You say that a lot.
+R: Sorry.
+V: There it is again.
+~0.5
+# feet
+~0.4
+R: FEET!^
+H: Are we in trouble?
+R: No, love. We're dancing.
+~0.4
+# drop
+~0.6
+R: This is my SONG.
+@rise 3.6
+V: Hello, Roz. | Hello... Rozz.
+R: Are you the music?
+V: Mostly the bass.
+~0.5
+R: I don't deserve this.
+V: Nobody checks.
+~0.3
+V: Dance.
+@dance 7.0
+V: Are you sorry?
+R: No.
+V: Louder.
+R: NO!^
+@boom 3.4
+# street
+~0.8
+R: You looked after us.
+F: It was mostly the bucket.
+R: I'm...
+~1.0
+R: Thank you.
+~0.6
+H: Are we in trouble?
+F: No, love.
+~0.4
+V: You were very good.
+~1.4
+# end
+~5.0

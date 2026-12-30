@@ -1,0 +1,387 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+1.956,
+"F",
+"How many's that?"
+],
+[
+2.276,
+4.376,
+"R",
+"One capsule. Nothing happened."
+],
+[
+4.696,
+5.784,
+"R",
+"So, two."
+],
+[
+6.404,
+8.32,
+"F",
+"What if they're just slow?"
+],
+[
+8.64,
+10.602,
+"R",
+"Nothing happened. So, four."
+],
+[
+10.922,
+12.7,
+"H",
+"I'm having two of hers."
+],
+[
+13.32,
+15.236,
+"F",
+"What if they're just SLOW?"
+],
+[
+16.356,
+18.134,
+"R",
+"Shall we get our coats?"
+]
+],
+"m": {},
+"dur": 18.467
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "THREE HOURS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "floor",
+"lines": [
+[
+0.8,
+2.486,
+"H",
+"Do you feel anything?"
+],
+[
+2.806,
+3.806,
+"R",
+"No."
+],
+[
+7.126,
+8.904,
+"R",
+"They've put a FIELD in."
+],
+[
+9.524,
+11.026,
+"H",
+"Are we all right?"
+],
+[
+11.346,
+13.722,
+"R",
+"The pipes have turned into crystals."
+],
+[
+14.042,
+15.36,
+"H",
+"Is that good?"
+],
+[
+15.68,
+17.32,
+"R",
+"It's very well done."
+],
+[
+18.04,
+20.048,
+"R",
+"Is that him? Is that the DJ?"
+],
+[
+20.368,
+21.686,
+"F",
+"That's a bin."
+]
+],
+"m": {
+"tree": 4.126,
+"wob": 22.006
+},
+"dur": 23.633
+},
+{
+"id": "aid",
+"lines": [
+[
+0.7,
+2.202,
+"M",
+"Sit. Sip. Bucket."
+],
+[
+2.922,
+4.47,
+"H",
+"Are we in trouble?"
+],
+[
+4.79,
+5.924,
+"R",
+"No, love."
+],
+[
+6.244,
+7.838,
+"H",
+"Why can't we leave?"
+],
+[
+8.158,
+10.258,
+"R",
+"We've forgotten how feet work."
+],
+[
+10.978,
+12.526,
+"H",
+"Are we in trouble?"
+],
+[
+12.846,
+13.98,
+"R",
+"No, love."
+],
+[
+14.8,
+16.9,
+"R",
+"I've ruined everybody's night."
+],
+[
+17.22,
+18.538,
+"R",
+"Sorry. Sorry."
+],
+[
+19.158,
+20.158,
+"R",
+"Sorry."
+],
+[
+20.478,
+21.658,
+"S",
+"No bother.",
+1
+],
+[
+24.978,
+26.886,
+"V",
+"You say that a lot."
+],
+[
+27.206,
+28.206,
+"R",
+"Sorry."
+],
+[
+28.526,
+30.437,
+"V",
+"There it is again."
+]
+],
+"m": {
+"door": 21.978
+},
+"dur": 31.267
+},
+{
+"id": "feet",
+"lines": [
+[
+0.4,
+1.4,
+"R",
+"FEET!",
+"loud"
+],
+[
+1.72,
+3.268,
+"H",
+"Are we in trouble?"
+],
+[
+3.588,
+5.412,
+"R",
+"No, love. We're dancing."
+]
+],
+"m": {},
+"dur": 6.133
+},
+{
+"id": "drop",
+"lines": [
+[
+0.6,
+2.056,
+"R",
+"This is my SONG."
+],
+[
+5.976,
+7.882,
+"V",
+"Hello, Roz."
+],
+[
+8.202,
+9.75,
+"R",
+"Are you the music?"
+],
+[
+10.07,
+11.959,
+"V",
+"Mostly the bass."
+],
+[
+12.779,
+14.465,
+"R",
+"I don't deserve this."
+],
+[
+14.785,
+16.731,
+"V",
+"Nobody checks."
+],
+[
+17.351,
+18.519,
+"V",
+"Dance."
+],
+[
+25.839,
+27.546,
+"V",
+"Are you sorry?"
+],
+[
+27.866,
+28.866,
+"R",
+"No."
+],
+[
+29.186,
+30.426,
+"V",
+"Louder."
+],
+[
+30.746,
+31.746,
+"R",
+"NO!",
+"loud"
+]
+],
+"m": {
+"rise": 2.376,
+"dance": 18.839,
+"boom": 32.066
+},
+"dur": 35.467
+},
+{
+"id": "street",
+"lines": [
+[
+0.8,
+2.44,
+"R",
+"You looked after us."
+],
+[
+2.76,
+4.63,
+"F",
+"It was mostly the bucket."
+],
+[
+4.95,
+5.95,
+"R",
+"I'm..."
+],
+[
+7.27,
+8.45,
+"R",
+"Thank you."
+],
+[
+9.37,
+10.918,
+"H",
+"Are we in trouble?"
+],
+[
+11.238,
+12.372,
+"F",
+"No, love."
+],
+[
+13.092,
+14.894,
+"V",
+"You were very good."
+]
+],
+"m": {},
+"dur": 16.633
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
