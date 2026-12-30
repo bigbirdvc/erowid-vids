@@ -1,0 +1,104 @@
+voice V bf_emma 0.92 1.14
+# open
+~0.5
+H: What are you having?
+L: Mushrooms. Two and a half grams.
+H: It's quarter to FIVE.
+L: I've waited two months for the right day.
+H: And it's TODAY?
+~0.2
+L: The sun came out.
+@eat 1.2
+## c0 AN HOUR OF TELLY
+# telly
+~0.8
+L: I don't think it's...
+@knock 1.2
+F: Shoes. Coat. OUT.^
+~0.3
+# title
+~3.4
+# path
+~0.8
+L: Was this here yesterday?
+F: The wood?
+~0.4
+L: It's made of PAPER.
+@paper 3.6
+F: Left or right?
+L: Which one's messier?
+F: Left.
+L: Left.
+~0.4
+# dome
+@in 4.2
+L: Oh.
+~0.6
+F: I'll be over here. With my book.
+~0.4
+# vines
+@sink 3.2
+L: Don't wait up.
+~0.9
+V: Excuse me.
+~0.4
+L: Hello.
+V: Just coming through.
+~0.3
+L: I'm normally scared of you.
+V: I'm normally scared of YOU.
+~0.7
+V: Are you new?
+L: I'm part of the wood now.
+V: Lovely. What do you do?
+~0.7
+L: I lie here.
+V: That's most of it.
+~0.4
+# arm
+V: Mind if I cross?
+L: Take your time.
+@cross 5.0
+V: You've got a very long arm.
+L: Thank you.
+@cross2 2.2
+V: Well. This is me.
+~0.3
+L: Where are you going?
+V: Over there.
+L: What's over there?
+~0.4
+V: I'll let you know.
+~0.6
+# lake
+~0.7
+L: Why can't I be a TREE?
+F: You'd miss your dinner.
+@minnow 3.6
+L: The fish are writing something.
+F: What does it say?
+~0.6
+L: "Flies."
+~0.5
+# sky
+~0.6
+F: Too cloudy for a sunset.
+L: Good. I don't need one.
+L: Everything was enough already.
+~0.7
+@glow 4.4
+~0.3
+F: You were saying?
+~0.5
+L: Oh, go ON, then.
+~0.8
+# home
+~0.8
+H: How was it?
+~0.5
+L: I met someone.
+~0.8
+V: Nice place. Which corner's mine?
+~1.4
+# end
+~4.8
