@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Finish Your Sentence](https://bigbirdvc.github.io/erowid-vids/finish-your-sentence/) | 2:00 | Ayahuasca | ["The Teacher" by Sherlockalien](https://erowid.org/experiences/exp.php?ID=56871) |
 | [Are You Normal?](https://bigbirdvc.github.io/erowid-vids/are-you-normal/) | 2:00 | Ayahuasca | ["6 Hours With the Selves" by ShamanicDream](https://erowid.org/experiences/exp.php?ID=69974) |
 | [You Feel Nothing, Huh?](https://bigbirdvc.github.io/erowid-vids/you-feel-nothing-huh/) | 1:47 | Ayahuasca | ["The Illusion of Separation" by Ivan_W](https://erowid.org/experiences/exp.php?ID=109843) |
 | [Did You Get the Mosquito?](https://bigbirdvc.github.io/erowid-vids/did-you-get-the-mosquito/) | 1:40 | Ayahuasca | ["Communion with Spirits" by Hemlock](https://erowid.org/experiences/exp.php?ID=87165) |
