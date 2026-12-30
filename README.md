@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [I Knew It a Second Ago](https://bigbirdvc.github.io/erowid-vids/i-knew-it-a-second-ago/) | 2:06 | Ayahuasca | ["Absolute Knowledge and Understanding" by Vegan](https://erowid.org/experiences/exp.php?ID=55308) |
 | [That's Track Four](https://bigbirdvc.github.io/erowid-vids/thats-track-four/) | 1:53 | Ayahuasca | ["Wild Horses Are After My Spleen!" by crystallinesheen](https://erowid.org/experiences/exp.php?ID=19864) |
 | [The Third Jump](https://bigbirdvc.github.io/erowid-vids/the-third-jump/) | 2:34 | Magic Mushrooms | ["Being Led to the Heart of the Question" by 91](https://erowid.org/experiences/exp.php?ID=17787) |
 | [Textures Are Our Friends](https://bigbirdvc.github.io/erowid-vids/textures-are-our-friends/) | 2:40 | Magic Mushrooms | ["Textures Are Our Friends" by Xmosis](https://erowid.org/experiences/exp.php?ID=106121) |
@@ -49,7 +50,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 Web copy of a finished film:
 
 ```sh
-ffmpeg -i Film.mp4 -c:v libx264 -preset fast -tune animation -crf 30 -maxrate 1000k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart watch.mp4
+ffmpeg -i Film.mp4 -c:v libx264 -preset fast -tune animation -crf 32 -maxrate 780k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart watch.mp4
 ```
 
 ## Remaking a film

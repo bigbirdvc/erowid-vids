@@ -3,7 +3,7 @@ import sys,json,subprocess as sp,os,shutil,glob
 d,slug,master,pt,meta=sys.argv[1:6];meta=json.loads(meta);R='/home/claude/erowid-vids';D='/home/claude/f/'+d;os.chdir(R)
 run=lambda c:sp.run(c,shell=True,check=True)
 run('git pull -q origin main');os.makedirs(f'{slug}/film',exist_ok=True)
-run(f'ffmpeg -nostdin -y -v error -i {D}/{master} -c:v libx264 -preset fast -tune animation -crf 30 -maxrate 1000k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart {slug}/watch.mp4')
+run(f'ffmpeg -nostdin -y -v error -i {D}/{master} -c:v libx264 -preset fast -tune animation -crf 32 -maxrate 780k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart {slug}/watch.mp4')
 run(f'cd {D} && python3 render.py poster {pt} /tmp/po.jpg');run(f'ffmpeg -y -v error -i /tmp/po.jpg -vf scale=1280:-1 -q:v 3 {slug}/poster.jpg')
 for f in ['engine.js','common.js','scenes.js','scenes.json','script.txt','gen.py','snd.py','audio.py','render.py','look.py','join.sh','list.txt','lilita-one.woff2','lilita-one-LICENSE.txt']+[f for f in('mush.js','mush.py','aya.js','aya.py') if os.path.exists(f'{D}/{f}')]+[os.path.basename(x) for x in glob.glob(D+'/v[0-9]*.wav')]:shutil.copy(f'{D}/{f}',f'{slug}/film/{f}')
 s=round(float(sp.check_output(f'ffprobe -v error -show_entries format=duration -of csv=p=0 {slug}/watch.mp4',shell=True)));dur=f'{s//60}:{s%60:02d}'
