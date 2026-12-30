@@ -1,0 +1,80 @@
+voice V bf_emma 0.9 1.0
+# open
+~0.5
+S: This one's called the Strength.
+E: And that one?
+S: That's the Light. A mug each.
+E: It looks like gravy.
+~0.2
+S: Strength first. Then a walk.
+~0.2
+# birds
+~0.8
+S: Have there always been this many birds?
+E: Are the trees walking with us?
+~0.3
+S: They seem to know the way.
+@tweet 1.2
+# title
+~3.2
+# mug
+~0.4
+S: To the Light.
+@drink 1.2
+E: Hold my mug.
+@sick 1.3
+S: You did really well.
+E: I did it on your mum's floor.
+~0.3
+# cats
+~0.8
+S: There's a cat in every window.
+~0.4
+E: That one's a teapot.
+S: It's looking at me, though.
+~0.3
+# creek
+~0.6
+S: I used to be captain of this creek.
+E: How big was the ship?
+S: It was that rock.
+~0.9
+@dog 1.2
+V: Hello.
+S: Are you made of light?
+V: I'm mostly made of dog.
+~0.3
+V: I've brought you a stick.
+S: Can I have it?
+V: No.
+~0.4
+# loo
+@sick2 1.6
+S: That was every bad thing I think about me.
+V: That was great. Leave it there.
+~0.3
+@prince 2.2
+S: I'm a PRINCE.*
+~0.3
+S: I was always a prince.*
+@cut 0.9
+E: You're on the bath mat.
+S: Come and be a princess.
+# stick
+~0.5
+E: I still feel sick.
+S: Are you holding on to it?
+E: How do you mean?
+~0.4
+V: I know this one.
+V: You think it's yours, so you hang on.
+~0.6
+V: And then you just...
+@drop 1.6
+E: Oh.
+E: It's gone. It wasn't even very big!
+~0.6
+V: Could somebody throw that, please?
+@throw 1.4
+# end
+~5.0

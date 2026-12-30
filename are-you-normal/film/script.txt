@@ -1,0 +1,85 @@
+voice V bm_fable 0.98 0.95
+# open
+@pee 1.6
+J: Is somebody blowing smoke on me?
+W: Blessings.
+~0.4
+J: I'm just having a wee.
+W: Blessings on it.
+~0.3
+# cup
+~0.5
+W: Tell the cup your name.
+J: Hello, cup. I'm Joe.
+@drink 1.1
+J: Finally. Now I can relax.
+~0.5
+J: Now I'm waiting for it to WORK.
+~0.2
+# title
+~3.2
+# ask
+~0.5
+W: Are you normal?
+J: Yes.
+@c1 0.7
+~0.3
+W: Are you normal?
+J: I'm afraid so.
+@c2 0.7
+~0.3
+W: Are you normal?
+~1.2
+J: I think so.
+@c3 0.9
+# split
+@split 1.8
+A: We're off to visit God.
+J: Don't wait up.
+~0.4
+V: And what do I do?
+J: You guard the body.
+V: I always guard the body.
+~0.5
+# god1
+~3.6
+A: It's in the gaps between the colours.
+~0.5
+J: It's holding us.*
+~1.4
+# guard1
+~0.6
+V: Nothing to report.
+~1.0
+V: He's found the carpet.
+~1.4
+V: He's been feeling the carpet for an hour.
+~0.6
+# god2
+~2.2
+J: Can we come back without the drink?
+A: It says we never really left.
+~1.2
+# back
+~0.8
+V: You're late. How was it?
+J: Big.
+~0.7
+V: Did it ask about me?
+~0.7
+J: It said you could have a sit down.
+~1.3
+V: I haven't had a sit down since 1979.
+@sit 2.2
+# stilts
+~1.2
+J: That lady is beating GRAVITY.^
+W: Those are stilts. Are you normal?
+~0.8
+J: No.
+W: Good.
+~0.6
+V: Blessings.
+~0.8
+# end
+~5.0

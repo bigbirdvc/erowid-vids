@@ -1,0 +1,355 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.4,
+2.086,
+"K",
+"Where are you off to?"
+],
+[
+2.406,
+3.406,
+"B",
+"Out."
+],
+[
+3.726,
+5.642,
+"K",
+"Only I was going to say..."
+],
+[
+5.962,
+7.326,
+"B",
+"Mum! I'm LATE.",
+"loud"
+]
+],
+"m": {
+"slam": 7.646
+},
+"dur": 8.667
+},
+{
+"id": "glass1",
+"lines": [
+[
+0.5,
+2.278,
+"P",
+"One glass each. Slowly."
+],
+[
+3.598,
+4.962,
+"X",
+"Is it working?"
+],
+[
+5.282,
+6.784,
+"B",
+"Give it a minute."
+]
+],
+"m": {
+"drink": 2.598
+},
+"dur": 7.333
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "ANOTHER GLASS",
+"lines": [],
+"m": {}
+},
+{
+"id": "glass2",
+"lines": [
+[
+0.5,
+2.048,
+"Y",
+"Is it working now?"
+],
+[
+2.368,
+3.594,
+"B",
+"Any second."
+],
+[
+3.914,
+5.6,
+"X",
+"You said it was good."
+],
+[
+5.92,
+7.422,
+"B",
+"Could I have two?"
+],
+[
+7.742,
+8.742,
+"P",
+"Ha."
+]
+],
+"m": {},
+"dur": 9.567
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "yawn",
+"lines": [
+[
+0.8,
+2.302,
+"B",
+"I'm just a bit..."
+],
+[
+5.022,
+6.478,
+"X",
+"Is he all right?"
+],
+[
+6.798,
+8.484,
+"Y",
+"I think it's working."
+]
+],
+"m": {
+"yawn": 2.622
+},
+"dur": 9.133
+},
+{
+"id": "vine",
+"lines": [
+[
+1.2,
+4.067,
+"V",
+"Now then. Show me what you did."
+],
+[
+4.387,
+5.387,
+"B",
+"When?"
+],
+[
+5.707,
+7.537,
+"V",
+"At the door."
+]
+],
+"m": {},
+"dur": 8.267
+},
+{
+"id": "again",
+"lines": [
+[
+0.4,
+2.316,
+"K",
+"Only I was going to say..."
+],
+[
+2.636,
+4.0,
+"B",
+"Mum! I'm LATE.",
+"loud"
+],
+[
+4.62,
+6.765,
+"V",
+"Again. Slower."
+],
+[
+8.085,
+10.001,
+"K",
+"Only I was going to say..."
+],
+[
+10.321,
+11.685,
+"B",
+"Mum. I'm late."
+],
+[
+12.405,
+14.52,
+"V",
+"She hadn't finished."
+]
+],
+"m": {
+"rew": 7.085
+},
+"dur": 15.667
+},
+{
+"id": "rest",
+"lines": [
+[
+1.0,
+2.916,
+"K",
+"Only I was going to say..."
+],
+[
+3.936,
+5.668,
+"K",
+"I made you a sandwich."
+],
+[
+7.388,
+8.43,
+"B",
+"Oh, no."
+]
+],
+"m": {
+"rew2": 0
+},
+"dur": 9.367
+},
+{
+"id": "want",
+"lines": [
+[
+0.6,
+2.148,
+"B",
+"I want to hug her."
+],
+[
+2.468,
+5.127,
+"V",
+"She's forty minutes away."
+],
+[
+5.947,
+8.151,
+"V",
+"Hug what you've got."
+],
+[
+11.671,
+12.989,
+"X",
+"This is nice."
+],
+[
+13.309,
+15.685,
+"Y",
+"I can't feel my legs, but it's nice."
+]
+],
+"m": {
+"up": 8.471
+},
+"dur": 16.533
+},
+{
+"id": "home",
+"lines": [
+[
+1.4,
+2.948,
+"K",
+"You're back early."
+],
+[
+5.268,
+6.724,
+"K",
+"What's happened?"
+],
+[
+7.544,
+9.23,
+"B",
+"Finish your sentence."
+],
+[
+9.55,
+10.73,
+"K",
+"Which one?"
+],
+[
+11.85,
+13.122,
+"B",
+"Any of them."
+]
+],
+"m": {
+"door": 0,
+"hug": 3.268
+},
+"dur": 14.167
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "THREE HOURS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "sand",
+"lines": [
+[
+0.4,
+2.822,
+"K",
+"And THEN she said, that's not my cat!"
+],
+[
+3.642,
+5.65,
+"B",
+"It's a really good sandwich."
+],
+[
+6.77,
+9.736,
+"V",
+"She's got years of it, that one."
+]
+],
+"m": {},
+"dur": 10.667
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

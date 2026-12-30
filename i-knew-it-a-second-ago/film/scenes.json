@@ -1,0 +1,323 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.922,
+"P",
+"I think it's going to be a light one."
+],
+[
+3.242,
+5.342,
+"F",
+"You've been stroking the desk."
+],
+[
+5.662,
+7.164,
+"P",
+"It's a good desk."
+],
+[
+7.684,
+9.002,
+"F",
+"See you, Pim."
+]
+],
+"m": {},
+"dur": 9.733
+},
+{
+"id": "music",
+"lines": [
+[
+1.6,
+4.022,
+"P",
+"How did they make it sound this GOOD?"
+],
+[
+5.142,
+6.506,
+"P",
+"Did they know?"
+],
+[
+9.426,
+11.296,
+"P",
+"Ha! I can't see any more!"
+]
+],
+"m": {
+"blind": 7.426
+},
+"dur": 12.033
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "nothing",
+"lines": [
+[
+2.2,
+3.2,
+"P",
+"Hello?"
+],
+[
+4.22,
+7.005,
+"V",
+"Oh. Hello. You're early."
+],
+[
+7.325,
+8.965,
+"P",
+"Where is everything?"
+],
+[
+9.285,
+11.591,
+"V",
+"I haven't done it yet."
+],
+[
+12.511,
+14.134,
+"V",
+"Watch this."
+]
+],
+"m": {
+"bang": 14.454
+},
+"dur": 17.867
+},
+{
+"id": "why",
+"lines": [
+[
+0.8,
+2.21,
+"P",
+"Out of nowhere?"
+],
+[
+2.53,
+4.903,
+"V",
+"There wasn't anywhere."
+],
+[
+5.723,
+7.179,
+"P",
+"Who told you to?"
+],
+[
+7.499,
+10.486,
+"V",
+"Nobody. I just fancied it."
+],
+[
+11.406,
+12.586,
+"P",
+"Of COURSE!",
+"loud"
+]
+],
+"m": {},
+"dur": 13.333
+},
+{
+"id": "eyes",
+"lines": [
+[
+1.0,
+3.601,
+"V",
+"I'm quite new, you know."
+],
+[
+3.921,
+5.745,
+"P",
+"You're thirteen billion."
+],
+[
+6.065,
+7.943,
+"V",
+"Yes. New."
+],
+[
+8.963,
+11.699,
+"V",
+"I've only just got eyes."
+],
+[
+12.019,
+13.019,
+"P",
+"Where?"
+],
+[
+14.039,
+15.502,
+"V",
+"You're one."
+]
+],
+"m": {},
+"dur": 17.233
+},
+{
+"id": "all",
+"lines": [
+[
+1.0,
+2.548,
+"P",
+"I know EVERYTHING!",
+"loud"
+],
+[
+3.168,
+5.157,
+"V",
+"Nice, isn't it?"
+],
+[
+5.477,
+7.485,
+"P",
+"It's so simple! It's just..."
+],
+[
+8.405,
+10.242,
+"V",
+"Write it down."
+],
+[
+10.562,
+11.742,
+"P",
+"Good idea."
+]
+],
+"m": {
+"write": 12.062
+},
+"dur": 13.867
+},
+{
+"id": "gone",
+"lines": [
+[
+1.4,
+2.81,
+"P",
+"No. No, no, no."
+],
+[
+3.13,
+4.908,
+"P",
+"I knew it a second ago."
+],
+[
+5.628,
+7.452,
+"F",
+"Forgot my scarf. You OK?"
+],
+[
+7.772,
+9.32,
+"P",
+"I knew EVERYTHING."
+],
+[
+9.64,
+10.912,
+"F",
+"What was it?"
+],
+[
+11.832,
+13.288,
+"P",
+"I wrote it down."
+],
+[
+16.008,
+17.648,
+"F",
+"It's the same water."
+],
+[
+18.968,
+20.148,
+"P",
+"That's it?"
+]
+],
+"m": {
+"pop": 0,
+"note": 13.608
+},
+"dur": 21.1
+},
+{
+"id": "water",
+"lines": [
+[
+0.8,
+2.762,
+"F",
+"The tall one's got more in."
+],
+[
+6.082,
+7.082,
+"F",
+"Oh."
+],
+[
+7.402,
+8.402,
+"P",
+"Oh!"
+],
+[
+9.522,
+11.413,
+"V",
+"There they go."
+]
+],
+"m": {
+"tip": 3.082
+},
+"dur": 12.533
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

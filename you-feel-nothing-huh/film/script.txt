@@ -1,0 +1,83 @@
+voice V bf_lily 0.84 0.95
+# open
+~0.5
+P: Drink this. Wait twenty minutes.
+L: It's a very small glass.
+~0.2
+P: It's a very small garden.
+~0.4
+## c1 TWENTY MINUTES LATER
+# two
+~0.4
+Q: You feel nothing, huh?
+L: Nothing.
+@pour 0.8
+~0.2
+## c2 TWENTY MINUTES LATER
+# three
+~0.4
+Q: Nothing, huh?
+L: I don't think it works on me.
+@pour 0.8
+# title
+~3.2
+# stars
+~0.8
+L: I can wait. This isn't going to hit me.
+@hit 2.4
+L: Oh, hello.
+~0.3
+@legs 1.8
+L: My feet have gone home.
+~0.3
+# grass
+~0.8
+V: There we are.
+~0.6
+L: Is that the lawn?
+V: Nobody ever says hello to a lawn.
+L: Hello.
+V: Oh, that's lovely. Left a bit.
+~0.4
+# dads
+~1.0
+L: How many of you are there?
+~0.7
+P: One.
+~1.0
+P: Why?
+~0.6
+# melt
+~0.8
+L: I think I'm dying!^
+V: You're not dying. You're lying down.
+~0.4
+L: Where do I stop?
+V: Oh, we don't really do edges.
+~1.6
+L: I'm a bit of everything.*
+~0.6
+# hug
+~0.8
+L: I love you. Whatever you are.
+~0.8
+L: You're so WARM.
+R: Leo. It's me.
+L: What are you, though?
+~0.7
+R: I'm your girlfriend.
+L: This just gets BETTER.^
+~0.3
+# home
+~0.5
+K: You've been hugging me for two hours.
+L: I know.
+~0.5
+K: What did they give you?
+~0.9
+L: Grass.
+~1.2
+V: He still writes, you know.
+~0.7
+# end
+~5.0

@@ -1,0 +1,324 @@
+[
+{
+"id": "open",
+"lines": [
+[
+2.2,
+3.84,
+"F",
+"Did the car survive?"
+],
+[
+4.16,
+5.386,
+"N",
+"Most of it."
+]
+],
+"m": {
+"car": 0
+},
+"dur": 6.033
+},
+{
+"id": "hut",
+"lines": [
+[
+0.5,
+2.554,
+"M",
+"One small glass. All at once."
+],
+[
+4.374,
+6.29,
+"N",
+"It's like very angry wine."
+],
+[
+6.91,
+7.952,
+"M",
+"You OK?"
+],
+[
+8.272,
+9.272,
+"N",
+"Si."
+]
+],
+"m": {
+"drink": 2.874
+},
+"dur": 9.9
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.0
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "HALF AN HOUR LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "lie",
+"lines": [
+[
+1.0,
+2.548,
+"N",
+"Oh, that's pretty.",
+1
+],
+[
+3.268,
+4.31,
+"M",
+"You OK?"
+],
+[
+5.83,
+6.918,
+"N",
+"Am I OK?",
+1
+],
+[
+8.538,
+9.538,
+"N",
+"Si."
+]
+],
+"m": {},
+"dur": 10.167
+},
+{
+"id": "ask",
+"lines": [
+[
+0.5,
+2.232,
+"N",
+"I think it's finished."
+],
+[
+2.552,
+3.824,
+"F",
+"Was it good?"
+],
+[
+4.144,
+6.198,
+"N",
+"I didn't get a spirit animal."
+],
+[
+6.518,
+8.526,
+"M",
+"You could always drink more."
+],
+[
+9.546,
+11.186,
+"N",
+"How bad could it be?"
+]
+],
+"m": {
+"again": 11.506
+},
+"dur": 12.733
+},
+{
+"id": "dogs",
+"lines": [
+[
+1.8,
+3.67,
+"N",
+"Why are there FORTY DOGS?",
+"loud"
+],
+[
+3.99,
+5.952,
+"F",
+"I think it's about a dozen."
+],
+[
+6.272,
+8.142,
+"N",
+"Why did I drink it AGAIN?",
+"loud"
+],
+[
+8.462,
+9.504,
+"M",
+"You OK?"
+],
+[
+9.824,
+11.556,
+"N",
+"Can I get back to you?"
+]
+],
+"m": {
+"bark": 0
+},
+"dur": 12.2
+},
+{
+"id": "talk",
+"lines": [
+[
+1.3,
+3.147,
+"V",
+"Sorry about the noise."
+],
+[
+3.967,
+5.653,
+"N",
+"I can understand you."
+],
+[
+5.973,
+9.304,
+"V",
+"Everybody can. Mostly they don't ask."
+],
+[
+9.624,
+11.678,
+"N",
+"What were you fighting about?"
+],
+[
+11.998,
+13.685,
+"V",
+"A chicken bone."
+],
+[
+14.005,
+15.63,
+"V",
+"We're over it now."
+],
+[
+16.35,
+18.358,
+"N",
+"Are we the same, you and me?"
+],
+[
+18.678,
+21.098,
+"V",
+"Same song. Different ears."
+]
+],
+"m": {
+"hush": 0
+},
+"dur": 21.833
+},
+{
+"id": "light",
+"lines": [
+[
+1.6,
+3.148,
+"N",
+"Is that everybody?",
+1
+],
+[
+3.468,
+5.099,
+"V",
+"That's everybody."
+],
+[
+5.919,
+7.651,
+"N",
+"Is that me down there?",
+1
+],
+[
+7.971,
+11.11,
+"V",
+"Looks like you. It's cold out, mind."
+],
+[
+11.43,
+13.162,
+"N",
+"I'll go back in, then.",
+1
+]
+],
+"m": {
+"back": 13.482
+},
+"dur": 14.5
+},
+{
+"id": "dawn",
+"lines": [
+[
+0.8,
+1.842,
+"F",
+"You OK?"
+],
+[
+2.962,
+4.602,
+"N",
+"You know what? I am."
+],
+[
+5.422,
+7.875,
+"V",
+"Nobody ever asks the dog."
+],
+[
+9.095,
+10.137,
+"N",
+"You OK?"
+],
+[
+11.357,
+12.297,
+"V",
+"Si."
+]
+],
+"m": {},
+"dur": 13.533
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

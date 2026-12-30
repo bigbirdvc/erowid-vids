@@ -1,0 +1,266 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.646,
+"L",
+"Is this your twenty-fifth, Dad?"
+],
+[
+2.966,
+5.25,
+"G",
+"Twenty-sixth. I usually have half."
+],
+[
+5.87,
+8.108,
+"G",
+"Tonight I'm having the whole cup."
+],
+[
+8.428,
+9.428,
+"L",
+"Dad."
+],
+[
+11.048,
+12.458,
+"G",
+"Still horrible."
+]
+],
+"m": {
+"drink": 9.748
+},
+"dur": 13.1
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "line",
+"lines": [
+[
+2.4,
+4.04,
+"G",
+"That's a long queue.",
+1
+],
+[
+5.06,
+7.298,
+"G",
+"They've been doing this for ages.",
+1
+]
+],
+"m": {},
+"dur": 8.033
+},
+{
+"id": "face",
+"lines": [
+[
+1.0,
+2.088,
+"G",
+"Evening."
+],
+[
+5.408,
+7.646,
+"G",
+"Oh, there's another one in there."
+]
+],
+"m": {
+"open": 3.608
+},
+"dur": 8.467
+},
+{
+"id": "op",
+"lines": [
+[
+1.3,
+2.809,
+"V",
+"Hold still, please."
+],
+[
+3.129,
+4.447,
+"G",
+"Will it hurt?"
+],
+[
+4.767,
+6.614,
+"V",
+"People always ask me that."
+],
+[
+7.334,
+9.355,
+"V",
+"I'm just going to pop the top off."
+],
+[
+11.275,
+12.914,
+"V",
+"Any work done before?"
+],
+[
+13.234,
+14.828,
+"G",
+"A filling. In 2004."
+],
+[
+15.648,
+17.493,
+"V",
+"There's a jingle stuck in here."
+],
+[
+17.813,
+19.223,
+"G",
+"The carpet one?"
+],
+[
+19.543,
+21.393,
+"V",
+"It's been there since you were nine."
+],
+[
+23.613,
+25.841,
+"V",
+"Lid back on. Drink plenty of water."
+]
+],
+"m": {
+"buzz": 0,
+"pop": 9.675,
+"out": 21.713
+},
+"dur": 26.567
+},
+{
+"id": "play",
+"lines": [
+[
+1.0,
+2.962,
+"S",
+"Gus. Would you play for us?"
+],
+[
+5.882,
+6.924,
+"X",
+"BLURGH."
+],
+[
+7.644,
+8.824,
+"G",
+"Thank you."
+],
+[
+9.144,
+10.186,
+"Y",
+"BLURGH."
+],
+[
+10.506,
+12.146,
+"G",
+"Thank you very much."
+]
+],
+"m": {
+"song": 3.282
+},
+"dur": 13.067
+},
+{
+"id": "food",
+"lines": [
+[
+0.7,
+3.076,
+"L",
+"This is the best grape in the world."
+],
+[
+4.096,
+6.012,
+"X",
+"Did you get... a mosquito?"
+],
+[
+7.032,
+8.12,
+"G",
+"Big one?"
+],
+[
+8.44,
+10.448,
+"X",
+"Took the top of my head off."
+],
+[
+10.768,
+12.132,
+"G",
+"Lovely manner."
+],
+[
+12.852,
+14.906,
+"L",
+"I got the man with the faces."
+],
+[
+15.226,
+16.59,
+"G",
+"Oh, he's nice."
+],
+[
+17.51,
+18.874,
+"Y",
+"What mosquito?"
+],
+[
+19.994,
+20.952,
+"V",
+"Next!"
+]
+],
+"m": {},
+"dur": 22.3
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

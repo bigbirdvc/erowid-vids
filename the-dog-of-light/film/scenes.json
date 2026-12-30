@@ -1,0 +1,313 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.646,
+"S",
+"This one's called the Strength."
+],
+[
+2.966,
+4.284,
+"E",
+"And that one?"
+],
+[
+4.604,
+6.658,
+"S",
+"That's the Light. A mug each."
+],
+[
+6.978,
+8.618,
+"E",
+"It looks like gravy."
+],
+[
+9.138,
+11.146,
+"S",
+"Strength first. Then a walk."
+]
+],
+"m": {},
+"dur": 11.667
+},
+{
+"id": "birds",
+"lines": [
+[
+0.8,
+3.314,
+"S",
+"Have there always been this many birds?"
+],
+[
+3.634,
+5.734,
+"E",
+"Are the trees walking with us?"
+],
+[
+6.354,
+8.27,
+"S",
+"They seem to know the way."
+]
+],
+"m": {
+"tweet": 8.59
+},
+"dur": 9.8
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "mug",
+"lines": [
+[
+0.4,
+1.718,
+"S",
+"To the Light."
+],
+[
+3.238,
+4.51,
+"E",
+"Hold my mug."
+],
+[
+6.13,
+7.77,
+"S",
+"You did really well."
+],
+[
+8.09,
+10.144,
+"E",
+"I did it on your mum's floor."
+]
+],
+"m": {
+"drink": 2.038,
+"sick": 4.83
+},
+"dur": 10.767
+},
+{
+"id": "cats",
+"lines": [
+[
+0.8,
+2.9,
+"S",
+"There's a cat in every window."
+],
+[
+3.62,
+5.26,
+"E",
+"That one's a teapot."
+],
+[
+5.58,
+7.542,
+"S",
+"It's looking at me, though."
+]
+],
+"m": {},
+"dur": 8.167
+},
+{
+"id": "creek",
+"lines": [
+[
+0.6,
+2.93,
+"S",
+"I used to be captain of this creek."
+],
+[
+3.25,
+4.936,
+"E",
+"How big was the ship?"
+],
+[
+5.256,
+6.758,
+"S",
+"It was that rock."
+],
+[
+9.178,
+10.479,
+"V",
+"Hello."
+],
+[
+10.799,
+12.531,
+"S",
+"Are you made of light?"
+],
+[
+12.851,
+14.849,
+"V",
+"I'm mostly made of dog."
+],
+[
+15.469,
+17.298,
+"V",
+"I've brought you a stick."
+],
+[
+17.618,
+18.982,
+"S",
+"Can I have it?"
+],
+[
+19.302,
+20.258,
+"V",
+"No."
+]
+],
+"m": {
+"dog": 7.978
+},
+"dur": 21.0
+},
+{
+"id": "loo",
+"lines": [
+[
+1.6,
+4.252,
+"S",
+"That was every bad thing I think about me."
+],
+[
+4.572,
+6.7,
+"V",
+"That was great. Leave it there."
+],
+[
+9.52,
+10.838,
+"S",
+"I'm a PRINCE.",
+1
+],
+[
+11.458,
+13.19,
+"S",
+"I was always a prince.",
+1
+],
+[
+14.41,
+16.188,
+"E",
+"You're on the bath mat."
+],
+[
+16.508,
+18.286,
+"S",
+"Come and be a princess."
+]
+],
+"m": {
+"sick2": 0,
+"prince": 7.32,
+"cut": 13.51
+},
+"dur": 18.633
+},
+{
+"id": "stick",
+"lines": [
+[
+0.5,
+2.048,
+"E",
+"I still feel sick."
+],
+[
+2.368,
+4.238,
+"S",
+"Are you holding on to it?"
+],
+[
+4.558,
+6.014,
+"E",
+"How do you mean?"
+],
+[
+6.734,
+8.329,
+"V",
+"I know this one."
+],
+[
+8.649,
+10.922,
+"V",
+"You think it's yours, so you hang on."
+],
+[
+11.842,
+13.454,
+"V",
+"And then you just..."
+],
+[
+15.373,
+16.373,
+"E",
+"Oh."
+],
+[
+16.694,
+19.023,
+"E",
+"It's gone. It wasn't even very big!"
+],
+[
+19.944,
+22.238,
+"V",
+"Could somebody throw that, please?"
+]
+],
+"m": {
+"drop": 13.774,
+"throw": 22.558
+},
+"dur": 23.967
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

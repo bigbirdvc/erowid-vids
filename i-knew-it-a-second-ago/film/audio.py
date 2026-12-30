@@ -1,0 +1,13 @@
+from aya import *
+M5=(0,5,7,0)
+o=I('open');strings(o,End('open'),96,57,'maj',.5,0,M5)
+o=I('music');strings(o,At('music','blind'),104,57,'lyd',1,1,(0,2,7,5),mel=1);hum((45,57,61,64,68),o,At('music','blind')-o,.18);b=At('music','blind');vision(b,End('music')-b,57,'lyd',1,120);laugh(At('music',2),Ze('music',2),240,.06)
+atitle(I('title'),(.35,.9));strings(I('title')+1.2,End('title'),112,57,'min',.9,1)
+o=I('nothing');b=At('nothing','bang');tick(o+1,.12);riser(b-.5,.6,.2);thud(b+.1,1.2);crash(b+.1,.7);vision(b+.2,End('nothing')-b-.2,57,'maj',1.3,132);lights(b+.2,.1,18)
+o=I('why');hum((33,45,52,57,64),o,SX['why']['dur'],.17,.5);strings(o,End('why'),84,57,'maj',.4,2,M5,rt=0,dr=.4);lights(At('why',4),.06,8)
+o=I('eyes');hum((38,45,54,57,61),o,At('eyes',4,-.3)-o,.16,.6);e=At('eyes',4,-.3);vision(e,End('eyes')-e,57,'maj',.9,84)
+o=I('all');vision(o,At('all','write')-o,57,'lyd',1,120,4);w=At('all','write');scribble(w,w+1.6,.35,.09);strings(w,End('all'),132,57,'maj',.6,1,M5)
+o=I('gone');p=At('gone','pop');put(X,sweep(1300,90,.5),o,.14);pop(p+.1,.7);room(p+.3,End('gone'),.01);strings(At('gone',2),At('gone','note'),88,57,'min',.4,0,rt=0);n=At('gone','note');whoosh(n,.2);hum((45,57,61,64),n+.1,2.2,.24,.2)
+o=I('water');room(o,End('water'),.008);t_=At('water','tip');put(X,bp(noise(1.5),500,3200)*(.6+.4*np.sin(2*np.pi*9*T(1.5)))*hann(1.5),t_+.4,.16);put(X,sweep(300,800,1.4)*hann(1.4),t_+.4,.05);l=At('water',1,-.3);hum((45,57,61,64,69),l,End('water')-l,.22,.3);lights(l,.09,10);strings(At('water',2),End('water'),104,57,'maj',.6,1,M5)
+aend(57,'maj',ch=M5)
+finish('V',{'P':215,'F':290},{'P':-.15,'F':.25},[(End('gone')-1.0,End('gone')-.6)])

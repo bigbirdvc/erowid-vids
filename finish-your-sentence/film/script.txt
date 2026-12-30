@@ -1,0 +1,91 @@
+voice V bf_alice 0.82 0.88
+# open
+~0.4
+K: Where are you off to?
+B: Out.
+K: Only I was going to say...
+B: Mum! I'm LATE.^
+@slam 1.0
+# glass1
+~0.5
+P: One glass each. Slowly.
+@drink 1.0
+X: Is it working?
+B: Give it a minute.
+~0.2
+## c1 ANOTHER GLASS
+# glass2
+~0.5
+Y: Is it working now?
+B: Any second.
+X: You said it was good.
+B: Could I have two?
+P: Ha.
+~0.5
+# title
+~3.2
+# yawn
+~0.8
+B: I'm just a bit...
+@yawn 2.4
+X: Is he all right?
+Y: I think it's working.
+~0.3
+# vine
+~1.2
+V: Now then. Show me what you did.
+B: When?
+V: At the door.
+~0.4
+# again
+~0.4
+K: Only I was going to say...
+B: Mum! I'm LATE.^
+~0.3
+V: Again. Slower.
+@rew 1.0
+K: Only I was going to say...
+B: Mum. I'm late.
+~0.4
+V: She hadn't finished.
+~0.8
+# rest
+@rew2 1.0
+K: Only I was going to say...
+~0.7
+K: I made you a sandwich.
+~1.4
+B: Oh, no.
+~0.6
+# want
+~0.6
+B: I want to hug her.
+V: She's forty minutes away.
+~0.5
+V: Hug what you've got.
+@up 3.2
+X: This is nice.
+Y: I can't feel my legs, but it's nice.
+~0.5
+# home
+@door 1.4
+K: You're back early.
+@hug 2.0
+K: What's happened?
+~0.5
+B: Finish your sentence.
+K: Which one?
+~0.8
+B: Any of them.
+~0.7
+## c2 THREE HOURS LATER
+# sand
+~0.4
+K: And THEN she said, that's not my cat!
+~0.5
+B: It's a really good sandwich.
+~0.8
+V: She's got years of it, that one.
+~0.6
+# end
+~5.0

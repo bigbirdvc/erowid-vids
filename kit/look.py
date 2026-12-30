@@ -1,4 +1,4 @@
-"""look.py [n]: stills at the middle of every line and named moment, 12 to a sheet -> /tmp/look_<k>.jpg"""
+"""look.py [n]: stills at the middle of every line and named moment, 16 to a sheet -> /tmp/look_<k>.jpg"""
 import json,subprocess,sys,os,shutil
 S=json.load(open('scenes.json'));only=sys.argv[1:];L=[]
 for s in S:
@@ -9,5 +9,5 @@ for s in S:
     for t in ts:
         if not out or t-out[-1]>.55:out.append(min(t,s['dur']-.05))
     L+=[(s['id'],t) for t in out]
-for k in range(0,len(L),12):
-    subprocess.run(['python3','render.py','stills']+[f'{i}:{t}' for i,t in L[k:k+12]]);shutil.move('sheet.jpg',f'/tmp/look_{k//12}.jpg');print(k//12,L[k:k+12])
+for k in range(0,len(L),16):
+    subprocess.run(['python3','render.py','stills']+[f'{i}:{t}' for i,t in L[k:k+16]]);shutil.move('sheet.jpg',f'/tmp/look_{k//16}.jpg');print(k//16,L[k:k+16])

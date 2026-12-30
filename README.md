@@ -19,6 +19,21 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 | [Homework](https://bigbirdvc.github.io/erowid-vids/homework/) | 1:38 | DMT | ["Take the Third Toke!" by Bong Man](https://erowid.org/experiences/exp.php?ID=52797) |
 | [Can I Help You?](https://bigbirdvc.github.io/erowid-vids/can-i-help-you/) | 1:42 | DMT | ["Cosmic Apple Store" by Johnster](https://erowid.org/experiences/exp.php?ID=118063) |
 | [The Flip](https://bigbirdvc.github.io/erowid-vids/the-flip/) | 1:35 | DMT | ["Friends From New Dimensions" by Birdseye](https://erowid.org/experiences/exp.php?ID=7143) |
+| [You OK?](https://bigbirdvc.github.io/erowid-vids/you-ok/) | 1:50 | Ayahuasca | ["Life Changing Encounter with The Other" by mindexplorer](https://erowid.org/experiences/exp.php?ID=91566) |
+| [The Dog of Light](https://bigbirdvc.github.io/erowid-vids/the-dog-of-light/) | 1:52 | Ayahuasca | ["The Light" by Evlove](https://erowid.org/experiences/exp.php?ID=6520) |
+| [Anyone for Seconds?](https://bigbirdvc.github.io/erowid-vids/anyone-for-seconds/) | 1:42 | Ayahuasca | ["Hell Healing and the Sublime" by Fern](https://erowid.org/experiences/exp.php?ID=88593) |
+| [Better in the Original](https://bigbirdvc.github.io/erowid-vids/better-in-the-original/) | 1:43 | Ayahuasca | ["The Swish of the Schacapa" by Dillon](https://erowid.org/experiences/exp.php?ID=68635) |
+| [Ninety-Three Million Miles](https://bigbirdvc.github.io/erowid-vids/ninety-three-million-miles/) | 1:47 | Ayahuasca | ["Let There Be Light" by Teafaerie](https://erowid.org/experiences/exp.php?ID=107891) |
+| [Finish Your Sentence](https://bigbirdvc.github.io/erowid-vids/finish-your-sentence/) | 2:00 | Ayahuasca | ["The Teacher" by Sherlockalien](https://erowid.org/experiences/exp.php?ID=56871) |
+| [Are You Normal?](https://bigbirdvc.github.io/erowid-vids/are-you-normal/) | 2:00 | Ayahuasca | ["6 Hours With the Selves" by ShamanicDream](https://erowid.org/experiences/exp.php?ID=69974) |
+| [You Feel Nothing, Huh?](https://bigbirdvc.github.io/erowid-vids/you-feel-nothing-huh/) | 1:47 | Ayahuasca | ["The Illusion of Separation" by Ivan_W](https://erowid.org/experiences/exp.php?ID=109843) |
+| [Did You Get the Mosquito?](https://bigbirdvc.github.io/erowid-vids/did-you-get-the-mosquito/) | 1:40 | Ayahuasca | ["Communion with Spirits" by Hemlock](https://erowid.org/experiences/exp.php?ID=87165) |
+| [Next to the Hoover](https://bigbirdvc.github.io/erowid-vids/next-to-the-hoover/) | 1:59 | Ayahuasca | ["Unlocking the Keys to the Universe" by dmac](https://erowid.org/experiences/exp.php?ID=95133) |
+| [It Won't Be That Bad](https://bigbirdvc.github.io/erowid-vids/it-wont-be-that-bad/) | 1:46 | Ayahuasca | ["Entering the Cosmic Womb" by East Forest](https://erowid.org/experiences/exp.php?ID=75559) |
+| [Every Second Is a Galaxy](https://bigbirdvc.github.io/erowid-vids/every-second-is-a-galaxy/) | 1:52 | Ayahuasca | ["Every Second is a Galaxy" by Sherlockalien](https://erowid.org/experiences/exp.php?ID=65966) |
+| [The Smallest Samurai](https://bigbirdvc.github.io/erowid-vids/the-smallest-samurai/) | 1:53 | Ayahuasca | ["First 4 Ceremonies" by Rayco](https://erowid.org/experiences/exp.php?ID=97832) |
+| [I Knew It a Second Ago](https://bigbirdvc.github.io/erowid-vids/i-knew-it-a-second-ago/) | 2:06 | Ayahuasca | ["Absolute Knowledge and Understanding" by Vegan](https://erowid.org/experiences/exp.php?ID=55308) |
+| [That's Track Four](https://bigbirdvc.github.io/erowid-vids/thats-track-four/) | 1:53 | Ayahuasca | ["Wild Horses Are After My Spleen!" by crystallinesheen](https://erowid.org/experiences/exp.php?ID=19864) |
 | [The Third Jump](https://bigbirdvc.github.io/erowid-vids/the-third-jump/) | 2:34 | Magic Mushrooms | ["Being Led to the Heart of the Question" by 91](https://erowid.org/experiences/exp.php?ID=17787) |
 | [Textures Are Our Friends](https://bigbirdvc.github.io/erowid-vids/textures-are-our-friends/) | 2:40 | Magic Mushrooms | ["Textures Are Our Friends" by Xmosis](https://erowid.org/experiences/exp.php?ID=106121) |
 | [Where Is Mark?](https://bigbirdvc.github.io/erowid-vids/where-is-mark/) | 2:19 | Magic Mushrooms | ["Escalante Dreaming" by Fielding Mellish](https://erowid.org/experiences/exp.php?ID=8253) |
@@ -49,11 +64,12 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 ## What's here
 - `films.json`: the list of films, in the order the homepage shows them. `drug` is the label on each film, and what the homepage's dropdown filters by.
 - `build.py`: makes the homepage and every watch page from that list. `site.css` styles them.
-- `<film>/watch.mp4`, `<film>/poster.jpg`: the film the page plays (1600x900, older ones 1080p), and its picture.
+- `<film>/watch.mp4`, `<film>/poster.jpg`: the film the page plays (1600x900, about 10 MB), and its picture.
 - `zeesersow/Zeesersow.mp4`: the full-quality master. The other films' masters are over GitHub's 100 MB limit, so they aren't here.
 - `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
 - `kit/`: the shared engine, sound library and scripts that new films start from.
-- `.claude/skills/`: the animation styles as Claude skills, `erowid1design` (LSD), `erowidmushroomdesign` (magic mushrooms) and `erowiddmtdesign` (DMT).
+- `.claude/skills/`: the three animation styles as Claude skills, `erowid1design` (LSD), `erowidmushroomdesign` (magic mushrooms) and `erowidayahuascadesign` (ayahuasca).
+  DMT has its own too: `erowiddmtdesign`.
 - `_config.yml`: keeps film sources, the kit and the one master out of the published site, which has a 1 GB limit. They stay in the repo.
 
 ## Adding a film
@@ -64,9 +80,9 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 Web copy of a finished film:
 
 ```sh
-# kit/pub.py does this: 1600x900, two passes, about 15 MB, so busy patterns stay sharp
-ffmpeg -i Film.mp4 -vf scale=1600:900 -c:v libx264 -b:v 1050k -maxrate 6000k -bufsize 12M -pix_fmt yuv420p -pass 1 -an -f null -
-ffmpeg -i Film.mp4 -vf scale=1600:900 -c:v libx264 -b:v 1050k -maxrate 6000k -bufsize 12M -pix_fmt yuv420p -pass 2 -c:a aac -b:a 128k -movflags +faststart watch.mp4
+# kit/pub.py does this: 1600x900, two passes, about 10 MB, so busy patterns stay sharp
+ffmpeg -i Film.mp4 -vf scale=1600:900 -c:v libx264 -tune animation -b:v 700k -maxrate 6000k -bufsize 12M -pix_fmt yuv420p -pass 1 -an -f null -
+ffmpeg -i Film.mp4 -vf scale=1600:900 -c:v libx264 -tune animation -b:v 700k -maxrate 6000k -bufsize 12M -pix_fmt yuv420p -pass 2 -c:a aac -b:a 96k -movflags +faststart watch.mp4
 ```
 
 ## Remaking a film

@@ -1,0 +1,85 @@
+voice V bm_daniel 0.88 0.9
+# open
+~0.5
+T: Did he fill yours up that much?
+G: Mine's half.
+T: Mine's to the TOP.
+S: I looked at you first.
+~0.4
+@drink 1.2
+# fire
+~1.0
+V: Evening. Mind your knees.
+T: Is that the fire?
+V: I'll be up all night. So will you.
+~0.4
+# title
+~3.2
+# knot
+~1.0
+T: There's a knot in my tummy.
+V: They're seeing to it now.
+~1.0
+T: Who are they?
+V: When it comes out, you get a present.
+~0.4
+@out 1.8
+T: What's the present?
+V: Wash your face first.
+~0.4
+# desk
+~1.0
+T: Is that me?
+~0.5
+T: What am I doing?
+~0.6
+G: Nothing.
+T: Since when?
+~0.5
+G: March.
+~0.6
+# path
+~0.8
+T: Man. We can't waste time.
+~0.6
+G: I know. Every second is a galaxy.
+~1.2
+T: Where are you going?
+G: For a wee.
+~0.4
+# jokes
+~0.6
+S: How is everybody?
+~0.8
+S: Good. Go and brush your teeth.
+@lol 1.6
+S: Then have a shower.
+@lol2 1.8
+# dog
+~2.0
+T: Everybody's in there.*
+~0.8
+T: You're in there!^
+V: She's been trying to tell you.
+~0.6
+~0.3
+# choose
+~0.5
+S: Is it enough? I can stop it.
+~0.7
+T: No. I'll carry on.
+S: Good. Then sit up straight.
+~0.4
+# home
+~0.8
+V: Morning.
+T: You're the cooker.
+V: I get about.
+~0.4
+T: I never got my present.
+~0.7
+V: That's it. You're in it.
+~1.2
+@leash 1.6
+# end
+~5.0

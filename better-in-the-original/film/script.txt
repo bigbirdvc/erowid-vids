@@ -1,0 +1,80 @@
+voice V bm_fable 0.9 0.86
+# open
+~0.5
+C: I'd like to do the ceremony.
+O: No.
+~0.2
+## c1 TWO DAYS LATER
+# yes
+~0.4
+C: I'd like to do the ceremony, please.
+O: Are you frightened?
+C: Very.
+O: Good. Ten o'clock.
+~0.2
+# walk
+~0.6
+C: Why are they all smiling?
+~0.5
+O: No reason.
+~0.5
+# title
+~3.2
+# glass
+~0.6
+J: Salud, Cal.
+C: Salud, Don Jorge.
+@drink 1.3
+C: Is there a small one?
+J: That was the small one.
+~0.3
+# swish
+~0.6
+C: Nothing's happening.*
+~0.9
+C: Nothing's happening in GREEN.*
+~1.2
+C: It stops when he stops.*
+@stop 1.3
+# mates
+~1.0
+C: Mike? Corey?
+~0.6
+C: That's the most Corey I've ever seen you.
+@wave 1.2
+C: I should ring them more.*
+~0.3
+# choir
+~1.8
+C: The jungle's talking.*
+~0.6
+V: You. Yes, you.
+~0.5
+C: Me?
+V: We've been telling you all night.
+C: Telling me what?
+~0.8
+V: Ribbit.
+~0.9
+V: It's better in the original.
+~0.6
+# down
+@fall 1.5
+J: Where did you go?
+C: Up a tree. I think I was invited.
+~0.4
+# leg
+~0.8
+C: There's something on my leg.
+@look 1.6
+O: Don Jorge says your animal is the frog.
+~0.9
+C: I...
+V: Took you long enough.
+~0.6
+C: Ribbit?
+~0.7
+V: Terrible accent.
+~0.7
+# end
+~5.0

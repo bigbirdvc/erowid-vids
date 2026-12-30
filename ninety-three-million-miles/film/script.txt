@@ -1,0 +1,74 @@
+voice V af_bella 0.88 1.0
+# open
+~0.5
+W: Forty people. All with instruments.
+W: This is going to be horrible.*
+~0.3
+H: You must be Wren! What do you play?
+W: Nothing.
+H: Perfect.
+~0.3
+# night
+~2.4
+W: Oh. It's not horrible.
+~0.8
+C: Lovely work. Back here at ten.
+W: Ten tomorrow night.
+~0.4
+C: Ten tomorrow morning.
+~0.8
+W: Nobody does this in the MORNING!^
+# title
+~3.2
+# ten
+~0.6
+C: It's five times stronger today.
+W: Good morning to you, too.
+@drink 1.2
+## c1 LATER THAT MORNING
+# mat
+~1.0
+W: Hold on to the mat.*
+~0.8
+@beam 1.4
+V: Psst.
+~0.5
+V: Come here. I want to show you something.
+W: I'm meant to stay on my mat.
+V: I've come ninety-three million miles.
+~0.7
+V: You can do three feet.
+~0.5
+# crawl
+@crawl 2.0
+W: Oh!
+V: There. Shoulders down.
+W: How long have they been like that?
+V: Since about 1998.
+~0.4
+# up
+~2.6
+W: I had no idea I was carrying all that.*
+~0.5
+V: Leave it. I'll dry it out.
+~2.0
+# lap
+~0.6
+H: Bucket.
+W: I don't need a...
+@sick 1.5
+W: How did you KNOW?
+H: It's what I play.
+~0.5
+# dance
+~2.8
+W: The whole universe is dancing!^
+V: That's me, mostly.
+~0.6
+V: I've got to go. They need me in Peru.
+W: Same time tomorrow?
+~0.4
+V: Ten o'clock.
+~0.8
+# end
+~5.0

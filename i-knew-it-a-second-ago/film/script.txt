@@ -1,0 +1,88 @@
+voice V bm_george 0.86 0.86
+# open
+~0.5
+P: I think it's going to be a light one.
+F: You've been stroking the desk.
+P: It's a good desk.
+~0.2
+F: See you, Pim.
+~0.4
+# music
+~1.6
+P: How did they make it sound this GOOD?
+~0.8
+P: Did they know?
+~0.6
+@blind 2.0
+P: Ha! I can't see any more!
+~0.4
+# title
+~3.2
+# nothing
+~2.2
+P: Hello?
+~0.7
+V: Oh. Hello. You're early.
+P: Where is everything?
+V: I haven't done it yet.
+~0.6
+V: Watch this.
+@bang 3.4
+# why
+~0.8
+P: Out of nowhere?
+V: There wasn't anywhere.
+~0.5
+P: Who told you to?
+V: Nobody. I just fancied it.
+~0.6
+P: Of COURSE!^
+~0.4
+# eyes
+~1.0
+V: I'm quite new, you know.
+P: You're thirteen billion.
+V: Yes. New.
+~0.7
+V: I've only just got eyes.
+P: Where?
+~0.7
+V: You're one.
+~1.4
+# all
+~1.0
+P: I know EVERYTHING!^
+~0.3
+V: Nice, isn't it?
+P: It's so simple! It's just...
+~0.6
+V: Write it down.
+P: Good idea.
+@write 1.8
+# gone
+@pop 1.4
+P: No. No, no, no.
+P: I knew it a second ago.
+~0.4
+F: Forgot my scarf. You OK?
+P: I knew EVERYTHING.
+F: What was it?
+~0.6
+P: I wrote it down.
+@note 2.4
+F: It's the same water.
+~1.0
+P: That's it?
+~0.6
+# water
+~0.8
+F: The tall one's got more in.
+@tip 2.4
+~0.6
+F: Oh.
+P: Oh!
+~0.8
+V: There they go.
+~0.8
+# end
+~5.0

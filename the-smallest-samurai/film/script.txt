@@ -1,0 +1,77 @@
+voice V bm_daniel 0.96 0.88
+# open
+~0.5
+H: I don't really want to do this one.
+N: It's the last night.
+H: That's what I like about it.
+~0.3
+R: One cup.
+@drink 1.2
+H: It's got worse. How has it got worse?
+~0.2
+# title
+~3.2
+# cold
+~0.8
+H: I'm a bit cold.*
+@ice 1.6
+H: I'm warm! I'm WARM!^
+@boil 1.5
+H: I'm fine. I'm fine.*
+~0.7
+H: It just does what I say.
+~0.4
+# grey
+~0.8
+G: Did you lock the back door?
+H: Oh, no.
+G: Everyone thinks you talk too much.
+G: What's that lump?
+H: There's HUNDREDS of them!
+~0.3
+# hero
+@land 1.6
+V: Good evening. I am your guard.
+~0.6
+H: You're tiny.
+V: So are they.
+~0.4
+@chop 2.6
+V: Who left this gate open?
+H: I didn't know there was a gate.
+V: Thirty-three years.
+~0.5
+# rope
+~1.2
+H: Don't look down.
+V: There is nothing down there. I checked.
+@wob 1.4
+H: Come ON!^
+~1.0
+H: I'm doing it!
+~0.4
+# mum
+~1.0
+G: I'm a nice one, actually.
+~0.5
+V: What is your business?
+G: It's about his mum.
+~0.7
+V: You may pass.
+@let 2.8
+H: I'd forgotten that one.
+V: So had I.
+~0.8
+# soup
+~0.6
+N: It's chicken soup. You drink it.
+H: With my FACE?
+@lol 2.0
+N: Where does it GO?
+@lol2 1.8
+V: The soup is not an enemy.
+~0.9
+V: Is there a small bowl?
+~0.8
+# end
+~5.0
