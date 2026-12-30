@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Textures Are Our Friends](https://bigbirdvc.github.io/erowid-vids/textures-are-our-friends/) | 2:40 | Magic Mushrooms | ["Textures Are Our Friends" by Xmosis](https://erowid.org/experiences/exp.php?ID=106121) |
 | [Where Is Mark?](https://bigbirdvc.github.io/erowid-vids/where-is-mark/) | 2:19 | Magic Mushrooms | ["Escalante Dreaming" by Fielding Mellish](https://erowid.org/experiences/exp.php?ID=8253) |
 | [I Get It Now](https://bigbirdvc.github.io/erowid-vids/i-get-it-now/) | 2:27 | Magic Mushrooms | ["Mystery Runes and Medicinal Merriment" by GonzoBlackshirt](https://erowid.org/experiences/exp.php?ID=103502) |
 | [Non-Smoking Elf Machines](https://bigbirdvc.github.io/erowid-vids/non-smoking-elf-machines/) | 2:18 | Magic Mushrooms | ["Non-Smoking Elf Machines Will Cure Cancer" by Biff Wheatly](https://erowid.org/experiences/exp.php?ID=7910) |

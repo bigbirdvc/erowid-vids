@@ -1,0 +1,427 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.4,
+2.27,
+"T",
+"Sixteen grams. Six of us."
+],
+[
+2.59,
+4.69,
+"M",
+"What's sixteen divided by six?"
+],
+[
+5.01,
+6.466,
+"K",
+"Two point seven."
+],
+[
+7.086,
+9.14,
+"M",
+"What if it goes wrong for me?"
+],
+[
+9.46,
+10.686,
+"T",
+"Drink this."
+],
+[
+11.006,
+12.232,
+"M",
+"What is it?"
+],
+[
+12.552,
+13.686,
+"T",
+"Vitamins."
+],
+[
+15.306,
+16.854,
+"M",
+"I can do ANYTHING.",
+"loud"
+]
+],
+"m": {
+"gulp": 14.006,
+"eat": 17.174
+},
+"dur": 18.6
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "AN HOUR LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "wall",
+"lines": [
+[
+0.7,
+2.248,
+"M",
+"Are we lying down?"
+],
+[
+2.568,
+4.07,
+"J",
+"We're lying down."
+],
+[
+4.69,
+6.974,
+"M",
+"Or standing up, leaning on a wall?"
+],
+[
+7.594,
+9.326,
+"J",
+"We're lying down, man."
+],
+[
+10.046,
+11.364,
+"M",
+"Are you sure?"
+],
+[
+12.884,
+13.884,
+"J",
+"I WAS."
+]
+],
+"m": {
+"turn": 7.294
+},
+"dur": 14.933
+},
+{
+"id": "touch",
+"lines": [
+[
+0.4,
+1.856,
+"M",
+"This is AMAZING."
+],
+[
+6.876,
+7.876,
+"M",
+"WAIT.",
+"loud"
+],
+[
+8.696,
+9.876,
+"M",
+"Did I ask?"
+],
+[
+10.196,
+11.284,
+"K",
+"Ask who?"
+],
+[
+12.004,
+13.598,
+"M",
+"Are the textures..."
+],
+[
+14.418,
+16.472,
+"M",
+"Are the textures our friends?"
+],
+[
+19.492,
+21.776,
+"T",
+"Yes. The textures are our friends."
+]
+],
+"m": {
+"one": 2.176,
+"two": 3.676,
+"three": 5.176,
+"lol": 17.792
+},
+"dur": 22.4
+},
+{
+"id": "rug",
+"lines": [
+[
+0.5,
+1.692,
+"V",
+"Finally."
+],
+[
+2.312,
+3.676,
+"M",
+"Who said that?"
+],
+[
+3.996,
+6.627,
+"V",
+"Down here. Further. Hello."
+],
+[
+7.247,
+10.788,
+"V",
+"Nineteen years. Nobody's ever asked."
+],
+[
+11.108,
+12.932,
+"M",
+"Is it all right if I...?"
+],
+[
+13.252,
+16.626,
+"V",
+"Go on, then. With the grain, please."
+],
+[
+19.546,
+21.501,
+"V",
+"Ohhh. That's the stuff."
+]
+],
+"m": {
+"stroke": 16.946
+},
+"dur": 22.233
+},
+{
+"id": "cry",
+"lines": [
+[
+0.5,
+2.14,
+"K",
+"Jay? Are you crying?"
+],
+[
+2.46,
+4.238,
+"J",
+"It's just so BEAUTIFUL."
+],
+[
+4.558,
+5.646,
+"A",
+"What is?"
+],
+[
+6.766,
+8.36,
+"J",
+"The skirting board."
+],
+[
+9.28,
+10.506,
+"A",
+"He's right."
+],
+[
+13.026,
+14.743,
+"V",
+"Mind my pile."
+]
+],
+"m": {
+"hug": 10.826
+},
+"dur": 15.567
+},
+{
+"id": "half",
+"lines": [
+[
+0.4,
+1.902,
+"M",
+"It's just like..."
+],
+[
+2.222,
+3.222,
+"K",
+"Yes?"
+],
+[
+3.942,
+5.812,
+"M",
+"It's just like, you know?"
+],
+[
+6.132,
+7.132,
+"K",
+"YES!",
+"loud"
+],
+[
+7.452,
+8.908,
+"T",
+"What did he say?"
+],
+[
+9.528,
+11.95,
+"K",
+"No idea. I've only got half a second."
+],
+[
+12.27,
+14.002,
+"M",
+"Half a second of what?"
+],
+[
+14.822,
+16.416,
+"K",
+"Hello! Who are you?"
+]
+],
+"m": {
+"lol2": 16.736
+},
+"dur": 17.967
+},
+{
+"id": "flower",
+"lines": [
+[
+0.4,
+2.04,
+"A",
+"I made you a flower."
+],
+[
+2.36,
+3.678,
+"M",
+"It's perfect."
+],
+[
+6.298,
+7.754,
+"A",
+"You've eaten it."
+],
+[
+8.074,
+9.438,
+"M",
+"Not ALL of it."
+],
+[
+10.058,
+11.698,
+"M",
+"I made you some tea."
+],
+[
+13.818,
+15.734,
+"T",
+"Right. Give him the grape."
+]
+],
+"m": {
+"bite": 4.698,
+"tea": 12.018
+},
+"dur": 16.067
+},
+{
+"id": "grape",
+"lines": [
+[
+0.7,
+1.972,
+"K",
+"It's frozen."
+],
+[
+8.792,
+9.792,
+"K",
+"Well?"
+],
+[
+11.012,
+12.606,
+"M",
+"There are no words."
+],
+[
+13.326,
+15.249,
+"V",
+"It's a grape, mate."
+]
+],
+"m": {
+"pop": 2.592,
+"cosmos": 3.392
+},
+"dur": 16.2
+},
+{
+"id": "morning",
+"lines": [
+[
+2.0,
+4.313,
+"V",
+"Same time next week?"
+]
+],
+"m": {},
+"dur": 6.333
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 4.8
+}
+]

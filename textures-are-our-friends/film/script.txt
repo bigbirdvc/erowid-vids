@@ -1,0 +1,120 @@
+voice V bm_lewis 0.88 0.92
+# open
+~0.4
+T: Sixteen grams. Six of us.
+M: What's sixteen divided by six?
+K: Two point seven.
+~0.3
+M: What if it goes wrong for me?
+T: Drink this.
+M: What is it?
+T: Vitamins.
+@gulp 1.3
+M: I can do ANYTHING.^
+@eat 1.2
+~0.2
+# title
+~3.2
+## c1 AN HOUR LATER
+# wall
+~0.7
+M: Are we lying down?
+J: We're lying down.
+~0.3
+M: Or standing up, leaning on a wall?
+@turn 0.3
+J: We're lying down, man.
+~0.4
+M: Are you sure?
+~1.2
+J: I WAS.
+~0.7
+# touch
+~0.4
+M: This is AMAZING.
+@one 1.5
+@two 1.5
+@three 1.5
+~0.2
+M: WAIT.^
+~0.5
+M: Did I ask?
+K: Ask who?
+~0.4
+M: Are the textures...
+~0.5
+M: Are the textures our friends?
+~1.0
+@lol 1.7
+T: Yes. The textures are our friends.
+~0.3
+# rug
+~0.5
+V: Finally.
+~0.3
+M: Who said that?
+V: Down here. Further. Hello.
+~0.3
+V: Nineteen years. Nobody's ever asked.
+M: Is it all right if I...?
+V: Go on, then. With the grain, please.
+@stroke 2.6
+V: Ohhh. That's the stuff.
+~0.4
+# cry
+~0.5
+K: Jay? Are you crying?
+J: It's just so BEAUTIFUL.
+A: What is?
+~0.8
+J: The skirting board.
+~0.6
+A: He's right.
+@hug 2.2
+V: Mind my pile.
+~0.5
+# half
+~0.4
+M: It's just like...
+K: Yes?
+~0.4
+M: It's just like, you know?
+K: YES!^
+T: What did he say?
+~0.3
+K: No idea. I've only got half a second.
+M: Half a second of what?
+~0.5
+K: Hello! Who are you?
+@lol2 1.2
+# flower
+~0.4
+A: I made you a flower.
+M: It's perfect.
+~0.7
+@bite 1.6
+A: You've eaten it.
+M: Not ALL of it.
+~0.3
+M: I made you some tea.
+@tea 1.6
+~0.2
+T: Right. Give him the grape.
+# grape
+~0.7
+K: It's frozen.
+~0.3
+@pop 0.8
+@cosmos 5.4
+K: Well?
+~0.9
+M: There are no words.
+~0.4
+V: It's a grape, mate.
+~0.6
+# morning
+~2.0
+V: Same time next week?
+~1.7
+# end
+~4.8
