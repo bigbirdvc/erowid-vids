@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [The Smallest Samurai](https://bigbirdvc.github.io/erowid-vids/the-smallest-samurai/) | 1:53 | Ayahuasca | ["First 4 Ceremonies" by Rayco](https://erowid.org/experiences/exp.php?ID=97832) |
 | [I Knew It a Second Ago](https://bigbirdvc.github.io/erowid-vids/i-knew-it-a-second-ago/) | 2:06 | Ayahuasca | ["Absolute Knowledge and Understanding" by Vegan](https://erowid.org/experiences/exp.php?ID=55308) |
 | [That's Track Four](https://bigbirdvc.github.io/erowid-vids/thats-track-four/) | 1:53 | Ayahuasca | ["Wild Horses Are After My Spleen!" by crystallinesheen](https://erowid.org/experiences/exp.php?ID=19864) |
 | [The Third Jump](https://bigbirdvc.github.io/erowid-vids/the-third-jump/) | 2:34 | Magic Mushrooms | ["Being Led to the Heart of the Question" by 91](https://erowid.org/experiences/exp.php?ID=17787) |

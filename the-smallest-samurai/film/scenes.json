@@ -1,0 +1,292 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.83,
+"H",
+"I don't really want to do this one."
+],
+[
+3.15,
+4.79,
+"N",
+"It's the last night."
+],
+[
+5.11,
+7.118,
+"H",
+"That's what I like about it."
+],
+[
+7.738,
+8.826,
+"R",
+"One cup."
+],
+[
+10.346,
+12.768,
+"H",
+"It's got worse. How has it got worse?"
+]
+],
+"m": {
+"drink": 9.146
+},
+"dur": 13.3
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "cold",
+"lines": [
+[
+0.8,
+2.21,
+"H",
+"I'm a bit cold.",
+1
+],
+[
+4.13,
+5.724,
+"H",
+"I'm warm! I'm WARM!",
+"loud"
+],
+[
+7.544,
+9.138,
+"H",
+"I'm fine. I'm fine.",
+1
+],
+[
+10.158,
+11.982,
+"H",
+"It just does what I say."
+]
+],
+"m": {
+"ice": 2.53,
+"boil": 6.044
+},
+"dur": 12.733
+},
+{
+"id": "grey",
+"lines": [
+[
+0.8,
+2.762,
+"G",
+"Did you lock the back door?"
+],
+[
+3.082,
+4.124,
+"H",
+"Oh, no."
+],
+[
+4.444,
+6.728,
+"G",
+"Everyone thinks you talk too much."
+],
+[
+7.048,
+8.55,
+"G",
+"What's that lump?"
+],
+[
+8.87,
+10.74,
+"H",
+"There's HUNDREDS of them!"
+]
+],
+"m": {},
+"dur": 11.367
+},
+{
+"id": "hero",
+"lines": [
+[
+1.6,
+4.149,
+"V",
+"Good evening. I am your guard."
+],
+[
+5.069,
+6.341,
+"H",
+"You're tiny."
+],
+[
+6.661,
+8.31,
+"V",
+"So are they."
+],
+[
+11.63,
+13.908,
+"V",
+"Who left this gate open?"
+],
+[
+14.228,
+16.374,
+"H",
+"I didn't know there was a gate."
+],
+[
+16.694,
+18.737,
+"V",
+"Thirty-three years."
+]
+],
+"m": {
+"land": 0,
+"chop": 9.03
+},
+"dur": 19.567
+},
+{
+"id": "rope",
+"lines": [
+[
+1.2,
+2.656,
+"H",
+"Don't look down."
+],
+[
+2.976,
+5.711,
+"V",
+"There is nothing down there. I checked."
+],
+[
+7.431,
+8.519,
+"H",
+"Come ON!",
+"loud"
+],
+[
+9.839,
+11.157,
+"H",
+"I'm doing it!"
+]
+],
+"m": {
+"wob": 6.031
+},
+"dur": 11.9
+},
+{
+"id": "mum",
+"lines": [
+[
+1.0,
+2.87,
+"G",
+"I'm a nice one, actually."
+],
+[
+3.69,
+5.663,
+"V",
+"What is your business?"
+],
+[
+5.983,
+7.577,
+"G",
+"It's about his mum."
+],
+[
+8.597,
+10.203,
+"V",
+"You may pass."
+],
+[
+13.323,
+15.101,
+"H",
+"I'd forgotten that one."
+],
+[
+15.421,
+17.107,
+"V",
+"So had I."
+]
+],
+"m": {
+"let": 10.523
+},
+"dur": 18.233
+},
+{
+"id": "soup",
+"lines": [
+[
+0.6,
+2.792,
+"N",
+"It's chicken soup. You drink it."
+],
+[
+3.112,
+4.43,
+"H",
+"With my FACE?"
+],
+[
+6.75,
+8.252,
+"N",
+"Where does it GO?"
+],
+[
+10.372,
+12.799,
+"V",
+"The soup is not an enemy."
+],
+[
+14.019,
+16.228,
+"V",
+"Is there a small bowl?"
+]
+],
+"m": {
+"lol": 4.75,
+"lol2": 8.572
+},
+"dur": 17.367
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
