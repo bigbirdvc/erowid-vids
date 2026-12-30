@@ -1,0 +1,297 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.508,
+"C",
+"I'd like to do the ceremony."
+],
+[
+2.828,
+3.828,
+"O",
+"No."
+]
+],
+"m": {},
+"dur": 4.367
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "TWO DAYS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "yes",
+"lines": [
+[
+0.4,
+2.776,
+"C",
+"I'd like to do the ceremony, please."
+],
+[
+3.096,
+4.69,
+"O",
+"Are you frightened?"
+],
+[
+5.01,
+6.01,
+"C",
+"Very."
+],
+[
+6.33,
+7.878,
+"O",
+"Good. Ten o'clock."
+]
+],
+"m": {},
+"dur": 8.4
+},
+{
+"id": "walk",
+"lines": [
+[
+0.6,
+2.47,
+"C",
+"Why are they all smiling?"
+],
+[
+3.29,
+4.47,
+"O",
+"No reason."
+]
+],
+"m": {},
+"dur": 5.3
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "glass",
+"lines": [
+[
+0.6,
+1.826,
+"J",
+"Salud, Cal."
+],
+[
+2.146,
+3.648,
+"C",
+"Salud, Don Jorge."
+],
+[
+5.268,
+6.954,
+"C",
+"Is there a small one?"
+],
+[
+7.274,
+9.052,
+"J",
+"That was the small one."
+]
+],
+"m": {
+"drink": 3.968
+},
+"dur": 9.7
+},
+{
+"id": "swish",
+"lines": [
+[
+0.6,
+2.24,
+"C",
+"Nothing's happening.",
+1
+],
+[
+3.46,
+5.514,
+"C",
+"Nothing's happening in GREEN.",
+1
+],
+[
+7.034,
+8.812,
+"C",
+"It stops when he stops.",
+1
+]
+],
+"m": {
+"stop": 9.132
+},
+"dur": 10.433
+},
+{
+"id": "mates",
+"lines": [
+[
+1.0,
+2.272,
+"C",
+"Mike? Corey?"
+],
+[
+3.192,
+5.798,
+"C",
+"That's the most Corey I've ever seen you."
+],
+[
+7.318,
+9.142,
+"C",
+"I should ring them more.",
+1
+]
+],
+"m": {
+"wave": 6.118
+},
+"dur": 9.767
+},
+{
+"id": "choir",
+"lines": [
+[
+1.8,
+3.486,
+"C",
+"The jungle's talking.",
+1
+],
+[
+4.406,
+6.743,
+"V",
+"You. Yes, you."
+],
+[
+7.563,
+8.563,
+"C",
+"Me?"
+],
+[
+8.883,
+11.633,
+"V",
+"We've been telling you all night."
+],
+[
+11.953,
+13.409,
+"C",
+"Telling me what?"
+],
+[
+14.529,
+15.893,
+"V",
+"Ribbit."
+],
+[
+17.113,
+20.072,
+"V",
+"It's better in the original."
+]
+],
+"m": {},
+"dur": 21.0
+},
+{
+"id": "down",
+"lines": [
+[
+1.5,
+3.002,
+"J",
+"Where did you go?"
+],
+[
+3.322,
+5.56,
+"C",
+"Up a tree. I think I was invited."
+]
+],
+"m": {
+"fall": 0
+},
+"dur": 6.3
+},
+{
+"id": "leg",
+"lines": [
+[
+0.8,
+2.808,
+"C",
+"There's something on my leg."
+],
+[
+4.728,
+7.242,
+"O",
+"Don Jorge says your animal is the frog."
+],
+[
+8.462,
+9.462,
+"C",
+"I..."
+],
+[
+9.782,
+11.918,
+"V",
+"Took you long enough."
+],
+[
+12.838,
+13.88,
+"C",
+"Ribbit?"
+],
+[
+14.9,
+17.106,
+"V",
+"Terrible accent."
+]
+],
+"m": {
+"look": 3.128
+},
+"dur": 18.133
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
