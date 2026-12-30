@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Anyone for Seconds?](https://bigbirdvc.github.io/erowid-vids/anyone-for-seconds/) | 1:42 | Ayahuasca | ["Hell Healing and the Sublime" by Fern](https://erowid.org/experiences/exp.php?ID=88593) |
 | [Better in the Original](https://bigbirdvc.github.io/erowid-vids/better-in-the-original/) | 1:43 | Ayahuasca | ["The Swish of the Schacapa" by Dillon](https://erowid.org/experiences/exp.php?ID=68635) |
 | [Ninety-Three Million Miles](https://bigbirdvc.github.io/erowid-vids/ninety-three-million-miles/) | 1:47 | Ayahuasca | ["Let There Be Light" by Teafaerie](https://erowid.org/experiences/exp.php?ID=107891) |
 | [Finish Your Sentence](https://bigbirdvc.github.io/erowid-vids/finish-your-sentence/) | 2:00 | Ayahuasca | ["The Teacher" by Sherlockalien](https://erowid.org/experiences/exp.php?ID=56871) |

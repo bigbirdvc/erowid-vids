@@ -1,0 +1,71 @@
+voice V bm_george 0.94 0.95
+# open
+~0.5
+I: Have we met?
+T: I was about to ask you that.
+W: Everybody's been saying it.
+~0.3
+M: Two ounces each. Sip, don't sniff.
+@drink 1.2
+I: It tastes like a tree in church.
+~0.2
+# title
+~3.2
+# meet
+~0.6
+V: Evening.
+~0.6
+I: Did my bucket say evening?
+V: I'll be right here. I've no legs.
+~0.4
+# arcade
+~1.4
+I: I'm inside a fruit machine!^
+V: Hold on to me.
+I: How long have I been here?
+V: Nine minutes.
+~0.5
+# big
+~0.9
+I: Wasn't he smaller before?
+T: He was up to my elbow.
+@sing 2.0
+I: Oh. That's better.
+~0.4
+# purge
+~0.6
+V: Whenever you're ready.
+I: I don't want to be rude.
+V: Madam. I'm a bucket.
+@go 1.8
+V: Very good. Better out than in.
+~0.5
+# more
+~1.6
+W: Would anybody like some more?
+~2.0
+@laugh 2.6
+I: MORE?^
+~0.6
+# love
+~1.6
+I: Everyone's got stars on.*
+~0.6
+I: I love every single person here.
+V: You can let go of me now.
+~0.6
+I: Are you sure?
+V: I'll still be a bucket.
+~0.7
+# soup
+~0.6
+T: Did anyone else get frogs?
+I: I got LOADS of frogs.
+W: Little green ones? Hopping?
+T: How did we all get frogs?
+~0.6
+@frog 1.6
+V: He's with me.
+~0.8
+# end
+~5.0
