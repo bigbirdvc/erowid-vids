@@ -1,0 +1,8 @@
+file 'clips/open.mp4'
+file 'clips/title.mp4'
+file 'clips/line.mp4'
+file 'clips/face.mp4'
+file 'clips/op.mp4'
+file 'clips/play.mp4'
+file 'clips/food.mp4'
+file 'clips/end.mp4'

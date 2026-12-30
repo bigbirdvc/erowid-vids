@@ -1,0 +1,73 @@
+voice V bf_emma 1.05 1.06
+# open
+~0.5
+L: Is this your twenty-fifth, Dad?
+G: Twenty-sixth. I usually have half.
+~0.3
+G: Tonight I'm having the whole cup.
+L: Dad.
+@drink 1.3
+G: Still horrible.
+~0.3
+# title
+~3.2
+# line
+~2.4
+G: That's a long queue.*
+~0.7
+G: They've been doing this for ages.*
+~0.4
+# face
+~1.0
+G: Evening.
+~1.2
+@open 1.8
+G: Oh, there's another one in there.
+~0.5
+# op
+@buzz 1.3
+V: Hold still, please.
+G: Will it hurt?
+V: People always ask me that.
+~0.4
+V: I'm just going to pop the top off.
+@pop 1.6
+V: Any work done before?
+G: A filling. In 2004.
+~0.5
+V: There's a jingle stuck in here.
+G: The carpet one?
+V: It's been there since you were nine.
+@out 1.6
+~0.3
+V: Lid back on. Drink plenty of water.
+~0.4
+# play
+~1.0
+S: Gus. Would you play for us?
+@song 2.6
+X: BLURGH.
+~0.4
+G: Thank you.
+Y: BLURGH.
+G: Thank you very much.
+~0.6
+# food
+~0.7
+L: This is the best grape in the world.
+~0.7
+X: Did you get... a mosquito?
+~0.7
+G: Big one?
+X: Took the top of my head off.
+G: Lovely manner.
+~0.4
+L: I got the man with the faces.
+G: Oh, he's nice.
+~0.6
+Y: What mosquito?
+~0.8
+V: Next!
+~1.0
+# end
+~5.0
