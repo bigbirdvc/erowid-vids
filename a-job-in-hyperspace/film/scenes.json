@@ -1,0 +1,330 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.462,
+"P",
+"Is this number twenty-nine?"
+],
+[
+2.782,
+5.526,
+"W",
+"Thirty. I don't count the one in the shower."
+],
+[
+5.846,
+7.302,
+"P",
+"What's the plan?"
+],
+[
+7.622,
+9.952,
+"W",
+"Twenty milligrams and an open mind."
+],
+[
+10.272,
+12.418,
+"P",
+"That's what you said last time."
+]
+],
+"m": {
+"close": 12.738
+},
+"dur": 14.967
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "wait",
+"lines": [
+[
+0.8,
+2.302,
+"E",
+"Is this your arm?"
+],
+[
+2.622,
+4.4,
+"F",
+"No, that's my good leg."
+],
+[
+6.52,
+8.252,
+"W",
+"Excuse me. Where am I?"
+],
+[
+8.572,
+9.752,
+"E",
+"Reception."
+],
+[
+10.072,
+11.436,
+"F",
+"Take a number."
+],
+[
+13.556,
+15.38,
+"W",
+"This number's a FEELING."
+],
+[
+15.7,
+17.478,
+"E",
+"That's you. Go through."
+]
+],
+"m": {
+"swap": 4.72,
+"num": 11.756
+},
+"dur": 18.1
+},
+{
+"id": "desk",
+"lines": [
+[
+1.0,
+2.588,
+"V",
+"Do sit down."
+],
+[
+2.908,
+4.088,
+"W",
+"Thank you."
+],
+[
+4.708,
+6.37,
+"V",
+"Any experience?"
+],
+[
+6.69,
+8.284,
+"W",
+"Twenty-nine visits."
+],
+[
+8.604,
+9.747,
+"V",
+"Strengths?"
+],
+[
+10.067,
+11.109,
+"W",
+"I sing."
+],
+[
+11.429,
+12.806,
+"V",
+"Weaknesses?"
+],
+[
+13.126,
+15.916,
+"W",
+"I once stared at the pipe for the whole trip."
+],
+[
+16.236,
+18.101,
+"V",
+"Yes. We saw that."
+],
+[
+21.221,
+23.994,
+"V",
+"We'd like to offer you a position."
+],
+[
+24.314,
+25.54,
+"W",
+"Doing what?"
+],
+[
+25.86,
+27.127,
+"V",
+"Leadership."
+],
+[
+27.447,
+28.719,
+"W",
+"Leading who?"
+],
+[
+29.039,
+30.647,
+"V",
+"That's the spirit."
+]
+],
+"m": {
+"drawers": 19.021
+},
+"dur": 31.267
+},
+{
+"id": "lunch",
+"lines": [
+[
+0.6,
+2.01,
+"W",
+"What's the pay?"
+],
+[
+2.33,
+3.376,
+"V",
+"Lunch."
+],
+[
+5.896,
+7.95,
+"O",
+"Eat, love. You're all elbows."
+],
+[
+8.27,
+10.462,
+"W",
+"It tastes of orange. The colour."
+],
+[
+11.082,
+12.538,
+"O",
+"Now sing for us."
+],
+[
+18.258,
+20.082,
+"O",
+"That's going in the jar."
+]
+],
+"m": {
+"feed": 3.696,
+"sing": 12.858,
+"jar": 20.402
+},
+"dur": 22.333
+},
+{
+"id": "back",
+"lines": [
+[
+0.6,
+2.148,
+"P",
+"Where've you been?"
+],
+[
+2.468,
+3.74,
+"W",
+"I got a job."
+],
+[
+4.06,
+5.516,
+"P",
+"Congratulations."
+],
+[
+5.836,
+7.89,
+"W",
+"And I brought something back!"
+],
+[
+8.51,
+9.51,
+"P",
+"What?"
+],
+[
+11.23,
+12.824,
+"W",
+"It was right there."
+]
+],
+"m": {
+"open2": 9.83
+},
+"dur": 13.967
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "MONDAY",
+"lines": [],
+"m": {}
+},
+{
+"id": "office",
+"lines": [
+[
+0.8,
+2.072,
+"H",
+"You're late."
+],
+[
+3.192,
+4.97,
+"W",
+"I've had another offer."
+],
+[
+5.29,
+6.516,
+"H",
+"Doing what?"
+],
+[
+6.836,
+8.292,
+"W",
+"They didn't say."
+]
+],
+"m": {
+"pop": 8.612
+},
+"dur": 10.833
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

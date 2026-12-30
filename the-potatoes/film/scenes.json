@@ -1,0 +1,258 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.876,
+"A",
+"Potatoes are in. Forty-five minutes."
+],
+[
+3.196,
+5.388,
+"R",
+"Plenty. I was only gone for ten."
+],
+[
+5.708,
+7.394,
+"A",
+"Did you see anything?"
+],
+[
+7.714,
+10.044,
+"R",
+"An elf. Then some clouds hugged me."
+],
+[
+10.664,
+12.074,
+"A",
+"I'd take a hug."
+],
+[
+13.894,
+14.894,
+"A",
+"Bye!"
+],
+[
+15.214,
+16.214,
+"R",
+"Bye."
+]
+],
+"m": {
+"smoke": 12.394,
+"close": 16.534
+},
+"dur": 18.367
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "curves",
+"lines": [
+[
+1.0,
+2.686,
+"A",
+"No corners. Anywhere."
+],
+[
+3.006,
+4.324,
+"A",
+"I'm INFINITE."
+],
+[
+5.044,
+7.084,
+"V",
+"Sorry to interrupt."
+],
+[
+7.404,
+8.63,
+"A",
+"Who's that?"
+],
+[
+8.95,
+10.909,
+"V",
+"It's the potatoes."
+],
+[
+11.629,
+13.67,
+"V",
+"How long did you say?"
+],
+[
+13.99,
+15.584,
+"A",
+"Forty-five minutes."
+],
+[
+15.904,
+17.212,
+"V",
+"From when?"
+],
+[
+19.132,
+20.68,
+"A",
+"It doesn't MATTER."
+],
+[
+21.0,
+22.809,
+"V",
+"It matters to us."
+]
+],
+"m": {
+"clock": 17.532
+},
+"dur": 23.633
+},
+{
+"id": "black",
+"lines": [
+[
+3.5,
+4.5,
+"C",
+"YOU!",
+"loud"
+],
+[
+7.82,
+8.82,
+"A",
+"Hello."
+],
+[
+11.34,
+12.474,
+"C",
+"It's YOU!",
+"loud"
+],
+[
+17.394,
+18.62,
+"C",
+"YOU! AGAIN!",
+"loud"
+],
+[
+21.54,
+23.18,
+"A",
+"You keep finding me."
+],
+[
+23.5,
+25.14,
+"C",
+"You keep being here."
+],
+[
+25.96,
+27.727,
+"V",
+"Take your time."
+],
+[
+28.047,
+30.134,
+"V",
+"We're only potatoes."
+]
+],
+"m": {
+"see": 2.2,
+"pet": 4.82,
+"again": 9.14,
+"pet2": 12.794,
+"third": 15.194,
+"pet3": 18.94
+},
+"dur": 31.067
+},
+{
+"id": "back",
+"lines": [
+[
+0.7,
+2.064,
+"R",
+"You're crying."
+],
+[
+2.384,
+4.3,
+"A",
+"Thank you. And I love you."
+],
+[
+5.52,
+7.252,
+"R",
+"The potatoes are fine."
+],
+[
+7.572,
+9.028,
+"A",
+"I KNOW they are."
+]
+],
+"m": {},
+"dur": 9.767
+},
+{
+"id": "eat",
+"lines": [
+[
+3.1,
+4.464,
+"A",
+"Did you see..."
+],
+[
+4.784,
+6.24,
+"R",
+"Eat your potato."
+],
+[
+6.96,
+9.057,
+"V",
+"Perfect, actually."
+]
+],
+"m": {
+"wave": 0.9
+},
+"dur": 10.3
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

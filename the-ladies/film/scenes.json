@@ -1,0 +1,284 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.002,
+"J",
+"How much is that?"
+],
+[
+2.322,
+3.916,
+"G",
+"About a fingernail."
+],
+[
+4.236,
+5.784,
+"J",
+"That's not a unit."
+],
+[
+6.104,
+7.79,
+"G",
+"I'll be in the chair."
+],
+[
+9.61,
+11.756,
+"G",
+"Oh, it's like being inside a..."
+]
+],
+"m": {
+"smoke": 8.11,
+"close": 12.076
+},
+"dur": 13.7
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "grid",
+"lines": [
+[
+1.4,
+3.155,
+"V",
+"Ooh. There's a round one."
+],
+[
+3.775,
+5.925,
+"V",
+"He's got no corners, poor love."
+],
+[
+6.245,
+7.655,
+"G",
+"Are you sharks?"
+],
+[
+7.975,
+9.274,
+"V",
+"We're ladies."
+],
+[
+9.594,
+10.912,
+"G",
+"You're CUBES."
+],
+[
+11.232,
+12.692,
+"V",
+"And you're staring."
+],
+[
+14.612,
+16.574,
+"J",
+"You're all right. I'm here."
+],
+[
+16.894,
+18.488,
+"G",
+"Whose hand is that?"
+],
+[
+18.808,
+20.505,
+"V",
+"Not ours, darling."
+]
+],
+"m": {
+"hand": 13.012,
+"wipe": 20.825
+},
+"dur": 21.833
+},
+{
+"id": "house",
+"lines": [
+[
+0.7,
+2.524,
+"G",
+"Oh, this is much better."
+],
+[
+5.244,
+6.424,
+"G",
+"I can RUN!"
+],
+[
+6.744,
+7.97,
+"Q",
+"No running."
+],
+[
+8.29,
+9.29,
+"G",
+"Sorry."
+]
+],
+"m": {
+"run": 2.844
+},
+"dur": 9.933
+},
+{
+"id": "chair",
+"lines": [
+[
+1.8,
+2.8,
+"G",
+"Jen."
+],
+[
+3.12,
+4.12,
+"J",
+"Yes?"
+],
+[
+4.44,
+5.896,
+"G",
+"The other chair."
+],
+[
+6.216,
+7.58,
+"J",
+"What about it?"
+],
+[
+9.1,
+10.694,
+"G",
+"It's looking at me."
+],
+[
+12.614,
+13.978,
+"G",
+"No, thank you."
+]
+],
+"m": {
+"lean": 11.014,
+"shut": 14.298
+},
+"dur": 15.2
+},
+{
+"id": "temple",
+"lines": [
+[
+2.4,
+3.58,
+"G",
+"Oh my god."
+],
+[
+5.7,
+6.88,
+"G",
+"Oh my GOD."
+],
+[
+9.8,
+10.98,
+"G",
+"OH MY GOD.",
+"loud"
+],
+[
+11.3,
+13.18,
+"V",
+"He's got his mouth open."
+],
+[
+13.5,
+15.097,
+"V",
+"They all do that."
+]
+],
+"m": {
+"flags": 3.9,
+"arms": 7.2
+},
+"dur": 16.433
+},
+{
+"id": "after",
+"lines": [
+[
+0.6,
+1.6,
+"J",
+"Well?"
+],
+[
+1.92,
+3.1,
+"G",
+"Oh my god."
+],
+[
+3.42,
+4.508,
+"J",
+"My turn."
+],
+[
+6.628,
+8.176,
+"J",
+"It was very white."
+],
+[
+8.496,
+10.32,
+"G",
+"Did you meet the ladies?"
+],
+[
+10.64,
+11.912,
+"J",
+"What ladies?"
+]
+],
+"m": {
+"her": 4.828,
+"blink": 12.232
+},
+"dur": 14.233
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

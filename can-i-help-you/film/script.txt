@@ -1,0 +1,74 @@
+voice V af_bella 1.0 1.0
+# open
+~0.5
+B: Three pulls and nothing?
+J: I saw some grey triangles.
+J: They were very polite.
+B: The battery's flat.
+J: Of course it is.
+@plug 1.4
+B: Right. Five this time.
+~0.3
+# title
+~3.3
+# pulls
+~0.4
+@one 1.3
+J: Ooh. Buzzy.
+@two 1.2
+B: One more.
+J: I can't feel my mouth.
+B: You're using it.
+@three 1.0
+B: One more.
+@close 1.8
+# panel
+~1.4
+J: That's a lot of knobs.
+~0.3
+V: Welcome.
+V: Please don't touch the universe.
+J: Sorry.
+@wave 2.4
+# store
+~1.4
+J: It's a phone shop.
+~0.4
+V: Can I help you with anything?
+J: What do you sell?
+V: Joy.
+J: How much is it?
+V: You've paid.
+~0.5
+V: They're over there.
+~0.3
+# toys
+~1.6
+J: What ARE they?
+V: Nobody's solved one yet.
+@morph 2.6
+J: HA!^
+@laugh 1.2
+T: HA! HA!^
+J: It got the JOKE!
+V: They wrote the joke.
+@all 3.6
+# back
+~0.6
+B: What happened?
+J: I went to the shop.
+B: Did you get anything?
+J: Six.
+~0.7
+## c1 TWO MONTHS LATER
+# real
+~0.9
+S: Can I help you with anything?
+~1.0
+J: Hee.
+@giggle 1.6
+S: Sir?
+J: I'm just looking.
+@wink 1.6
+# end
+~5.0

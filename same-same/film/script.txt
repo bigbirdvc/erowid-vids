@@ -1,0 +1,69 @@
+voice V am_michael 0.92 1.02
+# open
+~0.5
+B: And breathe out.
+W: I don't do drugs.
+S: She doesn't even do coffee.
+B: It's one hit. You'll be fine.
+W: I've got my Buddha. He'll look after me.
+@smoke 1.6
+W: One. Two. Thr...
+@close 1.3
+# much
+~0.8
+T: TOO MUCH!^
+W: It IS too much!
+@board 1.4
+W: Who drew these?
+L: Your brother mentioned us.
+L: We'll go.
+@off 1.4
+W: Buddha?
+~0.4
+# title
+~3.3
+# buddha
+~0.8
+V: Hello.
+W: You're getting bigger.
+V: I'm getting closer.
+~0.4
+V: You and I are the same.
+W: Are we?
+V: Same, same.
+~0.5
+V: Shall we?
+W: Shall we what?
+@drop 6.6
+W: WE'RE THE SAME!^
+V: That's what I said!
+@more 3.4
+# stop
+~1.2
+W: Me and the Buddha are one.
+S: OK.
+~0.7
+# lizard
+~0.4
+@beat 2.4
+W: You're a beautiful lizard.
+B: Thanks.
+~0.5
+W: People are robots.
+B: It's all just a computer.
+@robot 2.6
+S: Is she stuck?
+B: She's updating.
+~0.6
+# after
+~0.8
+W: There aren't words for that.
+S: Try one.
+~0.9
+W: Same.
+~0.5
+@wink 0.5
+V: Same.
+~0.8
+# end
+~5.0

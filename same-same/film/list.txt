@@ -1,0 +1,8 @@
+file 'clips/open.mp4'
+file 'clips/much.mp4'
+file 'clips/title.mp4'
+file 'clips/buddha.mp4'
+file 'clips/stop.mp4'
+file 'clips/lizard.mp4'
+file 'clips/after.mp4'
+file 'clips/end.mp4'

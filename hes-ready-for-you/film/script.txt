@@ -1,0 +1,67 @@
+voice V bm_lewis 0.86 0.95
+# open
+~0.5
+P: Sixty. Four goes.
+J: Who's the sitter?
+S: We're all sitting.
+~0.3
+@smoke 1.4
+J: It tastes like a burnt ruler.
+@orange 1.8
+J: The light's gone orange.
+~0.2
+# hands
+~0.7
+J: I've got so many fingers.
+~0.3
+J: And the carpet's PEOPLE.
+C: WOOOO!^
+J: They love me!
+@lift 2.2
+# title
+~3.3
+# cloud
+~1.2
+J: Grapes?
+~0.4
+M: It's time.
+N: He's ready for you.
+J: Nan?
+M: It's TIME.
+N: He's READY for you!^
+J: You're very high up.
+N: So are you, love.
+@turn 1.4
+# face
+~1.8
+V: There you are.
+V: I'm very fond of you.
+J: Thanks.
+V: This may look alarming. It won't hurt.
+J: What won't?
+@leg 1.6
+J: Is that my LEG?
+V: Just letting a few things out.
+@vap 4.2
+J: Was that Mondays?
+V: You can keep Mondays.
+~0.3
+@on 1.4
+V: Good as new.
+~0.7
+# back
+~0.6
+J: I love this leg.
+P: Which one?
+J: All of them.
+~0.5
+## c1 ONE MONTH LATER
+# walk
+~0.8
+S: Are you STILL happy?
+J: Grape?
+~0.7
+S: Yeah, go on.
+~1.2
+# end
+~5.0

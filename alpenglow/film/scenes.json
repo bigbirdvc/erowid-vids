@@ -1,0 +1,253 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+3.014,
+"A",
+"A hundred and thirty-eight of the leaf."
+],
+[
+3.334,
+5.572,
+"A",
+"Then thirty-seven of the crystal."
+],
+[
+5.892,
+7.44,
+"K",
+"That's very exact."
+],
+[
+7.76,
+9.446,
+"A",
+"I'm a very exact man."
+],
+[
+9.766,
+11.636,
+"K",
+"What does the crystal do?"
+],
+[
+11.956,
+14.24,
+"A",
+"Nobody's ever finished telling me."
+],
+[
+16.06,
+17.286,
+"K",
+"Oh, it's..."
+]
+],
+"m": {
+"smoke": 14.56,
+"close": 17.606
+},
+"dur": 18.833
+},
+{
+"id": "dark",
+"lines": [
+[
+1.5,
+2.5,
+"K",
+"Hello?"
+],
+[
+3.52,
+5.344,
+"K",
+"It's very black in here."
+],
+[
+6.164,
+8.77,
+"K",
+"Could I go somewhere with colour, please?"
+],
+[
+9.49,
+10.67,
+"V",
+"One moment."
+]
+],
+"m": {
+"colour": 10.99
+},
+"dur": 13.6
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "again",
+"lines": [
+[
+0.6,
+1.6,
+"K",
+"Again."
+],
+[
+1.92,
+3.376,
+"A",
+"You said \"help\"."
+],
+[
+3.696,
+5.198,
+"K",
+"I said it fondly."
+],
+[
+5.918,
+7.236,
+"A",
+"Sunset first."
+]
+],
+"m": {},
+"dur": 8.267
+},
+{
+"id": "ridge",
+"lines": [
+[
+0.7,
+2.202,
+"A",
+"Eight. Nine. Ten."
+],
+[
+3.822,
+5.186,
+"K",
+"There's a bee."
+],
+[
+5.506,
+6.916,
+"A",
+"There's no bee."
+],
+[
+9.436,
+10.846,
+"K",
+"It's not a bee."
+]
+],
+"m": {
+"bee": 2.522,
+"orb": 7.236
+},
+"dur": 11.967
+},
+{
+"id": "dance",
+"lines": [
+[
+0.4,
+2.028,
+"V",
+"Two, three, four."
+],
+[
+5.748,
+7.986,
+"K",
+"The mountains are doing a number."
+],
+[
+8.306,
+9.997,
+"V",
+"We rehearse all day."
+],
+[
+10.317,
+12.831,
+"K",
+"I thought you were just standing there."
+],
+[
+13.151,
+14.604,
+"V",
+"We get that a lot."
+]
+],
+"m": {
+"go": 2.348,
+"sax": 14.924
+},
+"dur": 20.533
+},
+{
+"id": "glow",
+"lines": [
+[
+1.8,
+3.072,
+"H",
+"No touching."
+],
+[
+3.392,
+4.664,
+"K",
+"That's fair."
+],
+[
+6.184,
+7.456,
+"K",
+"Bye, horses."
+],
+[
+7.776,
+8.776,
+"H",
+"Bye."
+],
+[
+9.596,
+10.638,
+"A",
+"Dinner?"
+],
+[
+10.958,
+12.184,
+"K",
+"One minute."
+],
+[
+13.304,
+14.475,
+"V",
+"Night, love."
+]
+],
+"m": {},
+"dur": 16.4
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

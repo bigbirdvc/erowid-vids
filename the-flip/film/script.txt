@@ -1,0 +1,70 @@
+voice V am_puck 0.98 1.03
+# open
+~0.5
+F: Sixty. Four puffs.
+B: This is my old bed.
+G: We can tell.
+F: Blindfold?
+@mask 1.0
+B: On.
+F: We'll be outside. Shout if you need us.
+@close 1.8
+# title
+~3.3
+# hello
+~0.8
+V: He's here!
+@all 1.8
+I: HELLOOOO!^
+B: Hello! HELLO!
+V: You're one of us!
+B: I'm a person.
+V: So was I, at breakfast!
+@song 3.6
+B: THIS IS GREAT!^
+# yard
+~0.5
+F: Is that good shouting?
+~0.8
+G: That's good shouting.
+~0.5
+# poke
+~0.9
+N: Poke.
+B: Oi.
+~0.6
+B: Do it again.
+N: Poke.
+@tug 2.0
+B: Who are you?
+N: I'm you.
+B: You're very pokey.
+N: YOU'RE very pokey.
+~0.4
+# bye
+~0.7
+V: Time to go!
+B: Already?
+V: It's been ten minutes!
+B: It's been YEARS.
+~0.5
+V: Do a flip for us. | Do a flip, for us.
+B: I can't do a flip.
+V: That was before.
+~0.3
+# flip
+~0.5
+@run 1.6
+F: What's he doing?
+@jump 3.4
+@land 1.2
+G: Since when can he do THAT?
+B: Since just now!
+~0.4
+B: Watch! Again!
+@two 1.4
+@thud 1.6
+B: It was the once.
+~1.0
+# end
+~5.0

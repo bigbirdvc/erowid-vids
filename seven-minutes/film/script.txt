@@ -1,0 +1,68 @@
+voice V bf_emma 0.86 0.95
+# open
+~0.5
+R: Fifty milligrams. On a bed of dill.
+S: Why dill?
+R: We were out of parsley.
+M: Three big ones. I'm timing you.
+@smoke 1.5
+S: How long does it...
+@close 1.7
+# title
+~3.3
+# fast
+~0.8
+S: Oh, it's FAST.
+~0.8
+S: It's got FASTER.
+@burst 1.8
+# gate
+~2.0
+V: Name?
+S: I've forgotten it.
+V: Lovely. In you go.
+S: Don't you need to see something?
+V: I've seen everything.
+~0.6
+# hall
+~0.8
+V: We go in backwards. Mind the infinity.
+S: How big is this place?
+V: Yes.
+@open2 2.2
+# party
+~0.9
+I: CATCH!^
+@catch 1.5
+S: This is a whole world!
+I: I've got loads!
+@juggle 2.8
+S: It's all singing.
+~0.3
+S: Am I God?
+V: Everyone asks that.
+V: Juggle, dear.
+@me 3.2
+V: And that's time.
+~0.2
+# zap
+~0.6
+S: WOW.
+M: Seven minutes.
+S: WOW.
+R: Is he all right?
+S: You're all so NORMAL.
+R: Thank you.
+S: And so GOOD.
+~0.5
+M: Do you want some water?
+~0.6
+S: WOW.
+~0.5
+# night
+~0.7
+R: He's been out here an hour.
+S: I'm still thinking about minute four.
+@world 2.4
+# end
+~5.0

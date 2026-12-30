@@ -1,0 +1,297 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.968,
+"D",
+"It feels like something's watching us."
+],
+[
+3.288,
+5.204,
+"L",
+"That's me. I'm the sitter."
+],
+[
+5.524,
+6.658,
+"D",
+"Oh. Good."
+],
+[
+6.978,
+9.216,
+"L",
+"Twenty-five to start. Baby steps."
+],
+[
+11.136,
+12.73,
+"D",
+"I've gone all tall."
+]
+],
+"m": {
+"go": 9.536,
+"close": 13.05
+},
+"dur": 14.667
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "race",
+"lines": [
+[
+0.9,
+1.988,
+"B",
+"KEEP UP!",
+"loud"
+],
+[
+2.308,
+4.178,
+"D",
+"Are you a balloon animal?"
+],
+[
+5.698,
+6.878,
+"B",
+"Sometimes!"
+],
+[
+7.198,
+8.424,
+"D",
+"Wait! WAIT!"
+],
+[
+8.744,
+10.798,
+"B",
+"Come back when you're FASTER!",
+"loud"
+]
+],
+"m": {
+"dog": 4.498,
+"zoom": 11.118
+},
+"dur": 12.933
+},
+{
+"id": "lost",
+"lines": [
+[
+0.6,
+2.562,
+"D",
+"I lost a race to a balloon."
+],
+[
+2.882,
+4.154,
+"L",
+"Fifty, then?"
+],
+[
+4.474,
+5.474,
+"D",
+"Fifty."
+],
+[
+8.694,
+10.334,
+"D",
+"Is that you humming?"
+],
+[
+10.654,
+11.88,
+"L",
+"Is what me?"
+]
+],
+"m": {
+"go2": 5.794,
+"hum": 7.294,
+"modem": 12.2
+},
+"dur": 15.0
+},
+{
+"id": "room",
+"lines": [
+[
+1.6,
+2.6,
+"D",
+"Hello?"
+],
+[
+5.32,
+7.328,
+"D",
+"There's someone in the wall."
+],
+[
+9.248,
+10.183,
+"V",
+"You came!"
+],
+[
+10.503,
+11.77,
+"V",
+"Look! Look at this!"
+],
+[
+14.09,
+15.316,
+"D",
+"What is it?"
+],
+[
+15.636,
+16.536,
+"V",
+"I know!"
+],
+[
+16.856,
+18.312,
+"D",
+"What does it do?"
+],
+[
+18.632,
+19.591,
+"V",
+"It's this!"
+],
+[
+22.511,
+23.677,
+"V",
+"Isn't it awesome?"
+],
+[
+23.997,
+25.131,
+"D",
+"It... is."
+],
+[
+25.451,
+26.67,
+"V",
+"Look at it again!"
+],
+[
+26.99,
+28.354,
+"D",
+"It IS awesome!"
+]
+],
+"m": {
+"fin": 2.92,
+"leap": 7.648,
+"rise": 12.09,
+"loops": 19.911,
+"both": 28.674
+},
+"dur": 30.9
+},
+{
+"id": "woods",
+"lines": [
+[
+0.7,
+2.754,
+"D",
+"There was a lady in the wall."
+],
+[
+3.074,
+4.074,
+"L",
+"And?"
+],
+[
+4.394,
+5.85,
+"D",
+"She had a thing."
+],
+[
+6.17,
+7.764,
+"L",
+"What sort of thing?"
+],
+[
+8.984,
+10.394,
+"D",
+"It was awesome."
+]
+],
+"m": {},
+"dur": 11.133
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "ONE WEEK LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "fruit",
+"lines": [
+[
+0.8,
+2.026,
+"D",
+"Look at it."
+],
+[
+2.346,
+3.756,
+"L",
+"It's a satsuma."
+],
+[
+4.776,
+6.278,
+"D",
+"Look at it AGAIN."
+],
+[
+7.898,
+9.4,
+"L",
+"Oh, that IS good."
+]
+],
+"m": {},
+"dur": 10.633
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

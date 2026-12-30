@@ -1,0 +1,274 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.002,
+"P",
+"Sixty. Four goes."
+],
+[
+2.322,
+3.824,
+"J",
+"Who's the sitter?"
+],
+[
+4.144,
+5.692,
+"S",
+"We're all sitting."
+],
+[
+7.712,
+9.766,
+"J",
+"It tastes like a burnt ruler."
+],
+[
+11.886,
+13.71,
+"J",
+"The light's gone orange."
+]
+],
+"m": {
+"smoke": 6.312,
+"orange": 10.086
+},
+"dur": 14.233
+},
+{
+"id": "hands",
+"lines": [
+[
+0.7,
+2.57,
+"J",
+"I've got so many fingers."
+],
+[
+3.19,
+5.014,
+"J",
+"And the carpet's PEOPLE."
+],
+[
+5.334,
+6.334,
+"C",
+"WOOOO!",
+"loud"
+],
+[
+6.654,
+7.972,
+"J",
+"They love me!"
+]
+],
+"m": {
+"lift": 8.292
+},
+"dur": 10.5
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "cloud",
+"lines": [
+[
+1.2,
+2.242,
+"J",
+"Grapes?"
+],
+[
+2.962,
+4.142,
+"M",
+"It's time."
+],
+[
+4.462,
+6.056,
+"N",
+"He's ready for you."
+],
+[
+6.376,
+7.376,
+"J",
+"Nan?"
+],
+[
+7.696,
+8.876,
+"M",
+"It's TIME."
+],
+[
+9.196,
+10.79,
+"N",
+"He's READY for you!",
+"loud"
+],
+[
+11.11,
+12.75,
+"J",
+"You're very high up."
+],
+[
+13.07,
+14.572,
+"N",
+"So are you, love."
+]
+],
+"m": {
+"turn": 14.892
+},
+"dur": 16.3
+},
+{
+"id": "face",
+"lines": [
+[
+1.8,
+3.331,
+"V",
+"There you are."
+],
+[
+3.651,
+5.621,
+"V",
+"I'm very fond of you."
+],
+[
+5.941,
+6.983,
+"J",
+"Thanks."
+],
+[
+7.303,
+10.417,
+"V",
+"This may look alarming. It won't hurt."
+],
+[
+10.737,
+11.963,
+"J",
+"What won't?"
+],
+[
+13.883,
+15.293,
+"J",
+"Is that my LEG?"
+],
+[
+15.613,
+18.006,
+"V",
+"Just letting a few things out."
+],
+[
+22.526,
+24.028,
+"J",
+"Was that Mondays?"
+],
+[
+24.348,
+26.304,
+"V",
+"You can keep Mondays."
+],
+[
+28.324,
+29.951,
+"V",
+"Good as new."
+]
+],
+"m": {
+"leg": 12.283,
+"vap": 18.326,
+"on": 26.924
+},
+"dur": 31.0
+},
+{
+"id": "back",
+"lines": [
+[
+0.6,
+2.056,
+"J",
+"I love this leg."
+],
+[
+2.376,
+3.556,
+"P",
+"Which one?"
+],
+[
+3.876,
+5.148,
+"J",
+"All of them."
+]
+],
+"m": {},
+"dur": 6.0
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "ONE MONTH LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "walk",
+"lines": [
+[
+0.8,
+2.44,
+"S",
+"Are you STILL happy?"
+],
+[
+2.76,
+3.76,
+"J",
+"Grape?"
+],
+[
+4.78,
+6.052,
+"S",
+"Yeah, go on."
+]
+],
+"m": {},
+"dur": 7.6
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

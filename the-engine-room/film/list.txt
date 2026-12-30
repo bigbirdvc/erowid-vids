@@ -1,0 +1,8 @@
+file 'clips/open.mp4'
+file 'clips/title.mp4'
+file 'clips/dome.mp4'
+file 'clips/works.mp4'
+file 'clips/gold.mp4'
+file 'clips/back.mp4'
+file 'clips/toast.mp4'
+file 'clips/end.mp4'

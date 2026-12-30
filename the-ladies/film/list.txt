@@ -1,0 +1,8 @@
+file 'clips/open.mp4'
+file 'clips/title.mp4'
+file 'clips/grid.mp4'
+file 'clips/house.mp4'
+file 'clips/chair.mp4'
+file 'clips/temple.mp4'
+file 'clips/after.mp4'
+file 'clips/end.mp4'

@@ -1,0 +1,7 @@
+file 'clips/open.mp4'
+file 'clips/title.mp4'
+file 'clips/curves.mp4'
+file 'clips/black.mp4'
+file 'clips/back.mp4'
+file 'clips/eat.mp4'
+file 'clips/end.mp4'

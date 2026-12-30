@@ -1,0 +1,67 @@
+voice V bf_isabella 0.98 1.02
+# open
+~0.5
+J: How much is that?
+G: About a fingernail.
+J: That's not a unit.
+G: I'll be in the chair.
+@smoke 1.5
+G: Oh, it's like being inside a...
+@close 1.6
+# title
+~3.3
+# grid
+~1.4
+V: Ooh. There's a round one.
+~0.3
+V: He's got no corners, poor love.
+G: Are you sharks?
+V: We're ladies.
+G: You're CUBES.
+V: And you're staring.
+@hand 1.6
+J: You're all right. I'm here.
+G: Whose hand is that?
+V: Not ours, darling.
+@wipe 1.0
+# house
+~0.7
+G: Oh, this is much better.
+@run 2.4
+G: I can RUN!
+Q: No running.
+G: Sorry.
+~0.3
+# chair
+~1.8
+G: Jen.
+J: Yes?
+G: The other chair.
+J: What about it?
+~1.2
+G: It's looking at me.
+@lean 1.6
+G: No, thank you.
+@shut 0.9
+# temple
+~2.4
+G: Oh my god.
+@flags 1.8
+G: Oh my GOD.
+@arms 2.6
+G: OH MY GOD.^
+V: He's got his mouth open.
+V: They all do that.
+~1.0
+# after
+~0.6
+J: Well?
+G: Oh my god.
+J: My turn.
+@her 1.8
+J: It was very white.
+G: Did you meet the ladies?
+J: What ladies?
+@blink 2.0
+# end
+~5.0

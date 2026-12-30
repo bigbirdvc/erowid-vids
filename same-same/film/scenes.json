@@ -1,0 +1,276 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+1.956,
+"B",
+"And breathe out."
+],
+[
+2.276,
+3.778,
+"W",
+"I don't do drugs."
+],
+[
+4.098,
+6.06,
+"S",
+"She doesn't even do coffee."
+],
+[
+6.38,
+8.434,
+"B",
+"It's one hit. You'll be fine."
+],
+[
+8.754,
+11.314,
+"W",
+"I've got my Buddha. He'll look after me."
+],
+[
+13.234,
+14.69,
+"W",
+"One. Two. Thr..."
+]
+],
+"m": {
+"smoke": 11.634,
+"close": 15.01
+},
+"dur": 16.333
+},
+{
+"id": "much",
+"lines": [
+[
+0.8,
+1.934,
+"T",
+"TOO MUCH!",
+"loud"
+],
+[
+2.254,
+3.664,
+"W",
+"It IS too much!"
+],
+[
+5.384,
+6.794,
+"W",
+"Who drew these?"
+],
+[
+7.114,
+9.03,
+"L",
+"Your brother mentioned us."
+],
+[
+9.35,
+10.484,
+"L",
+"We'll go."
+],
+[
+12.204,
+13.246,
+"W",
+"Buddha?"
+]
+],
+"m": {
+"board": 3.984,
+"off": 10.804
+},
+"dur": 13.967
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "buddha",
+"lines": [
+[
+0.8,
+1.86,
+"V",
+"Hello."
+],
+[
+2.18,
+3.912,
+"W",
+"You're getting bigger."
+],
+[
+4.232,
+5.807,
+"V",
+"I'm getting closer."
+],
+[
+6.527,
+8.239,
+"V",
+"You and I are the same."
+],
+[
+8.559,
+9.601,
+"W",
+"Are we?"
+],
+[
+9.921,
+11.191,
+"V",
+"Same, same."
+],
+[
+12.011,
+13.114,
+"V",
+"Shall we?"
+],
+[
+13.434,
+14.798,
+"W",
+"Shall we what?"
+],
+[
+21.718,
+23.128,
+"W",
+"WE'RE THE SAME!",
+"loud"
+],
+[
+23.448,
+24.942,
+"V",
+"That's what I said!"
+]
+],
+"m": {
+"drop": 15.118,
+"more": 25.262
+},
+"dur": 28.667
+},
+{
+"id": "stop",
+"lines": [
+[
+1.2,
+3.116,
+"W",
+"Me and the Buddha are one."
+],
+[
+3.436,
+4.436,
+"S",
+"OK."
+]
+],
+"m": {},
+"dur": 5.467
+},
+{
+"id": "lizard",
+"lines": [
+[
+2.8,
+4.716,
+"W",
+"You're a beautiful lizard."
+],
+[
+5.036,
+6.078,
+"B",
+"Thanks."
+],
+[
+6.898,
+8.446,
+"W",
+"People are robots."
+],
+[
+8.766,
+10.636,
+"B",
+"It's all just a computer."
+],
+[
+13.556,
+14.874,
+"S",
+"Is she stuck?"
+],
+[
+15.194,
+16.604,
+"B",
+"She's updating."
+]
+],
+"m": {
+"beat": 0.4,
+"robot": 10.956
+},
+"dur": 17.533
+},
+{
+"id": "after",
+"lines": [
+[
+0.8,
+2.808,
+"W",
+"There aren't words for that."
+],
+[
+3.128,
+4.216,
+"S",
+"Try one."
+],
+[
+5.436,
+6.436,
+"W",
+"Same."
+],
+[
+7.756,
+8.787,
+"V",
+"Same."
+]
+],
+"m": {
+"wink": 7.256
+},
+"dur": 9.933
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

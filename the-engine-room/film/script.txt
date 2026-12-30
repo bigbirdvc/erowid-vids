@@ -1,0 +1,67 @@
+voice V bm_george 1.0 0.98
+# open
+~0.6
+A: Forty. Ish.
+A: These scales are liars.
+~0.3
+@heart 1.6
+A: Calm down, heart.
+@smoke 1.8
+A: Is something frying?
+@crackle 1.6
+@pop 0.5
+# title
+~3.3
+# dome
+~1.6
+A: What IS that?
+V: That's you, that is.
+A: I've got a face.
+V: That's the front. This is the works.
+@drop 1.6
+# works
+~1.0
+X: More toast!^
+A: Now I want toast.
+V: That's Hunger. He's keen.
+~0.2
+@sleep 1.2
+Y: Zzz.
+V: That's Sleep. Don't wake her, she'll want paying.
+~0.4
+A: What's the pink one?
+V: Don't touch that one.
+@touch 3.8
+A: What WAS that?
+V: That was love. It sticks.
+~0.4
+A: So who's in charge?
+V: We take turns.
+A: When's my turn?
+V: Thursdays.
+~0.4
+# gold
+~0.8
+V: It's all running lovely, you know.
+~0.4
+A: Is it?
+V: Hasn't missed a beat since you were born.
+~1.6
+# back
+~0.8
+A: One o'clock. Someone must be awake.
+@phone 1.8
+A: Nobody.
+~0.6
+@rumble 1.0
+A: Toast.
+~0.3
+# toast
+~1.0
+@crunch 1.4
+X: YES!^
+~0.4
+V: Lovely stuff.
+~0.8
+# end
+~5.0

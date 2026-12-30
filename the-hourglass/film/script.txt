@@ -1,0 +1,71 @@
+voice V bf_alice 0.9 0.96
+# open
+~0.5
+R: Fifty milligrams. Who's first?
+J: Me.
+N: He always goes first.
+@smoke 1.6
+J: It's like a warm electric bath.
+@close 1.6
+# title
+~3.3
+# busy
+~0.8
+J: Table for one?
+W: BEHIND YOU!^
+W: TWO SOUPS!^
+@rush 1.6
+J: Is this heaven?
+W: It's Friday!
+@fade 1.6
+# again
+~0.6
+N: Well?
+J: I think I got the staff entrance.
+~0.3
+R: Go on, then. Later.
+@close2 1.8
+# knees
+~1.8
+J: Hello? Up there?
+~0.4
+K: Do you want to play?
+~0.4
+V: Here. This one's yours.
+@block 2.2
+J: It's warm.
+V: It goes where the gap is.
+@fit 2.4
+~0.4
+J: I've been thinking of moving away.
+~1.2
+V: I know.
+~0.4
+# glass
+~0.5
+@give 1.8
+V: Do you know what this is?
+J: Time.
+V: It's bath time. And bedtime.
+V: It's mostly Tuesdays.
+~0.6
+V: He won't be small for long.
+~0.9
+J: No.
+~0.4
+J: Thank you.
+~1.2
+## c1 TUESDAY
+# home
+~1.0
+S: Dad. You're crying on my castle.
+J: Sorry.
+~0.6
+S: It can be the moat.
+~0.6
+@add 1.8
+J: Five more minutes?
+S: Ten.
+@turn 1.8
+# end
+~5.0

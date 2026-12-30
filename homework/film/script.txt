@@ -1,0 +1,73 @@
+voice V bm_daniel 0.92 0.97
+# open
+~0.5
+C: Seventy. That's the full ticket.
+M: They all say you have to take the third one.
+C: What happened when you took one?
+~0.2
+# one
+~1.6
+M: Pretty.
+~1.0
+C: And two?
+# two
+~0.9
+M: Excuse me?
+S: Mind out, love!
+M: Is there a map?
+@orb 2.0
+O: You are here.
+~0.7
+# title
+~3.3
+# three
+~0.4
+@a1 0.9
+@a2 0.9
+@click 1.5
+M: The lighter's died.
+C: Now?
+@fetch 1.7
+M: HURRY!^
+@a3 1.2
+@close 1.7
+# hall
+~2.4
+M: Somebody BUILT this.
+V: We did.
+V: We can teach you everything.
+M: Great!
+V: Surrender completely. Now.
+M: Now now?
+V: Now now.
+~0.6
+M: Can I think about it?
+@confer 1.0
+K: He wants to THINK.
+L: Can they do that?
+~0.4
+M: I'd like to learn it. Just slower.
+~0.4
+V: Will you do the homework?
+M: Yes.
+V: All of it?
+~0.8
+M: Yes.
+~0.3
+# back
+~0.6
+C: You're shaking.
+M: I promised them something.
+C: What?
+M: Homework.
+~0.8
+## c1 THURSDAY
+# desk
+~0.9
+C: What's the subject?
+M: All of it.
+@peek 1.3
+V: Show your working.
+~1.0
+# end
+~5.0

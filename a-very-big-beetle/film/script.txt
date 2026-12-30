@@ -1,0 +1,77 @@
+voice V bm_daniel 0.8 0.88
+# open
+~0.5
+G: Nothing can prepare you for this.
+M: What have we done to prepare?
+G: We skipped lunch.
+@smoke 1.4
+M: I barely got any.
+G: Mm.
+~0.5
+@fold 1.8
+M: I've gone flat.
+~0.4
+# title
+~3.3
+# gold
+~1.2
+M: What's that?
+@fly 3.2
+~0.4
+M: You're a very big beetle.
+V: You are a very small question.
+~0.4
+@beam 2.0
+# bach
+~1.0
+M: Where are we?
+V: In Bach's head. Wipe your feet.
+~0.4
+B: No.
+~0.4
+B: No.
+@note 1.2
+B: AH!^
+M: That's the one off the CD!
+B: What's a CD?
+~0.3
+# plant
+~0.8
+P: You're worried you're average.
+M: A bit.
+P: Somebody has to be.
+P: Or how would you spot Bach?
+~0.8
+M: That's oddly kind.
+~0.4
+# ram
+~1.2
+R: Any lies to declare?
+M: No.
+@one 1.8
+M: I've read that book.
+@two 1.8
+M: I love what you've done with your hair.
+@three 2.0
+R: OUT!^
+@clear 1.8
+M: I feel lighter.
+~0.3
+# dragon
+~1.0
+D: Where to?
+M: My head, please.
+D: The pink one?
+@ride 3.2
+# back
+~0.9
+M: How long was that?
+G: It's the same song.
+~0.7
+M: I met the beetle.
+T: Which one?
+~1.1
+M: The big one.
+~1.0
+# end
+~5.0

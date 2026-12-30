@@ -1,0 +1,73 @@
+voice V bm_fable 1.0 0.94
+# open
+~0.5
+D: Twenty-four milligrams. Two bowls.
+D: Nice quiet night in.
+@smoke 1.6
+~0.3
+@squirm 1.6
+D: Stay.
+~0.4
+@eyes 1.4
+D: Evening.
+~0.4
+# title
+~3.3
+# river
+~1.2
+D: The floor's on the move.
+@blob 1.8
+V: Hello.
+D: Hi.
+V: What are we doing?
+~0.4
+D: I'm just going to the bathroom.
+V: Great.
+D: On my own.
+V: Absolutely.
+~0.2
+# hall
+~0.4
+@walk 3.0
+D: I said on my own.
+V: I'm barely here.
+~0.3
+# bath
+~0.9
+V: I'm not looking.
+@many 1.4
+D: What about them?
+V: They're with me.
+~0.5
+# rug
+~0.5
+@dance 2.8
+D: Is the tapestry dancing?
+V: It's been practising.
+@dance2 1.8
+# dome
+~2.0
+D: That's coming out of my head.
+V: No. You're coming out of it.
+~0.5
+V: You're from all the way over there.
+D: Am I?
+V: You're a very long person.
+~1.4
+# sleep
+~0.7
+@mole 1.4
+M: Evening.
+D: Night.
+~0.5
+V: What did we learn?
+D: Nothing.
+V: Brilliant.
+~0.6
+V: Same time tomorrow?
+~0.7
+D: Zzz.
+V: I'll wait here.
+~0.9
+# end
+~5.0

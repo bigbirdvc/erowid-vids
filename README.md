@@ -4,6 +4,21 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [The Potatoes](https://bigbirdvc.github.io/erowid-vids/the-potatoes/) | 1:41 | DMT | ["You're Just as Adorable as a Muppet to DMT" by AdamDivesDeep](https://erowid.org/experiences/exp.php?ID=88824) |
+| [Isn't It Awesome?](https://bigbirdvc.github.io/erowid-vids/isnt-it-awesome/) | 1:45 | DMT | ["Mother Spirit Awaits" by universal shaman](https://erowid.org/experiences/exp.php?ID=30919) |
+| [A Very Big Beetle](https://bigbirdvc.github.io/erowid-vids/a-very-big-beetle/) | 1:48 | DMT | ["Infinity of the Now" by Synchrojet](https://erowid.org/experiences/exp.php?ID=16314) |
+| [The Hourglass](https://bigbirdvc.github.io/erowid-vids/the-hourglass/) | 1:41 | DMT | ["The Realization of Love" by Jackdarko](https://erowid.org/experiences/exp.php?ID=82934) |
+| [Seven Minutes](https://bigbirdvc.github.io/erowid-vids/seven-minutes/) | 1:41 | DMT | ["Otherworldly Bewilderness" by SFos](https://erowid.org/experiences/exp.php?ID=1851) |
+| [Same, Same](https://bigbirdvc.github.io/erowid-vids/same-same/) | 1:40 | DMT | ["Heaven Is An Electronic Dance Party" by HappyBuddha](https://erowid.org/experiences/exp.php?ID=102266) |
+| [Alpenglow](https://bigbirdvc.github.io/erowid-vids/alpenglow/) | 1:38 | DMT | ["Alpenglow Asphyxiation" by Kai The Orb Woman](https://erowid.org/experiences/exp.php?ID=112397) |
+| [The Ladies](https://bigbirdvc.github.io/erowid-vids/the-ladies/) | 1:40 | DMT | ["Cube Dimension" by Gcccc](https://erowid.org/experiences/exp.php?ID=90263) |
+| [A Job in Hyperspace](https://bigbirdvc.github.io/erowid-vids/a-job-in-hyperspace/) | 2:01 | DMT | ["Hierarchies of Hyperspace: A Collection" by Psychedaniellia](https://erowid.org/experiences/exp.php?ID=101485) |
+| [The Engine Room](https://bigbirdvc.github.io/erowid-vids/the-engine-room/) | 1:34 | DMT | ["Getting on the Train with Dimitri" by Baker](https://erowid.org/experiences/exp.php?ID=69969) |
+| [He's Ready For You](https://bigbirdvc.github.io/erowid-vids/hes-ready-for-you/) | 1:35 | DMT | ["The Grape Orchard on Top of the Clouds" by Justin](https://erowid.org/experiences/exp.php?ID=94031) |
+| [The Blob](https://bigbirdvc.github.io/erowid-vids/the-blob/) | 1:41 | DMT | ["I Got It Figured Out" by bluedolphin](https://erowid.org/experiences/exp.php?ID=46856) |
+| [Homework](https://bigbirdvc.github.io/erowid-vids/homework/) | 1:38 | DMT | ["Take the Third Toke!" by Bong Man](https://erowid.org/experiences/exp.php?ID=52797) |
+| [Can I Help You?](https://bigbirdvc.github.io/erowid-vids/can-i-help-you/) | 1:42 | DMT | ["Cosmic Apple Store" by Johnster](https://erowid.org/experiences/exp.php?ID=118063) |
+| [The Flip](https://bigbirdvc.github.io/erowid-vids/the-flip/) | 1:35 | DMT | ["Friends From New Dimensions" by Birdseye](https://erowid.org/experiences/exp.php?ID=7143) |
 | [The Third Jump](https://bigbirdvc.github.io/erowid-vids/the-third-jump/) | 2:34 | Magic Mushrooms | ["Being Led to the Heart of the Question" by 91](https://erowid.org/experiences/exp.php?ID=17787) |
 | [Textures Are Our Friends](https://bigbirdvc.github.io/erowid-vids/textures-are-our-friends/) | 2:40 | Magic Mushrooms | ["Textures Are Our Friends" by Xmosis](https://erowid.org/experiences/exp.php?ID=106121) |
 | [Where Is Mark?](https://bigbirdvc.github.io/erowid-vids/where-is-mark/) | 2:19 | Magic Mushrooms | ["Escalante Dreaming" by Fielding Mellish](https://erowid.org/experiences/exp.php?ID=8253) |
@@ -34,11 +49,12 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 ## What's here
 - `films.json`: the list of films, in the order the homepage shows them. `drug` is the label on each film, and what the homepage's dropdown filters by.
 - `build.py`: makes the homepage and every watch page from that list. `site.css` styles them.
-- `<film>/watch.mp4`, `<film>/poster.jpg`: the 1080p film the page plays, and its picture.
+- `<film>/watch.mp4`, `<film>/poster.jpg`: the film the page plays (1600x900, older ones 1080p), and its picture.
 - `zeesersow/Zeesersow.mp4`: the full-quality master. The other films' masters are over GitHub's 100 MB limit, so they aren't here.
 - `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
 - `kit/`: the shared engine, sound library and scripts that new films start from.
-- `.claude/skills/`: the two animation styles as Claude skills, `erowid1design` (LSD) and `erowidmushroomdesign` (magic mushrooms).
+- `.claude/skills/`: the animation styles as Claude skills, `erowid1design` (LSD), `erowidmushroomdesign` (magic mushrooms) and `erowiddmtdesign` (DMT).
+- `_config.yml`: keeps film sources, the kit and the one master out of the published site, which has a 1 GB limit. They stay in the repo.
 
 ## Adding a film
 1. Make a folder named after the film, with `watch.mp4`, `poster.jpg` (1280x720) and its source in `film/`.
@@ -48,7 +64,9 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 Web copy of a finished film:
 
 ```sh
-ffmpeg -i Film.mp4 -c:v libx264 -crf 25 -maxrate 2400k -bufsize 5M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart watch.mp4
+# kit/pub.py does this: 1600x900, two passes, about 15 MB, so busy patterns stay sharp
+ffmpeg -i Film.mp4 -vf scale=1600:900 -c:v libx264 -b:v 1050k -maxrate 6000k -bufsize 12M -pix_fmt yuv420p -pass 1 -an -f null -
+ffmpeg -i Film.mp4 -vf scale=1600:900 -c:v libx264 -b:v 1050k -maxrate 6000k -bufsize 12M -pix_fmt yuv420p -pass 2 -c:a aac -b:a 128k -movflags +faststart watch.mp4
 ```
 
 ## Remaking a film
@@ -58,6 +76,7 @@ Needs ffmpeg and Python with `playwright` (plus `playwright install chromium`), 
 cd galaxy-quest/film
 python3 gen.py script.txt                  # only if the words changed: scenes.json and voice clips
 python3 audio.py                           # sound.wav and env.json (mouth movement)
+python3 probe.py                           # draws every scene and reports crashes (newer films)
 python3 look.py                            # a picture of every line, in /tmp/look_N.jpg
 python3 render.py stills paint:4 hands:9   # or chosen moments: sheet.jpg
 python3 render.py film open title c1       # list every scene id in scenes.json

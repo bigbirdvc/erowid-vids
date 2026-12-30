@@ -1,0 +1,78 @@
+voice V bm_george 0.9 1.06
+# open
+~0.5
+P: Is this number twenty-nine?
+W: Thirty. I don't count the one in the shower.
+P: What's the plan?
+W: Twenty milligrams and an open mind.
+P: That's what you said last time.
+@close 2.2
+# title
+~3.3
+# wait
+~0.8
+E: Is this your arm?
+F: No, that's my good leg.
+@swap 1.8
+W: Excuse me. Where am I?
+E: Reception.
+F: Take a number.
+@num 1.8
+W: This number's a FEELING.
+E: That's you. Go through.
+~0.3
+# desk
+~1.0
+V: Do sit down.
+W: Thank you.
+~0.3
+V: Any experience?
+W: Twenty-nine visits.
+V: Strengths?
+W: I sing.
+V: Weaknesses?
+W: I once stared at the pipe for the whole trip.
+V: Yes. We saw that.
+~0.6
+@drawers 2.2
+V: We'd like to offer you a position.
+W: Doing what?
+V: Leadership.
+W: Leading who?
+V: That's the spirit.
+~0.3
+# lunch
+~0.6
+W: What's the pay?
+V: Lunch.
+@feed 2.2
+O: Eat, love. You're all elbows.
+W: It tastes of orange. The colour.
+~0.3
+O: Now sing for us.
+@sing 5.4
+O: That's going in the jar.
+@jar 1.6
+~0.3
+# back
+~0.6
+P: Where've you been?
+W: I got a job.
+P: Congratulations.
+W: And I brought something back!
+~0.3
+P: What?
+@open2 1.4
+W: It was right there.
+~0.8
+## c1 MONDAY
+# office
+~0.8
+H: You're late.
+~0.8
+W: I've had another offer.
+H: Doing what?
+W: They didn't say.
+@pop 2.2
+# end
+~5.0

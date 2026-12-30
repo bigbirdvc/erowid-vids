@@ -1,0 +1,288 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.692,
+"C",
+"Seventy. That's the full ticket."
+],
+[
+3.012,
+5.756,
+"M",
+"They all say you have to take the third one."
+],
+[
+6.076,
+8.268,
+"C",
+"What happened when you took one?"
+]
+],
+"m": {},
+"dur": 8.8
+},
+{
+"id": "one",
+"lines": [
+[
+1.6,
+2.642,
+"M",
+"Pretty."
+],
+[
+3.962,
+5.05,
+"C",
+"And two?"
+]
+],
+"m": {},
+"dur": 5.4
+},
+{
+"id": "two",
+"lines": [
+[
+0.9,
+2.08,
+"M",
+"Excuse me?"
+],
+[
+2.4,
+3.81,
+"S",
+"Mind out, love!"
+],
+[
+4.13,
+5.54,
+"M",
+"Is there a map?"
+],
+[
+7.86,
+9.178,
+"O",
+"You are here."
+]
+],
+"m": {
+"orb": 5.86
+},
+"dur": 10.2
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "three",
+"lines": [
+[
+3.7,
+5.294,
+"M",
+"The lighter's died."
+],
+[
+5.614,
+6.614,
+"C",
+"Now?"
+],
+[
+8.634,
+9.634,
+"M",
+"HURRY!",
+"loud"
+]
+],
+"m": {
+"a1": 0.4,
+"a2": 1.3,
+"click": 2.2,
+"fetch": 6.934,
+"a3": 9.954,
+"close": 11.154
+},
+"dur": 12.867
+},
+{
+"id": "hall",
+"lines": [
+[
+2.4,
+4.04,
+"M",
+"Somebody BUILT this."
+],
+[
+4.36,
+5.625,
+"V",
+"We did."
+],
+[
+5.945,
+8.157,
+"V",
+"We can teach you everything."
+],
+[
+8.477,
+9.477,
+"M",
+"Great!"
+],
+[
+9.797,
+12.205,
+"V",
+"Surrender completely. Now."
+],
+[
+12.525,
+13.613,
+"M",
+"Now now?"
+],
+[
+13.933,
+15.366,
+"V",
+"Now now."
+],
+[
+16.286,
+17.972,
+"M",
+"Can I think about it?"
+],
+[
+19.292,
+20.84,
+"K",
+"He wants to THINK."
+],
+[
+21.16,
+22.662,
+"L",
+"Can they do that?"
+],
+[
+23.382,
+25.666,
+"M",
+"I'd like to learn it. Just slower."
+],
+[
+26.386,
+28.406,
+"V",
+"Will you do the homework?"
+],
+[
+28.726,
+29.726,
+"M",
+"Yes."
+],
+[
+30.046,
+31.416,
+"V",
+"All of it?"
+],
+[
+32.536,
+33.536,
+"M",
+"Yes."
+]
+],
+"m": {
+"confer": 18.292
+},
+"dur": 34.167
+},
+{
+"id": "back",
+"lines": [
+[
+0.6,
+2.01,
+"C",
+"You're shaking."
+],
+[
+2.33,
+4.246,
+"M",
+"I promised them something."
+],
+[
+4.566,
+5.566,
+"C",
+"What?"
+],
+[
+5.886,
+7.02,
+"M",
+"Homework."
+]
+],
+"m": {},
+"dur": 8.167
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "THURSDAY",
+"lines": [],
+"m": {}
+},
+{
+"id": "desk",
+"lines": [
+[
+0.9,
+2.494,
+"C",
+"What's the subject?"
+],
+[
+2.814,
+3.994,
+"M",
+"All of it."
+],
+[
+5.614,
+7.317,
+"V",
+"Show your working."
+]
+],
+"m": {
+"peek": 4.314
+},
+"dur": 8.667
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

@@ -1,0 +1,281 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.83,
+"R",
+"Fifty milligrams. On a bed of dill."
+],
+[
+3.15,
+4.284,
+"S",
+"Why dill?"
+],
+[
+4.604,
+6.382,
+"R",
+"We were out of parsley."
+],
+[
+6.702,
+8.848,
+"M",
+"Three big ones. I'm timing you."
+],
+[
+10.668,
+12.262,
+"S",
+"How long does it..."
+]
+],
+"m": {
+"smoke": 9.168,
+"close": 12.582
+},
+"dur": 14.3
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "fast",
+"lines": [
+[
+0.8,
+2.164,
+"S",
+"Oh, it's FAST."
+],
+[
+3.284,
+4.74,
+"S",
+"It's got FASTER."
+]
+],
+"m": {
+"burst": 5.06
+},
+"dur": 6.867
+},
+{
+"id": "gate",
+"lines": [
+[
+2.0,
+3.138,
+"V",
+"Name?"
+],
+[
+3.458,
+5.006,
+"S",
+"I've forgotten it."
+],
+[
+5.326,
+7.244,
+"V",
+"Lovely. In you go."
+],
+[
+7.564,
+9.756,
+"S",
+"Don't you need to see something?"
+],
+[
+10.076,
+11.919,
+"V",
+"I've seen everything."
+]
+],
+"m": {},
+"dur": 12.867
+},
+{
+"id": "hall",
+"lines": [
+[
+0.8,
+3.782,
+"V",
+"We go in backwards. Mind the infinity."
+],
+[
+4.102,
+5.834,
+"S",
+"How big is this place?"
+],
+[
+6.154,
+7.192,
+"V",
+"Yes."
+]
+],
+"m": {
+"open2": 7.512
+},
+"dur": 9.733
+},
+{
+"id": "party",
+"lines": [
+[
+0.9,
+1.9,
+"I",
+"CATCH!",
+"loud"
+],
+[
+3.72,
+5.452,
+"S",
+"This is a whole world!"
+],
+[
+5.772,
+7.182,
+"I",
+"I've got loads!"
+],
+[
+10.302,
+11.804,
+"S",
+"It's all singing."
+],
+[
+12.424,
+13.558,
+"S",
+"Am I God?"
+],
+[
+13.878,
+15.854,
+"V",
+"Everyone asks that."
+],
+[
+16.174,
+17.742,
+"V",
+"Juggle, dear."
+],
+[
+21.262,
+22.968,
+"V",
+"And that's time."
+]
+],
+"m": {
+"catch": 2.22,
+"juggle": 7.502,
+"me": 18.062
+},
+"dur": 23.5
+},
+{
+"id": "zap",
+"lines": [
+[
+0.6,
+1.6,
+"S",
+"WOW."
+],
+[
+1.92,
+3.284,
+"M",
+"Seven minutes."
+],
+[
+3.604,
+4.604,
+"S",
+"WOW."
+],
+[
+4.924,
+6.38,
+"R",
+"Is he all right?"
+],
+[
+6.7,
+8.386,
+"S",
+"You're all so NORMAL."
+],
+[
+8.706,
+9.886,
+"R",
+"Thank you."
+],
+[
+10.206,
+11.478,
+"S",
+"And so GOOD."
+],
+[
+12.298,
+14.076,
+"M",
+"Do you want some water?"
+],
+[
+14.996,
+15.996,
+"S",
+"WOW."
+]
+],
+"m": {},
+"dur": 16.833
+},
+{
+"id": "night",
+"lines": [
+[
+0.7,
+2.662,
+"R",
+"He's been out here an hour."
+],
+[
+2.982,
+5.404,
+"S",
+"I'm still thinking about minute four."
+]
+],
+"m": {
+"world": 5.724
+},
+"dur": 8.133
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

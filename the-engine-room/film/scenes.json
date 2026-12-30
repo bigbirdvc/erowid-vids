@@ -1,0 +1,247 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.6,
+1.826,
+"A",
+"Forty. Ish."
+],
+[
+2.146,
+3.924,
+"A",
+"These scales are liars."
+],
+[
+6.144,
+7.646,
+"A",
+"Calm down, heart."
+],
+[
+9.766,
+11.406,
+"A",
+"Is something frying?"
+]
+],
+"m": {
+"heart": 4.544,
+"smoke": 7.966,
+"crackle": 11.726,
+"pop": 13.326
+},
+"dur": 13.833
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "dome",
+"lines": [
+[
+1.6,
+2.918,
+"A",
+"What IS that?"
+],
+[
+3.238,
+5.088,
+"V",
+"That's you, that is."
+],
+[
+5.408,
+6.864,
+"A",
+"I've got a face."
+],
+[
+7.184,
+9.846,
+"V",
+"That's the front. This is the works."
+]
+],
+"m": {
+"drop": 10.166
+},
+"dur": 11.767
+},
+{
+"id": "works",
+"lines": [
+[
+1.0,
+2.226,
+"X",
+"More toast!",
+"loud"
+],
+[
+2.546,
+4.048,
+"A",
+"Now I want toast."
+],
+[
+4.368,
+6.446,
+"V",
+"That's Hunger. He's keen."
+],
+[
+8.166,
+9.166,
+"Y",
+"Zzz."
+],
+[
+9.486,
+12.627,
+"V",
+"That's Sleep. Don't wake her, she'll want paying."
+],
+[
+13.347,
+14.987,
+"A",
+"What's the pink one?"
+],
+[
+15.307,
+17.195,
+"V",
+"Don't touch that one."
+],
+[
+21.315,
+22.679,
+"A",
+"What WAS that?"
+],
+[
+22.999,
+25.122,
+"V",
+"That was love. It sticks."
+],
+[
+25.842,
+27.436,
+"A",
+"So who's in charge?"
+],
+[
+27.756,
+29.324,
+"V",
+"We take turns."
+],
+[
+29.644,
+31.054,
+"A",
+"When's my turn?"
+],
+[
+31.374,
+32.659,
+"V",
+"Thursdays."
+]
+],
+"m": {
+"sleep": 6.966,
+"touch": 17.515
+},
+"dur": 33.4
+},
+{
+"id": "gold",
+"lines": [
+[
+0.8,
+3.308,
+"V",
+"It's all running lovely, you know."
+],
+[
+4.028,
+5.028,
+"A",
+"Is it?"
+],
+[
+5.348,
+8.168,
+"V",
+"Hasn't missed a beat since you were born."
+]
+],
+"m": {},
+"dur": 10.1
+},
+{
+"id": "back",
+"lines": [
+[
+0.8,
+3.13,
+"A",
+"One o'clock. Someone must be awake."
+],
+[
+5.25,
+6.292,
+"A",
+"Nobody."
+],
+[
+8.212,
+9.212,
+"A",
+"Toast."
+]
+],
+"m": {
+"phone": 3.45,
+"rumble": 7.212
+},
+"dur": 9.833
+},
+{
+"id": "toast",
+"lines": [
+[
+2.4,
+3.4,
+"X",
+"YES!",
+"loud"
+],
+[
+4.12,
+5.615,
+"V",
+"Lovely stuff."
+]
+],
+"m": {
+"crunch": 1.0
+},
+"dur": 6.767
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

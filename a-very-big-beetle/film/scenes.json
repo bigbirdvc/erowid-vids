@@ -1,0 +1,290 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.738,
+"G",
+"Nothing can prepare you for this."
+],
+[
+3.058,
+5.112,
+"M",
+"What have we done to prepare?"
+],
+[
+5.432,
+6.934,
+"G",
+"We skipped lunch."
+],
+[
+8.654,
+10.156,
+"M",
+"I barely got any."
+],
+[
+10.476,
+11.476,
+"G",
+"Mm."
+],
+[
+14.096,
+15.506,
+"M",
+"I've gone flat."
+]
+],
+"m": {
+"smoke": 7.254,
+"fold": 12.296
+},
+"dur": 16.233
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "gold",
+"lines": [
+[
+1.2,
+2.472,
+"M",
+"What's that?"
+],
+[
+6.392,
+8.262,
+"M",
+"You're a very big beetle."
+],
+[
+8.582,
+11.476,
+"V",
+"You are a very small question."
+]
+],
+"m": {
+"fly": 2.792,
+"beam": 12.196
+},
+"dur": 14.2
+},
+{
+"id": "bach",
+"lines": [
+[
+1.0,
+2.318,
+"M",
+"Where are we?"
+],
+[
+2.638,
+5.791,
+"V",
+"In Bach's head. Wipe your feet."
+],
+[
+6.511,
+7.511,
+"B",
+"No."
+],
+[
+8.231,
+9.231,
+"B",
+"No."
+],
+[
+10.751,
+11.751,
+"B",
+"AH!",
+"loud"
+],
+[
+12.071,
+13.987,
+"M",
+"That's the one off the CD!"
+],
+[
+14.307,
+15.579,
+"B",
+"What's a CD?"
+]
+],
+"m": {
+"note": 9.551
+},
+"dur": 16.2
+},
+{
+"id": "plant",
+"lines": [
+[
+0.8,
+2.9,
+"P",
+"You're worried you're average."
+],
+[
+3.22,
+4.22,
+"M",
+"A bit."
+],
+[
+4.54,
+6.134,
+"P",
+"Somebody has to be."
+],
+[
+6.454,
+8.416,
+"P",
+"Or how would you spot Bach?"
+],
+[
+9.536,
+11.084,
+"M",
+"That's oddly kind."
+]
+],
+"m": {},
+"dur": 11.833
+},
+{
+"id": "ram",
+"lines": [
+[
+1.2,
+2.84,
+"R",
+"Any lies to declare?"
+],
+[
+3.16,
+4.16,
+"M",
+"No."
+],
+[
+6.28,
+7.92,
+"M",
+"I've read that book."
+],
+[
+10.04,
+12.554,
+"M",
+"I love what you've done with your hair."
+],
+[
+14.874,
+15.874,
+"R",
+"OUT!",
+"loud"
+],
+[
+17.994,
+19.404,
+"M",
+"I feel lighter."
+]
+],
+"m": {
+"one": 4.48,
+"two": 8.24,
+"three": 12.874,
+"clear": 16.194
+},
+"dur": 20.033
+},
+{
+"id": "dragon",
+"lines": [
+[
+1.0,
+2.134,
+"D",
+"Where to?"
+],
+[
+2.454,
+3.91,
+"M",
+"My head, please."
+],
+[
+4.23,
+5.548,
+"D",
+"The pink one?"
+]
+],
+"m": {
+"ride": 5.868
+},
+"dur": 9.1
+},
+{
+"id": "back",
+"lines": [
+[
+0.9,
+2.448,
+"M",
+"How long was that?"
+],
+[
+2.768,
+4.362,
+"G",
+"It's the same song."
+],
+[
+5.382,
+6.884,
+"M",
+"I met the beetle."
+],
+[
+7.204,
+8.384,
+"T",
+"Which one?"
+],
+[
+9.804,
+11.076,
+"M",
+"The big one."
+]
+],
+"m": {},
+"dur": 12.4
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

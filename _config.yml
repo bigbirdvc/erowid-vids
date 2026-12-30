@@ -1,0 +1,9 @@
+# GitHub Pages: what stays in the repo but is not published. The site may not be larger than 1 GB.
+exclude:
+  - "*/film"
+  - "*/film/**"
+  - kit
+  - zeesersow/Zeesersow.mp4
+  - README.md
+  - CLAUDE.md
+  - build.py

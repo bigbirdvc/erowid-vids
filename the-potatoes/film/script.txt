@@ -1,0 +1,67 @@
+voice V bm_fable 0.95 1.12
+# open
+~0.5
+A: Potatoes are in. Forty-five minutes.
+R: Plenty. I was only gone for ten.
+A: Did you see anything?
+R: An elf. Then some clouds hugged me.
+~0.3
+A: I'd take a hug.
+@smoke 1.5
+A: Bye!
+R: Bye.
+@close 1.8
+# title
+~3.3
+# curves
+~1.0
+A: No corners. Anywhere.
+A: I'm INFINITE.
+~0.4
+V: Sorry to interrupt.
+A: Who's that?
+V: It's the potatoes.
+~0.4
+V: How long did you say?
+A: Forty-five minutes.
+V: From when?
+@clock 1.6
+A: It doesn't MATTER.
+V: It matters to us.
+~0.5
+# black
+~2.2
+@see 1.3
+C: YOU!^
+@pet 3.0
+A: Hello.
+@again 2.2
+C: It's YOU!^
+@pet2 2.4
+@third 2.2
+C: YOU! AGAIN!^
+@pet3 2.6
+A: You keep finding me.
+C: You keep being here.
+~0.5
+V: Take your time.
+V: We're only potatoes.
+~0.6
+# back
+~0.7
+R: You're crying.
+A: Thank you. And I love you.
+~0.9
+R: The potatoes are fine.
+A: I KNOW they are.
+~0.4
+# eat
+~0.9
+@wave 2.2
+A: Did you see...
+R: Eat your potato.
+~0.4
+V: Perfect, actually.
+~0.9
+# end
+~5.0

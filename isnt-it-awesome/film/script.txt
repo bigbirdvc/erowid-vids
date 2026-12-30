@@ -1,0 +1,71 @@
+voice V af_heart 1.12 1.0
+# open
+~0.5
+D: It feels like something's watching us.
+L: That's me. I'm the sitter.
+D: Oh. Good.
+L: Twenty-five to start. Baby steps.
+@go 1.6
+D: I've gone all tall.
+@close 1.6
+# title
+~3.3
+# race
+~0.9
+B: KEEP UP!^
+D: Are you a balloon animal?
+@dog 1.2
+B: Sometimes!
+D: Wait! WAIT!
+B: Come back when you're FASTER!^
+@zoom 1.8
+# lost
+~0.6
+D: I lost a race to a balloon.
+L: Fifty, then?
+D: Fifty.
+@go2 1.5
+@hum 1.4
+D: Is that you humming?
+L: Is what me?
+@modem 2.8
+# room
+~1.6
+D: Hello?
+@fin 2.4
+D: There's someone in the wall.
+@leap 1.6
+V: You came!
+V: Look! Look at this!
+@rise 2.0
+D: What is it?
+V: I know!
+D: What does it do?
+V: It's this!
+@loops 2.6
+V: Isn't it awesome?
+D: It... is.
+V: Look at it again!
+D: It IS awesome!
+@both 2.2
+# woods
+~0.7
+D: There was a lady in the wall.
+L: And?
+D: She had a thing.
+L: What sort of thing?
+~0.9
+D: It was awesome.
+~0.4
+## c1 ONE WEEK LATER
+# fruit
+~0.8
+D: Look at it.
+L: It's a satsuma.
+~0.7
+D: Look at it AGAIN.
+~1.3
+L: Oh, that IS good.
+~0.9
+# end
+~5.0
