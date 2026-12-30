@@ -1,0 +1,82 @@
+voice V bf_isabella 0.9 0.92
+# open
+~0.5
+B: Is this the place?
+J: This is it. Be polite to the ghosts.
+~0.5
+B: What ghosts?
+J: The Night Marchers. Don't look at them.
+~0.2
+B: Right.
+~0.3
+# fire
+~0.5
+J: One cup of the vine. Then we wait.
+B: It's not as bad as I thought.
+J: Put some music on.
+@music 1.6
+# title
+~3.2
+# drums
+@drum 2.2
+J: They're HERE!^
+@dive 1.4
+~0.5
+B: What are you doing?
+J: Hiding from the drums!
+~0.8
+B: That's track four.
+~1.0
+J: Is it?
+B: I can skip it.
+~0.5
+## c1 SECOND CUP
+# rice
+~0.5
+J: Now you eat something buttery.
+B: I've got an avocado.
+~0.5
+@hit 2.0
+B: Oh, that's a GOOD avocado.
+~0.3
+# dance
+~3.0
+J: I'm a very old dance!^
+~0.5
+J: Bo? You're going in.
+~0.4
+B: It's lovely down here.
+@pull 1.4
+# forget
+~0.8
+J: I've just understood everything.
+B: Go on.
+~2.0
+J: What were we talking about?
+B: When?
+~0.7
+# horse
+~1.4
+B: Is that horse coming over?
+~0.5
+V: Morning. That'll be one apple.
+J: Sorry?
+V: You've come through my valley.
+~0.5
+J: I haven't got an apple.
+V: Then I'll have your spleen.
+~0.9
+V: I'm joking. What's in the bag?
+~0.3
+B: Granola.
+~0.5
+@eat 1.8
+V: I'm Lila.
+~0.4
+V: You two are very loud.
+B: That was track four.
+~0.5
+V: I like track four.
+~0.9
+# end
+~5.0

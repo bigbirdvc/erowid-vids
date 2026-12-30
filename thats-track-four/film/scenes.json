@@ -1,0 +1,299 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.048,
+"B",
+"Is this the place?"
+],
+[
+2.368,
+4.744,
+"J",
+"This is it. Be polite to the ghosts."
+],
+[
+5.564,
+6.836,
+"B",
+"What ghosts?"
+],
+[
+7.156,
+9.67,
+"J",
+"The Night Marchers. Don't look at them."
+],
+[
+10.19,
+11.19,
+"B",
+"Right."
+]
+],
+"m": {},
+"dur": 11.833
+},
+{
+"id": "fire",
+"lines": [
+[
+0.5,
+2.784,
+"J",
+"One cup of the vine. Then we wait."
+],
+[
+3.104,
+5.158,
+"B",
+"It's not as bad as I thought."
+],
+[
+5.478,
+7.026,
+"J",
+"Put some music on."
+]
+],
+"m": {
+"music": 7.346
+},
+"dur": 8.967
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "drums",
+"lines": [
+[
+2.2,
+3.518,
+"J",
+"They're HERE!",
+"loud"
+],
+[
+5.738,
+7.332,
+"B",
+"What are you doing?"
+],
+[
+7.652,
+9.384,
+"J",
+"Hiding from the drums!"
+],
+[
+10.504,
+12.052,
+"B",
+"That's track four."
+],
+[
+13.372,
+14.372,
+"J",
+"Is it?"
+],
+[
+14.692,
+16.056,
+"B",
+"I can skip it."
+]
+],
+"m": {
+"drum": 0,
+"dive": 3.838
+},
+"dur": 16.9
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "SECOND CUP",
+"lines": [],
+"m": {}
+},
+{
+"id": "rice",
+"lines": [
+[
+0.5,
+2.6,
+"J",
+"Now you eat something buttery."
+],
+[
+2.92,
+4.56,
+"B",
+"I've got an avocado."
+],
+[
+7.38,
+9.296,
+"B",
+"Oh, that's a GOOD avocado."
+]
+],
+"m": {
+"hit": 5.38
+},
+"dur": 9.933
+},
+{
+"id": "dance",
+"lines": [
+[
+3.0,
+4.686,
+"J",
+"I'm a very old dance!",
+"loud"
+],
+[
+5.506,
+7.146,
+"J",
+"Bo? You're going in."
+],
+[
+7.866,
+9.598,
+"B",
+"It's lovely down here."
+]
+],
+"m": {
+"pull": 9.918
+},
+"dur": 11.333
+},
+{
+"id": "forget",
+"lines": [
+[
+0.8,
+2.992,
+"J",
+"I've just understood everything."
+],
+[
+3.312,
+4.312,
+"B",
+"Go on."
+],
+[
+6.632,
+8.594,
+"J",
+"What were we talking about?"
+],
+[
+8.914,
+9.914,
+"B",
+"When?"
+]
+],
+"m": {},
+"dur": 10.967
+},
+{
+"id": "horse",
+"lines": [
+[
+1.4,
+3.316,
+"B",
+"Is that horse coming over?"
+],
+[
+4.136,
+6.492,
+"V",
+"Morning. That'll be one apple."
+],
+[
+6.812,
+7.812,
+"J",
+"Sorry?"
+],
+[
+8.132,
+10.351,
+"V",
+"You've come through my valley."
+],
+[
+11.171,
+12.949,
+"J",
+"I haven't got an apple."
+],
+[
+13.269,
+15.478,
+"V",
+"Then I'll have your spleen."
+],
+[
+16.698,
+19.064,
+"V",
+"I'm joking. What's in the bag?"
+],
+[
+19.684,
+20.772,
+"B",
+"Granola."
+],
+[
+23.392,
+24.863,
+"V",
+"I'm Lila."
+],
+[
+25.583,
+27.594,
+"V",
+"You two are very loud."
+],
+[
+27.914,
+29.554,
+"B",
+"That was track four."
+],
+[
+30.374,
+32.343,
+"V",
+"I like track four."
+]
+],
+"m": {
+"eat": 21.592
+},
+"dur": 33.567
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
