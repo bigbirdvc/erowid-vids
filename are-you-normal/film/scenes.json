@@ -1,0 +1,307 @@
+[
+{
+"id": "open",
+"lines": [
+[
+1.6,
+3.792,
+"J",
+"Is somebody blowing smoke on me?"
+],
+[
+4.112,
+5.292,
+"W",
+"Blessings."
+],
+[
+6.012,
+7.744,
+"J",
+"I'm just having a wee."
+],
+[
+8.064,
+9.52,
+"W",
+"Blessings on it."
+]
+],
+"m": {
+"pee": 0
+},
+"dur": 10.167
+},
+{
+"id": "cup",
+"lines": [
+[
+0.5,
+2.278,
+"W",
+"Tell the cup your name."
+],
+[
+2.598,
+4.238,
+"J",
+"Hello, cup. I'm Joe."
+],
+[
+5.658,
+7.528,
+"J",
+"Finally. Now I can relax."
+],
+[
+8.348,
+10.494,
+"J",
+"Now I'm waiting for it to WORK."
+]
+],
+"m": {
+"drink": 4.558
+},
+"dur": 11.033
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "ask",
+"lines": [
+[
+0.5,
+1.91,
+"W",
+"Are you normal?"
+],
+[
+2.23,
+3.23,
+"J",
+"Yes."
+],
+[
+4.55,
+5.96,
+"W",
+"Are you normal?"
+],
+[
+6.28,
+7.644,
+"J",
+"I'm afraid so."
+],
+[
+8.964,
+10.374,
+"W",
+"Are you normal?"
+],
+[
+11.894,
+13.12,
+"J",
+"I think so."
+]
+],
+"m": {
+"c1": 3.55,
+"c2": 7.964,
+"c3": 13.44
+},
+"dur": 14.367
+},
+{
+"id": "split",
+"lines": [
+[
+1.8,
+3.578,
+"A",
+"We're off to visit God."
+],
+[
+3.898,
+5.262,
+"J",
+"Don't wait up."
+],
+[
+5.982,
+7.945,
+"V",
+"And what do I do?"
+],
+[
+8.265,
+9.859,
+"J",
+"You guard the body."
+],
+[
+10.179,
+12.731,
+"V",
+"I always guard the body."
+]
+],
+"m": {
+"split": 0
+},
+"dur": 13.567
+},
+{
+"id": "god1",
+"lines": [
+[
+3.6,
+6.022,
+"A",
+"It's in the gaps between the colours."
+],
+[
+6.842,
+8.298,
+"J",
+"It's holding us.",
+1
+]
+],
+"m": {},
+"dur": 10.033
+},
+{
+"id": "guard1",
+"lines": [
+[
+0.6,
+2.734,
+"V",
+"Nothing to report."
+],
+[
+4.054,
+6.211,
+"V",
+"He's found the carpet."
+],
+[
+7.931,
+11.003,
+"V",
+"He's been feeling the carpet for an hour."
+]
+],
+"m": {},
+"dur": 11.933
+},
+{
+"id": "god2",
+"lines": [
+[
+2.2,
+4.53,
+"J",
+"Can we come back without the drink?"
+],
+[
+4.85,
+6.904,
+"A",
+"It says we never really left."
+]
+],
+"m": {},
+"dur": 8.433
+},
+{
+"id": "back",
+"lines": [
+[
+0.8,
+3.113,
+"V",
+"You're late. How was it?"
+],
+[
+3.433,
+4.433,
+"J",
+"Big."
+],
+[
+5.453,
+7.6,
+"V",
+"Did it ask about me?"
+],
+[
+8.62,
+10.904,
+"J",
+"It said you could have a sit down."
+],
+[
+12.524,
+16.656,
+"V",
+"I haven't had a sit down since 1979."
+]
+],
+"m": {
+"sit": 16.976
+},
+"dur": 19.2
+},
+{
+"id": "stilts",
+"lines": [
+[
+1.2,
+3.254,
+"J",
+"That lady is beating GRAVITY.",
+"loud"
+],
+[
+3.574,
+5.812,
+"W",
+"Those are stilts. Are you normal?"
+],
+[
+6.932,
+7.932,
+"J",
+"No."
+],
+[
+8.252,
+9.252,
+"W",
+"Good."
+],
+[
+10.172,
+11.426,
+"V",
+"Blessings."
+]
+],
+"m": {},
+"dur": 12.567
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
