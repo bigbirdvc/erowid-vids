@@ -1,0 +1,288 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.83,
+"W",
+"Forty people. All with instruments."
+],
+[
+3.15,
+5.204,
+"W",
+"This is going to be horrible.",
+1
+],
+[
+5.824,
+8.154,
+"H",
+"You must be Wren! What do you play?"
+],
+[
+8.474,
+9.562,
+"W",
+"Nothing."
+],
+[
+9.882,
+10.97,
+"H",
+"Perfect."
+]
+],
+"m": {},
+"dur": 11.6
+},
+{
+"id": "night",
+"lines": [
+[
+2.4,
+4.132,
+"W",
+"Oh. It's not horrible."
+],
+[
+5.252,
+7.352,
+"C",
+"Lovely work. Back here at ten."
+],
+[
+7.672,
+9.266,
+"W",
+"Ten tomorrow night."
+],
+[
+9.986,
+11.672,
+"C",
+"Ten tomorrow morning."
+],
+[
+12.792,
+14.984,
+"W",
+"Nobody does this in the MORNING!",
+"loud"
+]
+],
+"m": {},
+"dur": 15.333
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "ten",
+"lines": [
+[
+0.6,
+2.746,
+"C",
+"It's five times stronger today."
+],
+[
+3.066,
+4.936,
+"W",
+"Good morning to you, too."
+]
+],
+"m": {
+"drink": 5.256
+},
+"dur": 6.467
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "LATER THAT MORNING",
+"lines": [],
+"m": {}
+},
+{
+"id": "mat",
+"lines": [
+[
+1.0,
+2.594,
+"W",
+"Hold on to the mat.",
+1
+],
+[
+5.114,
+6.014,
+"V",
+"Psst."
+],
+[
+6.834,
+9.395,
+"V",
+"Come here. I want to show you something."
+],
+[
+9.715,
+11.723,
+"W",
+"I'm meant to stay on my mat."
+],
+[
+12.043,
+14.434,
+"V",
+"I've come ninety-three million miles."
+],
+[
+15.454,
+17.1,
+"V",
+"You can do three feet."
+]
+],
+"m": {
+"beam": 3.714
+},
+"dur": 17.933
+},
+{
+"id": "crawl",
+"lines": [
+[
+2.0,
+3.0,
+"W",
+"Oh!"
+],
+[
+3.32,
+5.063,
+"V",
+"There. Shoulders down."
+],
+[
+5.383,
+7.667,
+"W",
+"How long have they been like that?"
+],
+[
+7.987,
+10.502,
+"V",
+"Since about 1998."
+]
+],
+"m": {
+"crawl": 0
+},
+"dur": 11.233
+},
+{
+"id": "up",
+"lines": [
+[
+2.6,
+5.068,
+"W",
+"I had no idea I was carrying all that.",
+1
+],
+[
+5.888,
+7.927,
+"V",
+"Leave it. I'll dry it out."
+]
+],
+"m": {},
+"dur": 10.267
+},
+{
+"id": "lap",
+"lines": [
+[
+0.6,
+1.642,
+"H",
+"Bucket."
+],
+[
+1.962,
+3.464,
+"W",
+"I don't need a..."
+],
+[
+5.284,
+6.786,
+"W",
+"How did you KNOW?"
+],
+[
+7.106,
+8.608,
+"H",
+"It's what I play."
+]
+],
+"m": {
+"sick": 3.784
+},
+"dur": 9.433
+},
+{
+"id": "dance",
+"lines": [
+[
+2.8,
+4.9,
+"W",
+"The whole universe is dancing!",
+"loud"
+],
+[
+5.22,
+6.7,
+"V",
+"That's me, mostly."
+],
+[
+7.62,
+10.292,
+"V",
+"I've got to go. They need me in Peru."
+],
+[
+10.612,
+12.206,
+"W",
+"Same time tomorrow?"
+],
+[
+12.926,
+14.142,
+"V",
+"Ten o'clock."
+]
+],
+"m": {},
+"dur": 15.267
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
