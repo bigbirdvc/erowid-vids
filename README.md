@@ -38,7 +38,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 - `zeesersow/Zeesersow.mp4`: the full-quality master. The other films' masters are over GitHub's 100 MB limit, so they aren't here.
 - `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
 - `kit/`: the shared engine, sound library and scripts that new films start from.
-- `.claude/skills/`: the two animation styles as Claude skills, `erowid1design` (LSD) and `erowidmushroomdesign` (magic mushrooms).
+- `.claude/skills/`: the three animation styles as Claude skills, `erowid1design` (LSD), `erowidmushroomdesign` (magic mushrooms) and `erowidayahuascadesign` (ayahuasca).
 
 ## Adding a film
 1. Make a folder named after the film, with `watch.mp4`, `poster.jpg` (1280x720) and its source in `film/`.
@@ -48,7 +48,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 Web copy of a finished film:
 
 ```sh
-ffmpeg -i Film.mp4 -c:v libx264 -crf 25 -maxrate 2400k -bufsize 5M -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart watch.mp4
+ffmpeg -i Film.mp4 -c:v libx264 -preset fast -tune animation -crf 30 -maxrate 1000k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart watch.mp4
 ```
 
 ## Remaking a film

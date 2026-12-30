@@ -14,6 +14,7 @@ a{color:#8fe6f2}
 .pick select{appearance:none;font:400 clamp(24px,3vw,32px)/1.1 "Lilita One",sans-serif;color:var(--ink);background:#ffe14d url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 8l8 9 8-9' fill='none' stroke='%231d1630' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") right 18px center/24px no-repeat;border:0;border-radius:16px;padding:14px 60px 14px 22px;max-width:100%;cursor:pointer}
 .tag{display:inline-block;margin:16px 0 0;padding:4px 13px;border-radius:99px;font-size:16px;font-weight:700;line-height:1.4;color:var(--ink);background:#c9b0ff;text-decoration:none}
 .tag.magic-mushrooms{background:#f0b04a}
+.tag.ayahuasca{background:#3fc59a}
 .film{display:block;color:inherit;text-decoration:none}
 .shot{position:relative;display:block;border:6px solid var(--c);border-radius:18px;overflow:hidden;background:#000;transition:transform .18s ease-out}
 .shot img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
