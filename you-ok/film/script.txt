@@ -1,0 +1,81 @@
+voice V bm_lewis 0.92 0.92
+# open
+@car 2.2
+F: Did the car survive?
+N: Most of it.
+~0.3
+# hut
+~0.5
+M: One small glass. All at once.
+@drink 1.5
+N: It's like very angry wine.
+~0.3
+M: You OK?
+N: Si.
+~0.3
+# title
+~3.0
+## c1 HALF AN HOUR LATER
+# lie
+~1.0
+N: Oh, that's pretty.*
+~0.4
+M: You OK?
+~1.2
+N: Am I OK?*
+~1.3
+N: Si.
+~0.3
+# ask
+~0.5
+N: I think it's finished.
+F: Was it good?
+N: I didn't get a spirit animal.
+M: You could always drink more.
+~0.7
+N: How bad could it be?
+@again 1.2
+# dogs
+@bark 1.8
+N: Why are there FORTY DOGS?^
+F: I think it's about a dozen.
+N: Why did I drink it AGAIN?^
+M: You OK?
+N: Can I get back to you?
+~0.3
+# talk
+@hush 1.3
+V: Sorry about the noise.
+~0.5
+N: I can understand you.
+V: Everybody can. Mostly they don't ask.
+N: What were you fighting about?
+V: A chicken bone.
+V: We're over it now.
+~0.4
+N: Are we the same, you and me?
+V: Same song. Different ears.
+~0.4
+# light
+~1.6
+N: Is that everybody?*
+V: That's everybody.
+~0.5
+N: Is that me down there?*
+V: Looks like you. It's cold out, mind.
+N: I'll go back in, then.*
+@back 1.0
+# dawn
+~0.8
+F: You OK?
+~0.8
+N: You know what? I am.
+~0.5
+V: Nobody ever asks the dog.
+~0.9
+N: You OK?
+~0.9
+V: Si.
+~0.9
+# end
+~5.0
