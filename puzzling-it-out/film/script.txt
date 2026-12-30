@@ -1,0 +1,93 @@
+voice V bm_george 0.82 0.88
+# open
+~0.5
+P: Fifty recipes.
+N: Which one's right?
+P: None of them agree.
+N: On what?
+P: This one says boil it for five minutes.
+P: This one says TWELVE HOURS.
+N: So which do we do?
+~0.4
+P: The average.
+~0.3
+V: Blup.
+~0.3
+# title
+~3.3
+## c1 SIX HOURS LATER
+# steam
+~0.9
+N: I can't see the fridge.
+P: Write that down.
+~0.3
+N: Is that a FROG?
+P: Write that down.
+~0.4
+V: Stir me.
+P: Did you say something?
+N: No.
+V: Other way.
+@stir 1.6
+# sip
+~0.5
+P: Small sips. For science.
+N: It's got BITS in.
+P: Don't think about the bits.
+~0.6
+N: I'm thinking about the bits.
+@run 2.2
+P: Subject one has left the room.
+~0.4
+## c2 TWO HOURS LATER
+# nothing
+~0.8
+P: Results.
+~0.8
+P: None.
+N: I feel empty.
+P: That's not the brew.
+~0.5
+N: We've got a gram of mushrooms left.
+P: That's a DIFFERENT experiment.
+~0.3
+N: And a candy cane tea bag.
+~0.9
+P: For science.
+V: NOW we're cooking.
+# cosmos
+~0.5
+@lift 2.6
+P: Oh.
+~0.4
+V: You might want to write this down.
+P: I can't find my hands.
+@stars 4.0
+P: What was the variable?
+V: You changed six things at once.
+P: I KNOW.
+~0.4
+V: You're the variable, love.
+~0.7
+N: I can see a calendar.
+P: What does it say?
+N: It's ALL Saturdays.
+@mid 5.0
+N: Happy new year.
+P: It's always been new year.
+~0.6
+# morning
+~0.6
+@crunch 1.4
+N: This is the best toast in history.
+P: I made notes!
+~0.4
+P: "Everything is spoon."
+~0.8
+N: Is that a result?
+P: It's not a clean experiment.
+~0.4
+V: Speaking of clean.
+~1.3
+# end
+~5.4

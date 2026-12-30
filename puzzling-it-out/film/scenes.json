@@ -1,0 +1,374 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+1.864,
+"P",
+"Fifty recipes."
+],
+[
+2.184,
+3.732,
+"N",
+"Which one's right?"
+],
+[
+4.052,
+5.646,
+"P",
+"None of them agree."
+],
+[
+5.966,
+7.054,
+"N",
+"On what?"
+],
+[
+7.374,
+9.888,
+"P",
+"This one says boil it for five minutes."
+],
+[
+10.208,
+12.17,
+"P",
+"This one says TWELVE HOURS."
+],
+[
+12.49,
+14.038,
+"N",
+"So which do we do?"
+],
+[
+14.758,
+16.03,
+"P",
+"The average."
+],
+[
+16.65,
+17.835,
+"V",
+"Blup."
+]
+],
+"m": {},
+"dur": 18.467
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "SIX HOURS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "steam",
+"lines": [
+[
+0.9,
+2.678,
+"N",
+"I can't see the fridge."
+],
+[
+2.998,
+4.454,
+"P",
+"Write that down."
+],
+[
+5.074,
+6.484,
+"N",
+"Is that a FROG?"
+],
+[
+6.804,
+8.26,
+"P",
+"Write that down."
+],
+[
+8.98,
+10.463,
+"V",
+"Stir me."
+],
+[
+10.783,
+12.515,
+"P",
+"Did you say something?"
+],
+[
+12.835,
+13.835,
+"N",
+"No."
+],
+[
+14.155,
+15.735,
+"V",
+"Other way."
+]
+],
+"m": {
+"stir": 16.055
+},
+"dur": 17.667
+},
+{
+"id": "sip",
+"lines": [
+[
+0.5,
+2.324,
+"P",
+"Small sips. For science."
+],
+[
+2.644,
+4.146,
+"N",
+"It's got BITS in."
+],
+[
+4.466,
+6.428,
+"P",
+"Don't think about the bits."
+],
+[
+7.348,
+9.356,
+"N",
+"I'm thinking about the bits."
+],
+[
+11.876,
+13.976,
+"P",
+"Subject one has left the room."
+]
+],
+"m": {
+"run": 9.676
+},
+"dur": 14.7
+},
+{
+"id": "c2",
+"dur": 1.3,
+"card": "TWO HOURS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "nothing",
+"lines": [
+[
+0.8,
+1.888,
+"P",
+"Results."
+],
+[
+3.008,
+4.008,
+"P",
+"None."
+],
+[
+4.328,
+5.646,
+"N",
+"I feel empty."
+],
+[
+5.966,
+7.606,
+"P",
+"That's not the brew."
+],
+[
+8.426,
+10.756,
+"N",
+"We've got a gram of mushrooms left."
+],
+[
+11.076,
+13.176,
+"P",
+"That's a DIFFERENT experiment."
+],
+[
+13.796,
+15.666,
+"N",
+"And a candy cane tea bag."
+],
+[
+16.886,
+18.158,
+"P",
+"For science."
+],
+[
+18.478,
+20.766,
+"V",
+"NOW we're cooking."
+]
+],
+"m": {},
+"dur": 21.1
+},
+{
+"id": "cosmos",
+"lines": [
+[
+3.1,
+4.1,
+"P",
+"Oh."
+],
+[
+4.82,
+7.671,
+"V",
+"You might want to write this down."
+],
+[
+7.991,
+9.723,
+"P",
+"I can't find my hands."
+],
+[
+14.043,
+15.775,
+"P",
+"What was the variable?"
+],
+[
+16.095,
+19.227,
+"V",
+"You changed six things at once."
+],
+[
+19.547,
+20.589,
+"P",
+"I KNOW."
+],
+[
+21.309,
+24.285,
+"V",
+"You're the variable, love."
+],
+[
+25.305,
+26.991,
+"N",
+"I can see a calendar."
+],
+[
+27.311,
+28.813,
+"P",
+"What does it say?"
+],
+[
+29.133,
+30.727,
+"N",
+"It's ALL Saturdays."
+],
+[
+36.047,
+37.457,
+"N",
+"Happy new year."
+],
+[
+37.777,
+39.693,
+"P",
+"It's always been new year."
+]
+],
+"m": {
+"lift": 0.5,
+"stars": 10.043,
+"mid": 31.047
+},
+"dur": 40.633
+},
+{
+"id": "morning",
+"lines": [
+[
+2.0,
+4.284,
+"N",
+"This is the best toast in history."
+],
+[
+4.604,
+5.922,
+"P",
+"I made notes!"
+],
+[
+6.642,
+8.374,
+"P",
+"\"Everything is spoon.\""
+],
+[
+9.494,
+10.996,
+"N",
+"Is that a result?"
+],
+[
+11.316,
+13.324,
+"P",
+"It's not a clean experiment."
+],
+[
+14.044,
+16.379,
+"V",
+"Speaking of clean."
+]
+],
+"m": {
+"crunch": 0.6
+},
+"dur": 18.0
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.4
+}
+]

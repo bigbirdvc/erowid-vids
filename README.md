@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Puzzling It Out](https://bigbirdvc.github.io/erowid-vids/puzzling-it-out/) | 2:22 | Magic Mushrooms | ["Puzzling Out a Recipe and a Magic Experience" by Maggie1215](https://erowid.org/experiences/exp.php?ID=94343) |
 | [The Third Jump](https://bigbirdvc.github.io/erowid-vids/the-third-jump/) | 2:34 | Magic Mushrooms | ["Being Led to the Heart of the Question" by 91](https://erowid.org/experiences/exp.php?ID=17787) |
 | [Textures Are Our Friends](https://bigbirdvc.github.io/erowid-vids/textures-are-our-friends/) | 2:40 | Magic Mushrooms | ["Textures Are Our Friends" by Xmosis](https://erowid.org/experiences/exp.php?ID=106121) |
 | [Where Is Mark?](https://bigbirdvc.github.io/erowid-vids/where-is-mark/) | 2:19 | Magic Mushrooms | ["Escalante Dreaming" by Fielding Mellish](https://erowid.org/experiences/exp.php?ID=8253) |
