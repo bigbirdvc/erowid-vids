@@ -6,7 +6,7 @@ Style and workflow: `.claude/skills/erowid1design/SKILL.md` (LSD), and `.claude/
 - For new films commit only the web copy (`watch.mp4`), not the full-quality master: files must stay under 100 MB and the site under 1 GB. `zeesersow/Zeesersow.mp4` is the one master kept here, because its old repo is being retired.
 - Start new films from `kit/`: `new.sh` makes a working folder, `gen.py` turns `script.txt` into timings and voice, `look.py` draws every line, `film.sh` films, `pub.py` makes the web copy, lists it, commits and pushes. `new.sh`, `film.sh` and `pub.py` have this machine's paths at the top (`/home/claude/f`, `/home/claude/erowid-vids`), so check those first.
 - Mushroom films: `new.sh <dir> mush` adds `mush.js` and `mush.py`. Ayahuasca films: `new.sh <dir> aya` adds `aya.js` and `aya.py`. Every film in `films.json` needs a `drug` label (`Ayahuasca`, `Magic Mushrooms` or `LSD`): the homepage dropdown is built from it.
-- The site limit is 1 GB (GitHub Pages). Check `du -sh --exclude=.git .` before adding films.
+- The site is full: about 977 MB of the 1 GB GitHub Pages limit (December 2026), 86 MB of it `zeesersow/Zeesersow.mp4`. Before adding films, ask Dan about moving that master, starting a second repo, or re-encoding the older films with the settings now in `kit/pub.py`.
 - Each film keeps its own copy of the kit. Fix a shared problem in `kit/`, not only in one film.
 - Whatever a scene changes in `CAST` is undone before each frame. Anything else a scene changes needs undoing in `RESET`.
 - No strobing: nothing full-screen may flash or jump more than about twice a second. Turn or drift it instead.
