@@ -19,7 +19,7 @@ Same puppets and engine, 6 px ink outline, flat fills, Lilita One, white speech 
 | Movement | spins, wobbles, zooms | breathes: everything swells and settles together, about once every 6 seconds |
 | Edges of the frame | tabs, eyes, stars | mushrooms sprouting in corners, drifting spores, root threads joining things up |
 | Light | clean and cool | a light warm wash (`#ffe3b4`, about a third strength), candle glow |
-| Time cards | black, white letters | loam brown `#2b211f`, cream letters, a mushroom or two growing |
+| Time cards | black, white letters | loam brown `#2b231f`, cream letters, a mushroom or two growing |
 | Title and end card | rings, checker | big honey and cream words that pop in one by one; dark moss green end card |
 | Music | synths, bass, wub | thumb piano, wooden flute, hand drum, soft hum |
 | Comedy | mania, cosmic nonsense | giggles, politeness, being very moved by a carpet |
