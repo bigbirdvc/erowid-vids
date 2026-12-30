@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Touching the Veil](https://bigbirdvc.github.io/erowid-vids/touching-the-veil/) | 2:00 | Magic Mushrooms | ["Touching the Veil" by Borderland](https://erowid.org/experiences/exp.php?ID=117523) |
 | [I Was a Platypus](https://bigbirdvc.github.io/erowid-vids/i-was-a-platypus/) | 2:37 | Magic Mushrooms | ["I Was a Platypus" by YetAnotherOddGuy](https://erowid.org/experiences/exp.php?ID=68658) |
 | [Just Coming Through](https://bigbirdvc.github.io/erowid-vids/just-coming-through/) | 2:29 | Magic Mushrooms | ["An Afternoon in the Garden of Eden" by TreeFox](https://erowid.org/experiences/exp.php?ID=85667) |
 | [Paydirt](https://bigbirdvc.github.io/erowid-vids/paydirt/) | 2:21 | Magic Mushrooms | ["Hedonistic Paydirt feat. Soundwave" by Stormy](https://erowid.org/experiences/exp.php?ID=118035) |

@@ -1,0 +1,84 @@
+voice V af_heart 0.82 1.22
+# open
+~0.6
+D: How much is that?
+I: Eight grams.
+R: Is that a LOT?
+I: It's all of them.
+~0.3
+D: We'll just sit here, then.
+~0.3
+I: Please teach me.
+V: Oh! She's polite.
+~0.3
+# blanket
+~0.4
+I: Bit chilly.
+@pile 4.2
+R: Is she UNDER there?
+D: Somewhere.
+~0.3
+# title
+~3.3
+# under
+~0.7
+V: Mind the step.
+I: Is this the other side?
+V: It's the other side of the blanket.
+~0.8
+V: And also that.
+@sky 3.6
+I: Oh, LOOK at it.
+V: We made it this morning.
+# lights
+~0.8
+I: Mum? Dad?
+~0.3
+I: Are they all right?
+V: They're dancing.
+@waltz 3.4
+V: He thinks he's leading.
+I: He ALWAYS thought that.
+~0.5
+I: Thank you. Thank you. Thank you.
+V: You're welcome. You're welcome.
+# ride
+~0.5
+I: What's this bit?
+V: This is the ride.
+@go 2.6
+I: It's FRIGHTENING!^
+V: That's the good bit!
+@loop 4.6
+~0.2
+I: AGAIN!^
+~0.6
+# stage
+~0.6
+D: She's up.
+I: I have a message from DEATH.
+R: Is it long?
+@beat 1.2
+I: You are all going to be FINE!^
+~0.4
+I: He says be nice.
+~0.4
+I: And ring your sister, Ray.
+~0.9
+R: How does he KNOW?
+@bow 2.4
+V: She's good.
+# after
+~0.8
+I: I can't explain it.
+D: You explained it for FOUR HOURS.
+~0.4
+I: Did I get to the end?
+R: There was an INTERVAL.
+~0.4
+I: Is there cake?
+~0.3
+V: Save us a bit.
+~1.6
+# end
+~5.6

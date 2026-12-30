@@ -1,0 +1,330 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.6,
+2.102,
+"D",
+"How much is that?"
+],
+[
+2.422,
+3.694,
+"I",
+"Eight grams."
+],
+[
+4.014,
+5.378,
+"R",
+"Is that a LOT?"
+],
+[
+5.698,
+7.2,
+"I",
+"It's all of them."
+],
+[
+7.82,
+9.736,
+"D",
+"We'll just sit here, then."
+],
+[
+10.356,
+11.812,
+"I",
+"Please teach me."
+],
+[
+12.132,
+13.578,
+"V",
+"Oh! She's polite."
+]
+],
+"m": {},
+"dur": 14.2
+},
+{
+"id": "blanket",
+"lines": [
+[
+0.4,
+1.626,
+"I",
+"Bit chilly."
+],
+[
+6.146,
+7.74,
+"R",
+"Is she UNDER there?"
+],
+[
+8.06,
+9.24,
+"D",
+"Somewhere."
+]
+],
+"m": {
+"pile": 1.946
+},
+"dur": 9.867
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.3
+},
+{
+"id": "under",
+"lines": [
+[
+0.7,
+1.839,
+"V",
+"Mind the step."
+],
+[
+2.159,
+3.937,
+"I",
+"Is this the other side?"
+],
+[
+4.257,
+6.158,
+"V",
+"It's the other side of the blanket."
+],
+[
+7.278,
+8.536,
+"V",
+"And also that."
+],
+[
+12.456,
+13.866,
+"I",
+"Oh, LOOK at it."
+],
+[
+14.186,
+15.657,
+"V",
+"We made it this morning."
+]
+],
+"m": {
+"sky": 8.856
+},
+"dur": 16.0
+},
+{
+"id": "lights",
+"lines": [
+[
+0.8,
+1.934,
+"I",
+"Mum? Dad?"
+],
+[
+2.554,
+4.148,
+"I",
+"Are they all right?"
+],
+[
+4.468,
+5.635,
+"V",
+"They're dancing."
+],
+[
+9.355,
+10.877,
+"V",
+"He thinks he's leading."
+],
+[
+11.197,
+12.975,
+"I",
+"He ALWAYS thought that."
+],
+[
+13.795,
+15.987,
+"I",
+"Thank you. Thank you. Thank you."
+],
+[
+16.307,
+18.178,
+"V",
+"You're welcome. You're welcome."
+]
+],
+"m": {
+"waltz": 5.955
+},
+"dur": 18.5
+},
+{
+"id": "ride",
+"lines": [
+[
+0.5,
+1.956,
+"I",
+"What's this bit?"
+],
+[
+2.276,
+3.561,
+"V",
+"This is the ride."
+],
+[
+6.481,
+7.983,
+"I",
+"It's FRIGHTENING!",
+"loud"
+],
+[
+8.303,
+9.6,
+"V",
+"That's the good bit!"
+],
+[
+14.72,
+15.72,
+"I",
+"AGAIN!",
+"loud"
+]
+],
+"m": {
+"go": 3.881,
+"loop": 9.92
+},
+"dur": 16.667
+},
+{
+"id": "stage",
+"lines": [
+[
+0.6,
+1.734,
+"D",
+"She's up."
+],
+[
+2.054,
+4.062,
+"I",
+"I have a message from DEATH."
+],
+[
+4.382,
+5.608,
+"R",
+"Is it long?"
+],
+[
+7.128,
+9.182,
+"I",
+"You are all going to be FINE!",
+"loud"
+],
+[
+9.902,
+11.358,
+"I",
+"He says be nice."
+],
+[
+12.078,
+13.994,
+"I",
+"And ring your sister, Ray."
+],
+[
+15.214,
+16.716,
+"R",
+"How does he KNOW?"
+],
+[
+19.436,
+20.456,
+"V",
+"She's good."
+]
+],
+"m": {
+"beat": 5.928,
+"bow": 17.036
+},
+"dur": 20.8
+},
+{
+"id": "after",
+"lines": [
+[
+0.8,
+2.394,
+"I",
+"I can't explain it."
+],
+[
+2.714,
+4.906,
+"D",
+"You explained it for FOUR HOURS."
+],
+[
+5.626,
+7.312,
+"I",
+"Did I get to the end?"
+],
+[
+7.632,
+9.364,
+"R",
+"There was an INTERVAL."
+],
+[
+10.084,
+11.448,
+"I",
+"Is there cake?"
+],
+[
+12.068,
+13.27,
+"V",
+"Save us a bit."
+]
+],
+"m": {},
+"dur": 15.2
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.6
+}
+]
