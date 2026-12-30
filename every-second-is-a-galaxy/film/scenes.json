@@ -1,0 +1,304 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.646,
+"T",
+"Did he fill yours up that much?"
+],
+[
+2.966,
+4.238,
+"G",
+"Mine's half."
+],
+[
+4.558,
+6.106,
+"T",
+"Mine's to the TOP."
+],
+[
+6.426,
+8.158,
+"S",
+"I looked at you first."
+]
+],
+"m": {
+"drink": 8.878
+},
+"dur": 10.1
+},
+{
+"id": "fire",
+"lines": [
+[
+1.0,
+3.439,
+"V",
+"Evening. Mind your knees."
+],
+[
+3.759,
+5.261,
+"T",
+"Is that the fire?"
+],
+[
+5.581,
+8.251,
+"V",
+"I'll be up all night. So will you."
+]
+],
+"m": {},
+"dur": 9.0
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "knot",
+"lines": [
+[
+1.0,
+2.962,
+"T",
+"There's a knot in my tummy."
+],
+[
+3.282,
+5.444,
+"V",
+"They're seeing to it now."
+],
+[
+6.764,
+8.082,
+"T",
+"Who are they?"
+],
+[
+8.402,
+11.186,
+"V",
+"When it comes out, you get a present."
+],
+[
+13.706,
+15.3,
+"T",
+"What's the present?"
+],
+[
+15.62,
+18.002,
+"V",
+"Wash your face first."
+]
+],
+"m": {
+"out": 11.905
+},
+"dur": 18.733
+},
+{
+"id": "desk",
+"lines": [
+[
+1.0,
+2.226,
+"T",
+"Is that me?"
+],
+[
+3.046,
+4.502,
+"T",
+"What am I doing?"
+],
+[
+5.422,
+6.51,
+"G",
+"Nothing."
+],
+[
+6.83,
+8.056,
+"T",
+"Since when?"
+],
+[
+8.876,
+9.876,
+"G",
+"March."
+]
+],
+"m": {},
+"dur": 10.8
+},
+{
+"id": "path",
+"lines": [
+[
+0.8,
+2.67,
+"T",
+"Man. We can't waste time."
+],
+[
+3.59,
+5.828,
+"G",
+"I know. Every second is a galaxy."
+],
+[
+7.348,
+8.988,
+"T",
+"Where are you going?"
+],
+[
+9.308,
+10.488,
+"G",
+"For a wee."
+]
+],
+"m": {},
+"dur": 11.233
+},
+{
+"id": "jokes",
+"lines": [
+[
+0.6,
+2.102,
+"S",
+"How is everybody?"
+],
+[
+3.222,
+5.322,
+"S",
+"Good. Go and brush your teeth."
+],
+[
+7.242,
+8.836,
+"S",
+"Then have a shower."
+]
+],
+"m": {
+"lol": 5.642,
+"lol2": 9.156
+},
+"dur": 10.967
+},
+{
+"id": "dog",
+"lines": [
+[
+2.0,
+3.686,
+"T",
+"Everybody's in there.",
+1
+],
+[
+4.806,
+6.262,
+"T",
+"You're in there!",
+"loud"
+],
+[
+6.582,
+8.954,
+"V",
+"She's been trying to tell you."
+]
+],
+"m": {},
+"dur": 10.2
+},
+{
+"id": "choose",
+"lines": [
+[
+0.5,
+2.508,
+"S",
+"Is it enough? I can stop it."
+],
+[
+3.528,
+5.076,
+"T",
+"No. I'll carry on."
+],
+[
+5.396,
+7.358,
+"S",
+"Good. Then sit up straight."
+]
+],
+"m": {},
+"dur": 8.1
+},
+{
+"id": "home",
+"lines": [
+[
+0.8,
+2.167,
+"V",
+"Morning."
+],
+[
+2.487,
+4.035,
+"T",
+"You're the cooker."
+],
+[
+4.355,
+6.042,
+"V",
+"I get about."
+],
+[
+6.762,
+8.54,
+"T",
+"I never got my present."
+],
+[
+9.56,
+11.709,
+"V",
+"That's it. You're in it."
+]
+],
+"m": {
+"leash": 13.229
+},
+"dur": 14.833
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
