@@ -1,0 +1,79 @@
+voice V am_puck 1.08 1.08
+# open
+~0.4
+K: So when are you going to do it?
+N: I read an article. It had nappies in it.
+~0.4
+## c1 TWO YEARS LATER
+# pour
+~0.5
+S: Are you sensitive?
+~0.6
+N: No?
+@pour 3.4
+N: Did he just put some back?
+K: He put some back.
+~0.2
+@drink 1.2
+N: Battery acid. With herbs.
+~0.2
+# title
+~3.2
+# wait
+~1.4
+N: Something's happening.*
+K: BLURGH.
+N: Something's happening to Kit.*
+~0.4
+# laser
+~1.8
+N: I'm very hot. I'm very hot.
+@pop 0.8
+V: Okay! So we're going to do this.
+N: Do what?
+V: And it won't be that bad.
+N: What won't?
+V: And after it, everything's going to be great.
+~0.3
+V: Are you ready?
+N: No.
+V: Here we go!
+@go 2.0
+# after
+~0.8
+V: See?
+N: That was the worst thing ever.
+~0.5
+N: I feel AMAZING.^
+~0.3
+# thought
+~0.8
+N: Did I lock the car?*
+V: Ooh. Don't follow that.
+N: What if I never come down?*
+V: Or that. Breathe.
+@breath 3.0
+N: They pop.
+V: They're only thoughts.
+~0.3
+# circle
+~0.8
+K: BLURGH.
+S: Everybody. Breathe with him.
+@all 3.6
+K: Thanks, everyone.
+~0.4
+# what
+~1.0
+V: Do you want to know what enlightenment is?
+N: Yes.
+@one 2.8
+V: There you go.
+~0.6
+N: That's IT?
+V: That's it. It's always on.
+~0.5
+V: It's just terribly quiet.
+~1.0
+# end
+~5.0

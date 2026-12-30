@@ -1,0 +1,316 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.4,
+2.546,
+"K",
+"So when are you going to do it?"
+],
+[
+2.866,
+5.426,
+"N",
+"I read an article. It had nappies in it."
+]
+],
+"m": {},
+"dur": 6.167
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "TWO YEARS LATER",
+"lines": [],
+"m": {}
+},
+{
+"id": "pour",
+"lines": [
+[
+0.5,
+2.048,
+"S",
+"Are you sensitive?"
+],
+[
+2.968,
+3.968,
+"N",
+"No?"
+],
+[
+7.688,
+9.604,
+"N",
+"Did he just put some back?"
+],
+[
+9.924,
+11.426,
+"K",
+"He put some back."
+],
+[
+13.146,
+15.016,
+"N",
+"Battery acid. With herbs."
+]
+],
+"m": {
+"pour": 4.288,
+"drink": 11.946
+},
+"dur": 15.567
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "wait",
+"lines": [
+[
+1.4,
+3.132,
+"N",
+"Something's happening.",
+1
+],
+[
+3.452,
+4.494,
+"K",
+"BLURGH."
+],
+[
+4.814,
+6.868,
+"N",
+"Something's happening to Kit.",
+1
+]
+],
+"m": {},
+"dur": 7.6
+},
+{
+"id": "laser",
+"lines": [
+[
+1.8,
+3.762,
+"N",
+"I'm very hot. I'm very hot."
+],
+[
+4.882,
+6.517,
+"V",
+"Okay! So we're going to do this."
+],
+[
+6.837,
+7.925,
+"N",
+"Do what?"
+],
+[
+8.245,
+9.559,
+"V",
+"And it won't be that bad."
+],
+[
+9.879,
+11.105,
+"N",
+"What won't?"
+],
+[
+11.425,
+13.636,
+"V",
+"And after it, everything's going to be great."
+],
+[
+14.256,
+15.228,
+"V",
+"Are you ready?"
+],
+[
+15.548,
+16.548,
+"N",
+"No."
+],
+[
+16.868,
+17.834,
+"V",
+"Here we go!"
+]
+],
+"m": {
+"pop": 4.082,
+"go": 18.154
+},
+"dur": 20.167
+},
+{
+"id": "after",
+"lines": [
+[
+0.8,
+1.7,
+"V",
+"See?"
+],
+[
+2.02,
+4.12,
+"N",
+"That was the worst thing ever."
+],
+[
+4.94,
+6.35,
+"N",
+"I feel AMAZING.",
+"loud"
+]
+],
+"m": {},
+"dur": 7.0
+},
+{
+"id": "thought",
+"lines": [
+[
+0.8,
+2.394,
+"N",
+"Did I lock the car?",
+1
+],
+[
+2.714,
+3.965,
+"V",
+"Ooh. Don't follow that."
+],
+[
+4.285,
+6.201,
+"N",
+"What if I never come down?",
+1
+],
+[
+6.521,
+7.668,
+"V",
+"Or that. Breathe."
+],
+[
+10.988,
+12.122,
+"N",
+"They pop."
+],
+[
+12.442,
+13.57,
+"V",
+"They're only thoughts."
+]
+],
+"m": {
+"breath": 7.988
+},
+"dur": 14.2
+},
+{
+"id": "circle",
+"lines": [
+[
+0.8,
+1.842,
+"K",
+"BLURGH."
+],
+[
+2.162,
+4.17,
+"S",
+"Everybody. Breathe with him."
+],
+[
+8.09,
+9.592,
+"K",
+"Thanks, everyone."
+]
+],
+"m": {
+"all": 4.49
+},
+"dur": 10.333
+},
+{
+"id": "what",
+"lines": [
+[
+1.0,
+2.865,
+"V",
+"Do you want to know what enlightenment is?"
+],
+[
+3.185,
+4.185,
+"N",
+"Yes."
+],
+[
+7.305,
+8.249,
+"V",
+"There you go."
+],
+[
+9.169,
+10.349,
+"N",
+"That's IT?"
+],
+[
+10.669,
+12.015,
+"V",
+"That's it. It's always on."
+],
+[
+12.835,
+14.28,
+"V",
+"It's just terribly quiet."
+]
+],
+"m": {
+"one": 4.505
+},
+"dur": 15.633
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]

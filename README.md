@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [It Won't Be That Bad](https://bigbirdvc.github.io/erowid-vids/it-wont-be-that-bad/) | 1:46 | Ayahuasca | ["Entering the Cosmic Womb" by East Forest](https://erowid.org/experiences/exp.php?ID=75559) |
 | [Every Second Is a Galaxy](https://bigbirdvc.github.io/erowid-vids/every-second-is-a-galaxy/) | 1:52 | Ayahuasca | ["Every Second is a Galaxy" by Sherlockalien](https://erowid.org/experiences/exp.php?ID=65966) |
 | [The Smallest Samurai](https://bigbirdvc.github.io/erowid-vids/the-smallest-samurai/) | 1:53 | Ayahuasca | ["First 4 Ceremonies" by Rayco](https://erowid.org/experiences/exp.php?ID=97832) |
 | [I Knew It a Second Ago](https://bigbirdvc.github.io/erowid-vids/i-knew-it-a-second-ago/) | 2:06 | Ayahuasca | ["Absolute Knowledge and Understanding" by Vegan](https://erowid.org/experiences/exp.php?ID=55308) |
@@ -52,7 +53,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 Web copy of a finished film:
 
 ```sh
-ffmpeg -i Film.mp4 -c:v libx264 -preset fast -tune animation -crf 32 -maxrate 780k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart watch.mp4
+ffmpeg -i Film.mp4 -c:v libx264 -preset fast -tune animation -crf 32 -maxrate 680k -bufsize 3M -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart watch.mp4
 ```
 
 ## Remaking a film
