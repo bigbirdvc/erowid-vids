@@ -1,0 +1,109 @@
+voice V bm_fable 0.84 0.86
+# open
+~0.5
+K: You're not ready.
+O: I've read about it.
+K: Have you tried anything else first?
+O: Hummus.
+~0.4
+K: How much are you having?
+O: Three and a half grams.
+K: On CHRISTMAS EVE?
+~0.3
+O: On a BEANBAG.
+K: I'll ring you in an hour.
+@eat 1.2
+# title
+~3.2
+# wait
+~0.9
+V: Comfy?
+O: Who said that?
+~0.4
+V: You sat in nineteen beanbags. You chose me.
+~0.4
+O: You were on offer.
+~0.8
+V: Let's not spoil it.
+~0.3
+O: Nothing's happening.
+@rings 2.2
+V: No?
+~0.4
+# plat
+~0.4
+O: I've got flippers.
+V: So you have.
+@pop 1.3
+O: I'm a PLATYPUS!^
+V: Congratulations.
+@swim 2.6
+O: Bzz.
+V: Hang on.
+@bee 1.8
+V: Bee.
+O: Bzz!
+@goo 1.6
+V: And now you're a sort of jam.
+O: I'm an AMOEBA.
+V: Are you happy?
+~0.3
+O: EXTREMELY.
+~0.7
+# void
+~1.3
+O: I am nothing.*
+~0.4
+O: In the middle of nothing.*
+~0.5
+V: You're in the middle of a beanbag.
+~0.7
+O: I am...*
+O: I!*
+V: There he is.
+~0.4
+# heads
+@come 2.0
+X: DO YOU BELIEVE?^
+O: In what?
+~0.8
+Y: What have you got?
+O: Whatever you like.
+~0.4
+X: That'll do.
+Y: Merry Christmas.
+@gone 1.4
+# comb
+~0.7
+O: I AM I!^
+@chant 3.6
+D: I'm Dave.
+~0.8
+O: Who's DAVE?
+V: Wrong beanbag.
+~0.6
+# yog
+@run 2.2
+@tug 1.8
+O: I've forgotten how lids work.
+@lid 1.0
+~0.3
+@spoon 1.5
+O: That is TOO MUCH yoghurt.
+~0.5
+@back 1.2
+## c1 CHRISTMAS DAY
+# phone
+~0.5
+K: I forgot to RING you!
+K: How was it?
+~0.5
+O: I was a platypus.
+K: How long for?
+~0.7
+O: Not long enough.
+~0.5
+V: Same again next Christmas?
+~1.3
+# end
+~4.8
