@@ -1,0 +1,20 @@
+"""The Third Jump: a lazy river tune on thumb piano, which goes underwater and comes back up."""
+from mush import *
+o=I('open');wood(o+.2,At('open','sleep',-.05),96,57,'maj',.8);snort(At('open','sleep',.5),.22,2);wood(At('open',4),End('open')-.1,96,57,'maj',.7,1);[tick(At('open','eat',.3+i*.14),.3) for i in range(5)];birds(o,End('open'))
+o=I('title');stream(o,3.2,.05);mtitle(o,(.35,.95),57,'maj');whoosh(o+1.3,.2,1);wood(o+1.1,o+3.1,116,57,'maj',1.1,2);mcard('c1')
+o=I('rocks');stream(o,SX['rocks']['dur'],.06);birds(o,End('rocks'),.03,3);wood(o+.1,At('rocks','jump'),100,57,'maj',.6,1,.7)
+def jump(t):whoosh(t,.22,.9);put(X,sweep(700,260,.9)*hann(.9),t,.12);crash(t+.95,.0001);plop(t+.95,.9,180);put(X,bp(noise(.9)*ex(.9,5),500,6000),t+.95,.55);thud(t+.95,.35)
+jump(At('rocks','jump'));wood(At('rocks',4,-.2),At('rocks','again'),100,57,'maj',.6,1,.7);jump(At('rocks','again'));wood(At('rocks',6,-.2),Ze('rocks',8,.05),100,57,'maj',.6,1,.7);dead(Ze('rocks',8,.05),.3);flute(76,1.1,At('rocks',9),.09);flute(81,1.6,At('rocks',10,.4),.09)
+o=I('queue');birds(o,End('queue'));stream(o,10,.03);wood(o+.1,At('queue','fall')-.1,84,57,'maj',.55,3,.6);f=At('queue','fall');wind(f,2.2,.14);[put(H,kal(m,1.6,3),f+i*.17,.13,.5*np.sin(i)) for i,m in enumerate((93,88,86,81,79,76,74,69,67,64,62,57))];put(X,lp(noise(1.2)*ex(1.2,4),900),f+2.2,.8);plop(f+2.2,.7,140)
+o=I('under');d=SX['under']['dur'];put(X,lp(noise(d),320),o,.12,0,End('under'));hum((45,57,64,69,73),o,9.5,.2,1);hum((42,57,61,66,73),o+9,9,.2,1);hum((38,57,62,66,74),o+17.5,d-17.5,.22,1)
+for i in range(38):put(H,kal(note(69,'maj',[0,2,4,3,1,4,5,2][i%8]),2,2.4),o+.4+i*.72,.075,.6*np.sin(i))
+[plop(o+x,.12,700+60*(i%5)) for i,x in enumerate(np.arange(.8,d,1.7))];[put(H,kal(m,2,3),At('under',9,.6+i*.2),.1) for i,m in enumerate((69,73,76,81,85,88,93))]
+o=I('far');stream(o,SX['far']['dur'],.06);plop(o+.05,.5,300);wood(o+.1,At('far','cards'),108,57,'maj',.7,2,.9);c=At('far','cards');[(whoosh(c+i*.4,.16),grow(c+i*.4+.1,.2,200+40*i)) for i in range(3)];hum((57,64,69,73,76),c,2.4,.22,.2)
+o=I('nose');stream(o,SX['nose']['dur'],.05);wood(o+.1,Ze('nose',2),92,57,'maj',.5,1,.6);q=At('nose','squish');squelch(q+.15,.8);squelch(q+.4,.4);grow(q+.6,.2,120);grow(q+1.1,.2,150);wood(At('nose',4,-.1),Ze('nose',6),92,57,'maj',.55,1,.7);l=At('nose','lol');dead(Ze('nose',6),.3)
+for f,p in((300,-.3),(210,.1),(170,.3),(380,.5)):laugh(l+.02,l+1.5,f,.1,p)
+o=I('torn');stream(o,SX['torn']['dur'],.09);wood(o+.1,At('torn',5,-.3),124,57,'min',.7,2,1);hum((45,57,64,69,73),At('torn',5,-.2),End('torn')-At('torn',5,-.2),.22,.5);b=At('torn','both');whoosh(b,.2,.5);twinkle(b+.3,8)
+o=I('dusk');stream(o,SX['dusk']['dur'],.035);cricket(o,End('dusk'));quack(o+.3,.06,420,.7,3);quack(o+1.2,.05,460,.3,3);hum((45,57,64,69,73),o,6,.17,1);hum((42,57,61,66,69),o+5.6,5.6,.17,1)
+for i,m in enumerate((76,73,69,71,73,76,78,76,73,69,71,69)):put(H,kal(m,2.2,2.4),o+.5+i*.88,.13,.4*np.sin(i))
+dead(At('dusk',3,-.5),.4);[step(At('dusk',3,-.45+.12*i),.5,.5) for i in range(3)];wood(Ze('dusk',3,.1),End('dusk'),108,57,'maj',.9,2)
+wood(I('end'),I('end')+4.5,108,57,'maj',1,2,1,1)
+finish('V',{'J':230,'S':175,'T':205,'G':330,'D':190,'L':290},{'J':0,'S':-.2,'T':.2,'G':-.35,'D':.4,'L':.2},[(At('dusk',3,-.55),At('dusk',3,-.2))])
