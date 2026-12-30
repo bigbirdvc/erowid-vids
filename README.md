@@ -4,16 +4,16 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
-| [Touching the Veil](https://bigbirdvc.github.io/erowid-vids/touching-the-veil/) | 2:00 | Magic Mushrooms | ["Touching the Veil" by Borderland](https://erowid.org/experiences/exp.php?ID=117523) |
-| [I Was a Platypus](https://bigbirdvc.github.io/erowid-vids/i-was-a-platypus/) | 2:37 | Magic Mushrooms | ["I Was a Platypus" by YetAnotherOddGuy](https://erowid.org/experiences/exp.php?ID=68658) |
-| [Just Coming Through](https://bigbirdvc.github.io/erowid-vids/just-coming-through/) | 2:29 | Magic Mushrooms | ["An Afternoon in the Garden of Eden" by TreeFox](https://erowid.org/experiences/exp.php?ID=85667) |
-| [Paydirt](https://bigbirdvc.github.io/erowid-vids/paydirt/) | 2:21 | Magic Mushrooms | ["Hedonistic Paydirt feat. Soundwave" by Stormy](https://erowid.org/experiences/exp.php?ID=118035) |
-| [Puzzling It Out](https://bigbirdvc.github.io/erowid-vids/puzzling-it-out/) | 2:22 | Magic Mushrooms | ["Puzzling Out a Recipe and a Magic Experience" by Maggie1215](https://erowid.org/experiences/exp.php?ID=94343) |
 | [The Third Jump](https://bigbirdvc.github.io/erowid-vids/the-third-jump/) | 2:34 | Magic Mushrooms | ["Being Led to the Heart of the Question" by 91](https://erowid.org/experiences/exp.php?ID=17787) |
 | [Textures Are Our Friends](https://bigbirdvc.github.io/erowid-vids/textures-are-our-friends/) | 2:40 | Magic Mushrooms | ["Textures Are Our Friends" by Xmosis](https://erowid.org/experiences/exp.php?ID=106121) |
 | [Where Is Mark?](https://bigbirdvc.github.io/erowid-vids/where-is-mark/) | 2:19 | Magic Mushrooms | ["Escalante Dreaming" by Fielding Mellish](https://erowid.org/experiences/exp.php?ID=8253) |
 | [I Get It Now](https://bigbirdvc.github.io/erowid-vids/i-get-it-now/) | 2:27 | Magic Mushrooms | ["Mystery Runes and Medicinal Merriment" by GonzoBlackshirt](https://erowid.org/experiences/exp.php?ID=103502) |
 | [Non-Smoking Elf Machines](https://bigbirdvc.github.io/erowid-vids/non-smoking-elf-machines/) | 2:18 | Magic Mushrooms | ["Non-Smoking Elf Machines Will Cure Cancer" by Biff Wheatly](https://erowid.org/experiences/exp.php?ID=7910) |
+| [I Was a Platypus](https://bigbirdvc.github.io/erowid-vids/i-was-a-platypus/) | 2:37 | Magic Mushrooms | ["I Was a Platypus" by YetAnotherOddGuy](https://erowid.org/experiences/exp.php?ID=68658) |
+| [Just Coming Through](https://bigbirdvc.github.io/erowid-vids/just-coming-through/) | 2:29 | Magic Mushrooms | ["An Afternoon in the Garden of Eden" by TreeFox](https://erowid.org/experiences/exp.php?ID=85667) |
+| [Paydirt](https://bigbirdvc.github.io/erowid-vids/paydirt/) | 2:21 | Magic Mushrooms | ["Hedonistic Paydirt feat. Soundwave" by Stormy](https://erowid.org/experiences/exp.php?ID=118035) |
+| [Puzzling It Out](https://bigbirdvc.github.io/erowid-vids/puzzling-it-out/) | 2:22 | Magic Mushrooms | ["Puzzling Out a Recipe and a Magic Experience" by Maggie1215](https://erowid.org/experiences/exp.php?ID=94343) |
+| [Touching the Veil](https://bigbirdvc.github.io/erowid-vids/touching-the-veil/) | 2:00 | Magic Mushrooms | ["Touching the Veil" by Borderland](https://erowid.org/experiences/exp.php?ID=117523) |
 | [You & You](https://bigbirdvc.github.io/erowid-vids/you-and-you/) | 2:59 | LSD | ["A Spiritual Bliss" by Shinty](https://erowid.org/experiences/exp.php?ID=104856) |
 | [Probability Alteration](https://bigbirdvc.github.io/erowid-vids/probability-alteration/) | 2:42 | LSD | ["Acidception" by ATP](https://erowid.org/experiences/exp.php?ID=96331) |
 | [Skating Through the Fractal Trees](https://bigbirdvc.github.io/erowid-vids/skating-through-the-fractal-trees/) | 2:24 | LSD | ["Skating Through the Fractal Trees" by Anonymous](https://erowid.org/experiences/exp.php?ID=101195) |
@@ -38,7 +38,7 @@ Reports used with permission. Dialogue is invented. Made independently, not by E
 - `zeesersow/Zeesersow.mp4`: the full-quality master. The other films' masters are over GitHub's 100 MB limit, so they aren't here.
 - `<film>/film/`: the code that makes the film (script, scenes, engine, soundtrack, voice).
 - `kit/`: the shared engine, sound library and scripts that new films start from.
-- `.claude/skills/erowid1design/`: the animation style as a Claude skill.
+- `.claude/skills/`: the two animation styles as Claude skills, `erowid1design` (LSD) and `erowidmushroomdesign` (magic mushrooms).
 
 ## Adding a film
 1. Make a folder named after the film, with `watch.mp4`, `poster.jpg` (1280x720) and its source in `film/`.
