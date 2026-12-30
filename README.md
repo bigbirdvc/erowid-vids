@@ -4,6 +4,7 @@ Short cartoon films based on trip reports, drawn, animated and scored in code. *
 
 | Film | Length | Label | Based on |
 |---|---|---|---|
+| [Next to the Hoover](https://bigbirdvc.github.io/erowid-vids/next-to-the-hoover/) | 1:59 | Ayahuasca | ["Unlocking the Keys to the Universe" by dmac](https://erowid.org/experiences/exp.php?ID=95133) |
 | [It Won't Be That Bad](https://bigbirdvc.github.io/erowid-vids/it-wont-be-that-bad/) | 1:46 | Ayahuasca | ["Entering the Cosmic Womb" by East Forest](https://erowid.org/experiences/exp.php?ID=75559) |
 | [Every Second Is a Galaxy](https://bigbirdvc.github.io/erowid-vids/every-second-is-a-galaxy/) | 1:52 | Ayahuasca | ["Every Second is a Galaxy" by Sherlockalien](https://erowid.org/experiences/exp.php?ID=65966) |
 | [The Smallest Samurai](https://bigbirdvc.github.io/erowid-vids/the-smallest-samurai/) | 1:53 | Ayahuasca | ["First 4 Ceremonies" by Rayco](https://erowid.org/experiences/exp.php?ID=97832) |

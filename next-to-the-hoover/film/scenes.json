@@ -1,0 +1,294 @@
+[
+{
+"id": "open",
+"lines": [
+[
+0.5,
+2.83,
+"B",
+"One cup, one garden, one night off."
+],
+[
+4.15,
+5.606,
+"B",
+"Two more emails."
+],
+[
+7.126,
+8.49,
+"M",
+"Beto. Look up."
+]
+],
+"m": {
+"ping": 3.15,
+"ping2": 6.326
+},
+"dur": 9.133
+},
+{
+"id": "moon",
+"lines": [
+[
+2.2,
+4.254,
+"B",
+"When did they put that there?"
+],
+[
+5.574,
+7.996,
+"B",
+"Somebody's put the stars in a circle.",
+1
+],
+[
+8.916,
+10.464,
+"B",
+"I've been so busy."
+]
+],
+"m": {},
+"dur": 11.2
+},
+{
+"id": "title",
+"lines": [],
+"m": {},
+"dur": 3.2
+},
+{
+"id": "cupboard",
+"lines": [
+[
+2.0,
+3.444,
+"V",
+"Oh. It's you."
+],
+[
+4.364,
+5.364,
+"B",
+"Hi."
+],
+[
+5.684,
+7.109,
+"V",
+"Nine years."
+],
+[
+7.429,
+8.977,
+"B",
+"I've been at work."
+],
+[
+9.297,
+11.286,
+"V",
+"I've been next to the hoover."
+],
+[
+12.406,
+14.0,
+"B",
+"Can you still play?"
+],
+[
+14.32,
+15.501,
+"V",
+"Can you?"
+]
+],
+"m": {
+"door": 1.0
+},
+"dur": 16.333
+},
+{
+"id": "first",
+"lines": [
+[
+1.8,
+2.753,
+"V",
+"Ow."
+],
+[
+3.073,
+4.073,
+"B",
+"Sorry."
+],
+[
+4.393,
+6.391,
+"V",
+"No, no. Do it again."
+],
+[
+10.111,
+11.475,
+"B",
+"We had a band!",
+"loud"
+],
+[
+11.795,
+13.207,
+"V",
+"We had a van."
+]
+],
+"m": {
+"pluck": 0.4,
+"play": 6.711
+},
+"dur": 13.933
+},
+{
+"id": "tree",
+"lines": [
+[
+1.4,
+3.592,
+"B",
+"Everything's got somebody in it.",
+1
+],
+[
+4.612,
+7.297,
+"V",
+"That's a lemon tree. Don't stare."
+],
+[
+7.617,
+9.533,
+"B",
+"It can't even go anywhere."
+],
+[
+10.353,
+12.14,
+"V",
+"I was a tree once."
+],
+[
+13.26,
+15.41,
+"V",
+"A hundred and twelve years."
+],
+[
+16.23,
+19.475,
+"V",
+"Do you know what I'd have given for one finger?"
+],
+[
+22.995,
+24.313,
+"B",
+"I've got TEN."
+]
+],
+"m": {
+"finger": 20.795
+},
+"dur": 25.233
+},
+{
+"id": "sky",
+"lines": [
+[
+4.6,
+6.102,
+"B",
+"There's no hurry.",
+1
+],
+[
+6.922,
+8.51,
+"V",
+"There never was."
+]
+],
+"m": {},
+"dur": 10.433
+},
+{
+"id": "mum",
+"lines": [
+[
+0.6,
+2.24,
+"B",
+"Mum, listen to this."
+],
+[
+5.76,
+8.044,
+"M",
+"You used to play that in the bath."
+],
+[
+9.064,
+11.072,
+"B",
+"I'm going to play every day."
+]
+],
+"m": {
+"tune": 2.56
+},
+"dur": 11.8
+},
+{
+"id": "c1",
+"dur": 1.3,
+"card": "THE NEXT DAY",
+"lines": [],
+"m": {}
+},
+{
+"id": "tape",
+"lines": [
+[
+3.2,
+5.254,
+"B",
+"It sounded better last night."
+],
+[
+5.574,
+7.009,
+"V",
+"Everything did."
+],
+[
+8.129,
+9.257,
+"V",
+"Again."
+]
+],
+"m": {
+"tape": 0.4,
+"go": 9.577
+},
+"dur": 11.8
+},
+{
+"id": "end",
+"lines": [],
+"m": {},
+"dur": 5.0
+}
+]
